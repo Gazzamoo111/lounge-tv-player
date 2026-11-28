@@ -171895,88 +171895,6 @@ prizes for some lucky contestants.</desc>
     <icon src="https://images.nzxmltv.com/posters/te-reo_tereo.jpg"/>
     <previously-shown/>
     <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/te-reo_tereo.jpg</image>
-  </programme><programme start="20261126110500 +0000" stop="20261126170000 +0000" channel="mjh-three">
-    <title>Infomercials</title>
-    <desc>Infomercials</desc>
-    <category>Entertainment</category>
-    <category>Movie</category>
-    <icon src="https://images.nzxmltv.com/posters/infomercials_three.jpg"/>
-    <url>https://www.skygo.co.nz/movie/mac_11317297</url>
-    <episode-num system="dd_progid">EPmac_11317297.mac_11317297</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/infomercials_three.jpg</image>
-  </programme><programme start="20261126114000 +0000" stop="20261126122500 +0000" channel="mjh-tvnz-1">
-    <title>Elsbeth</title>
-    <desc>Sparks fly between Elsbeth and a handsome Scottish musician named Angus after he witnesses a murder through a video art installation linking Manhattan with his tiny seaside town. S2 E11</desc>
-    <date>2024</date>
-    <category>Drama</category>
-    <orig-language>English</orig-language>
-    <icon src="https://image.tmdb.org/t/p/original/pU8T64vNT596oG0U4BG7c0QMXOi.jpg"/>
-    <url>https://www.tvnz.co.nz/tvseries/elsbeth</url>
-    <country>United States of America</country>
-    <episode-num system="dd_progid">EPmac_sh_ptc786749505.mac_ptc1715015044</episode-num>
-    <episode-num system="xmltv_ns">1.10.0</episode-num>
-    <episode-num system="themoviedb.org">series/226285</episode-num>
-    <episode-num system="original-air-date">2026-11-26 11:40:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <rating system="NZ">
-      <value>M</value>
-    </rating>
-    <star-rating>
-      <value>6.8/10</value>
-    </star-rating>
-    <image type="poster" size="3" orient="P">https://image.tmdb.org/t/p/original/pU8T64vNT596oG0U4BG7c0QMXOi.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://image.tmdb.org/t/p/original/chhsxnVlcdMribKIq8eiMt4Gsac.jpg</image>
-  </programme><programme start="20261126113000 +0000" stop="20261126122500 +0000" channel="mjh-tvnz-2">
-    <title>Mad Dogs</title>
-    <desc>The guys begin the treacherous journey through the jungle, only to discover Jesus and their mission are not what they seem. S1 E9</desc>
-    <date>2015</date>
-    <category>Drama</category>
-    <orig-language>English</orig-language>
-    <icon src="https://image.tmdb.org/t/p/original/vrsOiz0IhykIITjSIvChr2PZlOw.jpg"/>
-    <country>Brazil</country>
-    <episode-num system="dd_progid">EPmac_sh_ptc1808318463.mac_ptc1378274312</episode-num>
-    <episode-num system="xmltv_ns">0.8.0</episode-num>
-    <episode-num system="themoviedb.org">series/61922</episode-num>
-    <episode-num system="original-air-date">2026-11-26 11:30:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <rating system="NZ">
-      <value>16VL</value>
-    </rating>
-    <star-rating>
-      <value>6.5/10</value>
-    </star-rating>
-    <image type="poster" size="3" orient="P">https://image.tmdb.org/t/p/original/vrsOiz0IhykIITjSIvChr2PZlOw.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://image.tmdb.org/t/p/original/c659JxTNy3kJ9yCtkznugqficLp.jpg</image>
-  </programme><programme start="20261126110000 +0000" stop="20261126173000 +0000" channel="mjh-maori-tv">
-    <title>Whakaata Maori</title>
-    <desc>Whakaata Maori specialises in the stories of Aotearoa. Be entertained and informed with news, current affairs, sports, drama, documentaries and more. Visit www.maoriplus.co.nz</desc>
-    <category>Advertisement/Shopping</category>
-    <icon src="https://images.nzxmltv.com/posters/whakaata-maori_maoritv.jpg"/>
-    <episode-num system="dd_progid">EPmac_sh_ptc1594670867.mac_ptc550672178</episode-num>
-    <episode-num system="original-air-date">2026-11-26 11:00:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/whakaata-maori_maoritv.jpg</image>
   </programme><programme start="20261124000000 +0000" stop="20261124010000 +0000" channel="beINSports1.au">
     <category lang="en">Sports</category>
     <desc lang="en">Paris
@@ -174550,100 +174468,6 @@ Napoli vs Torino.</desc>
     </rating>
     <image type="poster" size="3" orient="L">https://www.maoriplus.co.nz/api/thumbnail-media/file/20260813-081506-%C5%8Cpaki%20TN.jpg</image>
     <image type="backdrop" size="3" orient="L">https://www.maoriplus.co.nz/api/background-media/file/opaki_poster%20(2).jpg</image>
-  </programme><programme start="20261126170000 +0000" stop="20261126173000 +0000" channel="mjh-three">
-    <title>My Lottery Dream Home</title>
-    <sub-title>From Big Rigs To Big Riches</sub-title>
-    <desc>After hitting the jackpot, an ex-servicewoman is ready to leave renting behind and search for her perfect forever home in Greensboro, North Carolina, with the help of David Bromstad and her son.</desc>
-    <date>2020</date>
-    <category>Factual</category>
-    <orig-language>English</orig-language>
-    <icon src="https://images.skyone.co.nz/mac/479214/DAM/950E0311-8857-461F-861A955B9EA0399D.jpg"/>
-    <url>https://www.threenow.co.nz/shows/my-lottery-dream-home/S3445-642</url>
-    <country>United States of America</country>
-    <episode-num system="dd_progid">EPmac_sh_107787.mac_11975484</episode-num>
-    <episode-num system="xmltv_ns">18.13.0</episode-num>
-    <episode-num system="themoviedb.org">series/77684</episode-num>
-    <episode-num system="original-air-date">2026-11-18 18:16:23</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new/>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <star-rating>
-      <value>6.4/10</value>
-    </star-rating>
-    <image type="poster" size="3" orient="P">https://images.skyone.co.nz/mac/479214/DAM/950E0311-8857-461F-861A955B9EA0399D.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://images.skyone.co.nz/mac/479214/DAM/72073AD9-567F-4761-AF739536AABF1124.jpg</image>
-    <image type="still" size="3" orient="L">https://images.skyone.co.nz/mac/479214/DAM/620A4EA3-CF85-45E3-BA6F591ADFE2C3A5.jpg</image>
-  </programme><programme start="20261126173000 +0000" stop="20261126180000 +0000" channel="mjh-three">
-    <title>Herald Now Business</title>
-    <desc>Join Herald NOW Business with host Garth Bray as he brings you the business news of the day, subject matter expert interviews, along with local and global thought leaders.</desc>
-    <date>2025</date>
-    <category>News</category>
-    <icon src="https://images.skyone.co.nz/mac/479214/DAM/1ED12D89-A88E-475E-B63FE0392E5FB37F.jpg"/>
-    <episode-num system="dd_progid">EPmac_sh_180854.mac_11940004</episode-num>
-    <episode-num system="xmltv_ns">0.0.0</episode-num>
-    <episode-num system="original-air-date">2026-08-03 18:30:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <live/>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <image type="poster" size="3" orient="P">https://images.skyone.co.nz/mac/479214/DAM/1ED12D89-A88E-475E-B63FE0392E5FB37F.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://images.skyone.co.nz/mac/479214/DAM/01C3DB34-1E57-43F3-A4D540E6FFAF972A.jpg</image>
-    <image type="still" size="3" orient="L">https://mac-images.digital.skyone.co.nz/v3/479214/DAM/13BF115E-05E6-4BD3-851FB13422C02EE4.jpg?width=[width]&amp;height=[height]&amp;crop=auto</image>
-  </programme><programme start="20261126180000 +0000" stop="20261126200000 +0000" channel="mjh-three">
-    <title>Ryan Bridge TODAY</title>
-    <desc>Join Ryan Bridge TODAY with host Ryan Bridge as he brings you the day's news, interviews and panel discussions live from the NZ Herald newsroom.</desc>
-    <date>2026</date>
-    <category>News</category>
-    <icon src="https://images.skyone.co.nz/mac/479214/DAM/737AB8F1-C850-4AD6-8C0B2225122AA093.jpg"/>
-    <episode-num system="dd_progid">EPmac_sh_180794.mac_11940522</episode-num>
-    <episode-num system="xmltv_ns">0.0.0</episode-num>
-    <episode-num system="original-air-date">2026-08-03 19:00:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <live/>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <image type="poster" size="3" orient="P">https://images.skyone.co.nz/mac/479214/DAM/737AB8F1-C850-4AD6-8C0B2225122AA093.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://images.skyone.co.nz/mac/479214/DAM/60F5E0E3-2E65-4073-A9C29AAE12ED729F.jpg</image>
-    <image type="still" size="3" orient="L">https://mac-images.digital.skyone.co.nz/v3/479214/DAM/A8622B3F-E27A-4E26-AA3610D1DD79A711.jpg?width=[width]&amp;height=[height]&amp;crop=auto</image>
-  </programme><programme start="20261126200000 +0000" stop="20261126213000 +0000" channel="mjh-three">
-    <title>Infomercials</title>
-    <desc>Infomercials</desc>
-    <category>Entertainment</category>
-    <category>Movie</category>
-    <icon src="https://images.nzxmltv.com/posters/infomercials_three.jpg"/>
-    <url>https://www.skygo.co.nz/movie/mac_11317297</url>
-    <episode-num system="dd_progid">EPmac_11317297.mac_11317297</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/infomercials_three.jpg</image>
   </programme><programme start="20261126213000 +0000" stop="20261126223000 +0000" channel="mjh-three">
     <title>Home Town</title>
     <sub-title>A Solid Foundation</sub-title>
@@ -174702,236 +174526,6 @@ Napoli vs Torino.</desc>
     <image type="poster" size="3" orient="P">https://images.skyone.co.nz/mac/479214/DAM/96E877C9-5917-4A34-9B8979C59B902629.jpg</image>
     <image type="backdrop" size="3" orient="L">https://images.skyone.co.nz/mac/479214/DAM/B15395F7-AD63-4341-9328CB22F9C04504.jpg</image>
     <image type="still" size="3" orient="L">https://images.skyone.co.nz/mac/479214/DAM/89B191E5-4566-4D8B-AFF0377E31F3111D.jpg</image>
-  </programme><programme start="20261126122500 +0000" stop="20261126125000 +0000" channel="mjh-tvnz-1">
-    <title>Te Karere</title>
-    <desc>Te Karere brings you key events and stories of interest to Maori as well as bringing a Maori perspective to the day's news and current affairs.</desc>
-    <date>2026</date>
-    <category>Other</category>
-    <icon src="https://image-resizer-cloud-cdn.cms-api.tvnz.co.nz/image/D7FAF7D4-05DC-4BBC-B144-B84DD4B0F507/0-16x9.png?width=1920&amp;updatedTime=0&amp;dt=Web"/>
-    <url>https://www.tvnz.co.nz/tvseries/te-karere</url>
-    <episode-num system="dd_progid">EPmac_sh_ptc1598851051.mac_ptc1079598440</episode-num>
-    <episode-num system="original-air-date">2026-11-26 12:25:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <image type="poster" size="3" orient="L">https://image-resizer-cloud-cdn.cms-api.tvnz.co.nz/image/D7FAF7D4-05DC-4BBC-B144-B84DD4B0F507/0-16x9.png?width=1920&amp;updatedTime=0&amp;dt=Web</image>
-    <image type="backdrop" size="3" orient="L">https://image-resizer-cloud-cdn.cms-api.tvnz.co.nz/image/D7FAF7D4-05DC-4BBC-B144-B84DD4B0F507/2-16x9.png?width=1920&amp;updatedTime=0&amp;dt=Web</image>
-  </programme><programme start="20261126125000 +0000" stop="20261126130000 +0000" channel="mjh-tvnz-1">
-    <title>TVNZ1 Quiz</title>
-    <desc>TVNZ1 Quiz</desc>
-    <category>Game Show/Quiz/Contest</category>
-    <icon src="https://images.nzxmltv.com/posters/tvnz1-quiz_tvnz1.jpg"/>
-    <episode-num system="dd_progid">EPmac_sh_ptc127170628.mac_ptc1268330130</episode-num>
-    <episode-num system="original-air-date">2026-11-26 12:50:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/tvnz1-quiz_tvnz1.jpg</image>
-  </programme><programme start="20261126130000 +0000" stop="20261126133000 +0000" channel="mjh-tvnz-1">
-    <title>Infomercials</title>
-    <desc>Infomercials</desc>
-    <icon src="https://images.nzxmltv.com/posters/infomercials_tvnz1.jpg"/>
-    <episode-num system="dd_progid">EPmac_sh_ptc1564315203.mac_ptc188316975</episode-num>
-    <episode-num system="original-air-date">2026-11-26 13:00:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/infomercials_tvnz1.jpg</image>
-  </programme><programme start="20261126133000 +0000" stop="20261126140000 +0000" channel="mjh-tvnz-1">
-    <title>Infomercials</title>
-    <desc>Infomercials</desc>
-    <icon src="https://images.nzxmltv.com/posters/infomercials_tvnz1.jpg"/>
-    <episode-num system="dd_progid">EPmac_sh_ptc1564315203.mac_ptc499869962</episode-num>
-    <episode-num system="original-air-date">2026-11-26 13:30:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/infomercials_tvnz1.jpg</image>
-  </programme><programme start="20261126140000 +0000" stop="20261126143000 +0000" channel="mjh-tvnz-1">
-    <title>Infomercials</title>
-    <desc>Infomercials</desc>
-    <icon src="https://images.nzxmltv.com/posters/infomercials_tvnz1.jpg"/>
-    <episode-num system="dd_progid">EPmac_sh_ptc1564315203.mac_ptc1877220676</episode-num>
-    <episode-num system="original-air-date">2026-11-26 14:00:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/infomercials_tvnz1.jpg</image>
-  </programme><programme start="20261126143000 +0000" stop="20261126150000 +0000" channel="mjh-tvnz-1">
-    <title>Infomercials</title>
-    <desc>Infomercials</desc>
-    <icon src="https://images.nzxmltv.com/posters/infomercials_tvnz1.jpg"/>
-    <episode-num system="dd_progid">EPmac_sh_ptc1564315203.mac_ptc765179827</episode-num>
-    <episode-num system="original-air-date">2026-11-26 14:30:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/infomercials_tvnz1.jpg</image>
-  </programme><programme start="20261126150000 +0000" stop="20261126153000 +0000" channel="mjh-tvnz-1">
-    <title>Infomercials</title>
-    <desc>Infomercials</desc>
-    <icon src="https://images.nzxmltv.com/posters/infomercials_tvnz1.jpg"/>
-    <episode-num system="dd_progid">EPmac_sh_ptc1564315203.mac_ptc1118275871</episode-num>
-    <episode-num system="original-air-date">2026-11-26 15:00:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/infomercials_tvnz1.jpg</image>
-  </programme><programme start="20261126153000 +0000" stop="20261126160000 +0000" channel="mjh-tvnz-1">
-    <title>Infomercials</title>
-    <desc>Infomercials</desc>
-    <icon src="https://images.nzxmltv.com/posters/infomercials_tvnz1.jpg"/>
-    <episode-num system="dd_progid">EPmac_sh_ptc1564315203.mac_ptc1394670733</episode-num>
-    <episode-num system="original-air-date">2026-11-26 15:30:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/infomercials_tvnz1.jpg</image>
-  </programme><programme start="20261126160000 +0000" stop="20261126163000 +0000" channel="mjh-tvnz-1">
-    <title>Infomercials</title>
-    <desc>Infomercials</desc>
-    <icon src="https://images.nzxmltv.com/posters/infomercials_tvnz1.jpg"/>
-    <episode-num system="dd_progid">EPmac_sh_ptc1564315203.mac_ptc205694729</episode-num>
-    <episode-num system="original-air-date">2026-11-26 16:00:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/infomercials_tvnz1.jpg</image>
-  </programme><programme start="20261126163000 +0000" stop="20261126170000 +0000" channel="mjh-tvnz-1">
-    <title>Te Karere</title>
-    <desc>Te Karere brings you key events and stories of interest to Maori as well as bringing a Maori perspective to the day's news and current affairs.</desc>
-    <date>2026</date>
-    <category>Other</category>
-    <icon src="https://image-resizer-cloud-cdn.cms-api.tvnz.co.nz/image/D7FAF7D4-05DC-4BBC-B144-B84DD4B0F507/0-16x9.png?width=1920&amp;updatedTime=0&amp;dt=Web"/>
-    <url>https://www.tvnz.co.nz/tvseries/te-karere</url>
-    <episode-num system="dd_progid">EPmac_sh_ptc1598851051.mac_ptc118635244</episode-num>
-    <episode-num system="original-air-date">2026-11-26 16:30:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <image type="poster" size="3" orient="L">https://image-resizer-cloud-cdn.cms-api.tvnz.co.nz/image/D7FAF7D4-05DC-4BBC-B144-B84DD4B0F507/0-16x9.png?width=1920&amp;updatedTime=0&amp;dt=Web</image>
-    <image type="backdrop" size="3" orient="L">https://image-resizer-cloud-cdn.cms-api.tvnz.co.nz/image/D7FAF7D4-05DC-4BBC-B144-B84DD4B0F507/2-16x9.png?width=1920&amp;updatedTime=0&amp;dt=Web</image>
-  </programme><programme start="20261126170000 +0000" stop="20261126173000 +0000" channel="mjh-tvnz-1">
-    <title>BNZ Business Breakfast</title>
-    <desc>Join BNZ Business Breakfast for a sharp, authoritative start to the business day. In just 30 minutes we set the agenda - fast, focused, and forward-looking.</desc>
-    <date>2026</date>
-    <category>News/Current Affairs</category>
-    <icon src="https://image-resizer-cloud-cdn.cms-api.tvnz.co.nz/image/F670793A-2243-4703-9D50-B5870BF4187D/0-16x9.png?width=1920&amp;updatedTime=0&amp;dt=Web"/>
-    <url>https://www.tvnz.co.nz/tvseries/bnz-business-breakfast</url>
-    <episode-num system="dd_progid">EPmac_sh_ptc79981881.mac_ptc984255322</episode-num>
-    <episode-num system="original-air-date">2026-11-26 17:00:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <image type="poster" size="3" orient="L">https://image-resizer-cloud-cdn.cms-api.tvnz.co.nz/image/F670793A-2243-4703-9D50-B5870BF4187D/0-16x9.png?width=1920&amp;updatedTime=0&amp;dt=Web</image>
-    <image type="backdrop" size="3" orient="L">https://image-resizer-cloud-cdn.cms-api.tvnz.co.nz/image/F670793A-2243-4703-9D50-B5870BF4187D/2-16x9.png?width=1920&amp;updatedTime=0&amp;dt=Web</image>
-  </programme><programme start="20261126173000 +0000" stop="20261126200000 +0000" channel="mjh-tvnz-1">
-    <title>Breakfast</title>
-    <desc>Start your day off right as the Breakfast team brings you all the latest in news, weather, sport and entertainment.</desc>
-    <category>News/Current Affairs</category>
-    <orig-language>English</orig-language>
-    <icon src="https://image-resizer-cloud-cdn.cms-api.tvnz.co.nz/image/924A132C-0969-4C50-892B-7533499002BB/0-16x9.png?width=1920&amp;updatedTime=0&amp;dt=Web"/>
-    <url>https://www.tvnz.co.nz/tvseries/breakfast</url>
-    <country>Philippines</country>
-    <episode-num system="dd_progid">EPmac_sh_ptc186140459.mac_ptc253269170</episode-num>
-    <episode-num system="themoviedb.org">series/15274</episode-num>
-    <episode-num system="original-air-date">2026-11-26 17:30:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <star-rating>
-      <value>0.0/10</value>
-    </star-rating>
-    <image type="poster" size="3" orient="L">https://image-resizer-cloud-cdn.cms-api.tvnz.co.nz/image/924A132C-0969-4C50-892B-7533499002BB/0-16x9.png?width=1920&amp;updatedTime=0&amp;dt=Web</image>
-    <image type="backdrop" size="3" orient="L">https://image-resizer-cloud-cdn.cms-api.tvnz.co.nz/image/924A132C-0969-4C50-892B-7533499002BB/2-16x9.png?width=1920&amp;updatedTime=0&amp;dt=Web</image>
-  </programme><programme start="20261126200000 +0000" stop="20261126210000 +0000" channel="mjh-tvnz-1">
-    <title>Lingo</title>
-    <desc>Quiz show hosted by Adil Ray in which three pairs of contestants use their powers of deduction to work out words that appear in the Lingo grids and Puzzlewords.</desc>
-    <date>2021</date>
-    <category>Game Show/Quiz/Contest</category>
-    <orig-language>English</orig-language>
-    <icon src="https://image.tmdb.org/t/p/original/q2wGmDu29yJeIcoJnncICuy2ayt.jpg"/>
-    <url>https://www.tvnz.co.nz/tvseries/lingo</url>
-    <country>United Kingdom</country>
-    <episode-num system="dd_progid">EPmac_sh_ptc12333905.mac_ptc1105983599</episode-num>
-    <episode-num system="themoviedb.org">series/116129</episode-num>
-    <episode-num system="original-air-date">2026-11-26 20:00:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <star-rating>
-      <value>6.0/10</value>
-    </star-rating>
-    <image type="poster" size="3" orient="P">https://image.tmdb.org/t/p/original/q2wGmDu29yJeIcoJnncICuy2ayt.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://image.tmdb.org/t/p/original/qtzr0L40wBJqc6LO47J71GPv937.jpg</image>
-  </programme><programme start="20261126210000 +0000" stop="20261126220000 +0000" channel="mjh-tvnz-1">
-    <title>Tipping Point</title>
-    <desc>Fantastic quiz show in which four players take on a machine in the hopes of winning its 10,000 pounds jackpot. Only one can win!</desc>
-    <date>2012</date>
-    <category>Entertainment</category>
-    <orig-language>English</orig-language>
-    <icon src="https://image.tmdb.org/t/p/original/wMOFdn5vJ9ET1gAWgFqPfjED2i0.jpg"/>
-    <url>https://www.tvnz.co.nz/tvseries/tipping-point</url>
-    <country>United Kingdom</country>
-    <episode-num system="dd_progid">EPmac_sh_ptc29696951.mac_ptc52127880</episode-num>
-    <episode-num system="themoviedb.org">series/56926</episode-num>
-    <episode-num system="original-air-date">2026-11-26 21:00:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <star-rating>
-      <value>6.1/10</value>
-    </star-rating>
-    <image type="poster" size="3" orient="P">https://image.tmdb.org/t/p/original/wMOFdn5vJ9ET1gAWgFqPfjED2i0.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://image.tmdb.org/t/p/original/tfIQAHP3xvpYdt5V6ZUu4v8Ag6i.jpg</image>
   </programme><programme start="20261126220000 +0000" stop="20261126230000 +0000" channel="mjh-tvnz-1">
     <title>The Chase</title>
     <desc>It's game on as teams of complete strangers work together to win money and try and defeat the Chaser, a ruthless quiz genius, who wants to leave them with nothing!</desc>
@@ -174958,400 +174552,6 @@ Napoli vs Torino.</desc>
     </star-rating>
     <image type="poster" size="3" orient="P">https://image.tmdb.org/t/p/original/rPg5T51DAHn7tANKgOVtMG5JQdN.jpg</image>
     <image type="backdrop" size="3" orient="L">https://image.tmdb.org/t/p/original/gzqOVv4s5IZEK61y2bckbgisJP3.jpg</image>
-  </programme><programme start="20261126122500 +0000" stop="20261126124500 +0000" channel="mjh-tvnz-2">
-    <title>Emmerdale</title>
-    <desc>Long-running soap following the ups and downs of village life amid the rolling scenery of the Yorkshire Dales.</desc>
-    <date>1972</date>
-    <category>Soap</category>
-    <orig-language>English</orig-language>
-    <icon src="https://image.tmdb.org/t/p/original/4elMyMe6W782VxXr5R1BmWDoqSg.jpg"/>
-    <url>https://www.tvnz.co.nz/tvseries/emmerdale</url>
-    <country>United Kingdom</country>
-    <episode-num system="dd_progid">EPmac_sh_ptc1918203277.mac_ptc1023427342</episode-num>
-    <episode-num system="themoviedb.org">series/2527</episode-num>
-    <episode-num system="original-air-date">2026-11-26 12:25:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <rating system="NZ">
-      <value>PG</value>
-    </rating>
-    <star-rating>
-      <value>4.3/10</value>
-    </star-rating>
-    <image type="poster" size="3" orient="P">https://image.tmdb.org/t/p/original/4elMyMe6W782VxXr5R1BmWDoqSg.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://image.tmdb.org/t/p/original/kkyrixKwSU6fHCUOD9QJj6XKYmi.jpg</image>
-  </programme><programme start="20261126124500 +0000" stop="20261126131500 +0000" channel="mjh-tvnz-2">
-    <title>Infomercial</title>
-    <desc>Infomercial</desc>
-    <category>Advertisement/Shopping</category>
-    <icon src="https://images.nzxmltv.com/posters/infomercial_tvnz2.jpg"/>
-    <episode-num system="dd_progid">EPmac_sh_ptc1466170275.mac_ptc1207037452</episode-num>
-    <episode-num system="original-air-date">2026-11-26 12:45:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <new/>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/infomercial_tvnz2.jpg</image>
-  </programme><programme start="20261126131500 +0000" stop="20261126134500 +0000" channel="mjh-tvnz-2">
-    <title>Infomercial</title>
-    <desc>Infomercial</desc>
-    <category>Advertisement/Shopping</category>
-    <icon src="https://images.nzxmltv.com/posters/infomercial_tvnz2.jpg"/>
-    <episode-num system="dd_progid">EPmac_sh_ptc1466170275.mac_ptc561413252</episode-num>
-    <episode-num system="original-air-date">2026-11-26 13:15:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <new/>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/infomercial_tvnz2.jpg</image>
-  </programme><programme start="20261126134500 +0000" stop="20261126151500 +0000" channel="mjh-tvnz-2">
-    <title>Nashville</title>
-    <desc>Maddie and Colt get a taste of freedom while joining Luke on tour. Gunnar wants Kevin and Will to help him find a new girlfriend. S4 E5</desc>
-    <date>2015</date>
-    <category>Drama</category>
-    <orig-language>English</orig-language>
-    <icon src="https://image.tmdb.org/t/p/original/oZ2K2cPeWURnQjCxrvSEnaEcIST.jpg"/>
-    <url>https://www.tvnz.co.nz/tvseries/nashville</url>
-    <country>United States of America</country>
-    <episode-num system="dd_progid">EPmac_sh_ptc1488078306.mac_ptc261416523</episode-num>
-    <episode-num system="xmltv_ns">3.4.0</episode-num>
-    <episode-num system="themoviedb.org">series/44549</episode-num>
-    <episode-num system="original-air-date">2026-11-26 13:45:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <star-rating>
-      <value>6.6/10</value>
-    </star-rating>
-    <image type="poster" size="3" orient="P">https://image.tmdb.org/t/p/original/oZ2K2cPeWURnQjCxrvSEnaEcIST.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://image.tmdb.org/t/p/original/ibLYptKeE64xa3zzfgbLcBjtN09.jpg</image>
-  </programme><programme start="20261126151500 +0000" stop="20261126160000 +0000" channel="mjh-tvnz-2">
-    <title>TVNZ2 Quiz</title>
-    <desc>TVNZ2 Quiz</desc>
-    <category>Advertisement/Shopping</category>
-    <icon src="https://images.nzxmltv.com/posters/tvnz2-quiz_tvnz2.jpg"/>
-    <episode-num system="dd_progid">EPmac_sh_ptc34338410.mac_ptc2084585410</episode-num>
-    <episode-num system="original-air-date">2026-11-26 15:15:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <new/>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/tvnz2-quiz_tvnz2.jpg</image>
-  </programme><programme start="20261126160000 +0000" stop="20261126163000 +0000" channel="mjh-tvnz-2">
-    <title>Infomercial</title>
-    <desc>Infomercial</desc>
-    <category>Advertisement/Shopping</category>
-    <icon src="https://images.nzxmltv.com/posters/infomercial_tvnz2.jpg"/>
-    <episode-num system="dd_progid">EPmac_sh_ptc1466170275.mac_ptc876201369</episode-num>
-    <episode-num system="original-air-date">2026-11-26 16:00:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <new/>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/infomercial_tvnz2.jpg</image>
-  </programme><programme start="20261126163000 +0000" stop="20261126170000 +0000" channel="mjh-tvnz-2">
-    <title>Infomercial</title>
-    <desc>Infomercial</desc>
-    <category>Advertisement/Shopping</category>
-    <icon src="https://images.nzxmltv.com/posters/infomercial_tvnz2.jpg"/>
-    <episode-num system="dd_progid">EPmac_sh_ptc1466170275.mac_ptc928590414</episode-num>
-    <episode-num system="original-air-date">2026-11-26 16:30:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <new/>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/infomercial_tvnz2.jpg</image>
-  </programme><programme start="20261126170000 +0000" stop="20261126173000 +0000" channel="mjh-tvnz-2">
-    <title>Les Mills Born To Move</title>
-    <desc>Designed to nurture a life-long love of physical activity, BORN TO MOVE helps children experience the joy and vitality of moving to music, combining fun and fitness in way that children love.</desc>
-    <date>2026</date>
-    <category>Lifestyle</category>
-    <icon src="https://img-store-prod.switch.tv/images/34f81677-6d6b-45ee-91ae-9a1cb765643a/0-16x9.jpg%3Fwidth%3D1000"/>
-    <url>https://www.tvnz.co.nz/tvseries/les-mills-born-to-move</url>
-    <episode-num system="dd_progid">EPmac_sh_ptc639191730.mac_ptc583566773</episode-num>
-    <episode-num system="original-air-date">2026-11-26 17:00:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <image type="poster" size="3" orient="L">https://img-store-prod.switch.tv/images/34f81677-6d6b-45ee-91ae-9a1cb765643a/0-16x9.jpg%3Fwidth%3D1000</image>
-    <image type="backdrop" size="3" orient="L">https://img-store-prod.switch.tv/images/34f81677-6d6b-45ee-91ae-9a1cb765643a/0-16x9.jpg%3Fwidth%3D1000</image>
-  </programme><programme start="20261126173000 +0000" stop="20261126173500 +0000" channel="mjh-tvnz-2">
-    <title>Be With Zee</title>
-    <desc>Follow Zee and caregiver Matua as they embark on adventures while sharing mindfulness and wellbeing tools to better connect with their emotions and each other.</desc>
-    <date>2026</date>
-    <category>Pre-School Childrens Programme</category>
-    <icon src="https://image-resizer-cloud-cdn.cms-api.tvnz.co.nz/image/B2185AFD-6407-4DFC-9059-F7B298C5E7FB/0-16x9.png?width=1920&amp;updatedTime=0&amp;dt=Web"/>
-    <url>https://www.tvnz.co.nz/tvseries/be-with-zee</url>
-    <episode-num system="dd_progid">EPmac_sh_ptc752494493.mac_ptc1376298456</episode-num>
-    <episode-num system="original-air-date">2026-11-26 17:30:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <image type="poster" size="3" orient="L">https://image-resizer-cloud-cdn.cms-api.tvnz.co.nz/image/B2185AFD-6407-4DFC-9059-F7B298C5E7FB/0-16x9.png?width=1920&amp;updatedTime=0&amp;dt=Web</image>
-    <image type="backdrop" size="3" orient="L">https://image-resizer-cloud-cdn.cms-api.tvnz.co.nz/image/B2185AFD-6407-4DFC-9059-F7B298C5E7FB/2-16x9.png?width=1920&amp;updatedTime=0&amp;dt=Web</image>
-  </programme><programme start="20261126173500 +0000" stop="20261126180500 +0000" channel="mjh-tvnz-2">
-    <title>Toi Time</title>
-    <desc>Toi Time is back for Season 4 with more laughter and learning. Join Aunty Anika, Maia, Jojo, Riki, and Buzz as they explore the world around them.</desc>
-    <date>2024</date>
-    <category>Pre-School Childrens Programme</category>
-    <orig-language>English</orig-language>
-    <icon src="https://image.tmdb.org/t/p/original/nHH8hmIHzRIqeIvPqRsPVjfOGXF.jpg"/>
-    <url>https://www.tvnz.co.nz/tvseries/toi-time</url>
-    <country>New Zealand</country>
-    <episode-num system="dd_progid">EPmac_sh_ptc1477672238.mac_ptc387544265</episode-num>
-    <episode-num system="themoviedb.org">series/243636</episode-num>
-    <episode-num system="original-air-date">2026-11-26 17:35:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <star-rating>
-      <value>0.0/10</value>
-    </star-rating>
-    <image type="poster" size="3" orient="P">https://image.tmdb.org/t/p/original/nHH8hmIHzRIqeIvPqRsPVjfOGXF.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://image.tmdb.org/t/p/original/wWFUJdSBJhzwSrRxS8v4tjLw296.jpg</image>
-  </programme><programme start="20261126180500 +0000" stop="20261126183000 +0000" channel="mjh-tvnz-2">
-    <title>Robin Hood: Mischief In Sherwood</title>
-    <desc>Sherwood is in danger from the tyrannical Prince John! Teenage Robin and his merry band of outlaws fight back.</desc>
-    <category>Other</category>
-    <icon src="https://img-store-prod.switch.tv/images/67b08620-2f97-401b-8ee1-0ef80da3ba62/Robin_Hood_Mischief_in_Sherwood_showtile.png.c85d7cc7d560b13eb5f9179f17dbd3a8.jpg"/>
-    <episode-num system="dd_progid">EPmac_sh_ptc2054461428.mac_ptc1684793869</episode-num>
-    <episode-num system="original-air-date">2026-11-26 18:05:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <image type="poster" size="3" orient="L">https://img-store-prod.switch.tv/images/67b08620-2f97-401b-8ee1-0ef80da3ba62/Robin_Hood_Mischief_in_Sherwood_showtile.png.c85d7cc7d560b13eb5f9179f17dbd3a8.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://img-store-prod.switch.tv/images/5678e292-8219-46d7-8416-23030d27e1cf/Robin_Hood_Mischief_in_Sherwood_coverimg.png.785a2d6ec391d504881fed525242c198.jpg%3Fwidth%3D800%26height%3D450</image>
-  </programme><programme start="20261126183000 +0000" stop="20261126185000 +0000" channel="mjh-tvnz-2">
-    <title>Beyblade X</title>
-    <desc>Four beybladers and their genius friend travel the world as team 'Bladebreakers' to win a championship, realising there's much more at stake on the go.</desc>
-    <date>2023</date>
-    <category>Other</category>
-    <orig-language>Japanese</orig-language>
-    <icon src="https://image.tmdb.org/t/p/original/66wkm14IWdrY5LaKZDAbkD2T9Jt.jpg"/>
-    <url>https://www.tvnz.co.nz/tvseries/beyblade-x</url>
-    <country>Japan</country>
-    <episode-num system="dd_progid">EPmac_sh_ptc162530249.mac_ptc936111973</episode-num>
-    <episode-num system="themoviedb.org">series/226688</episode-num>
-    <episode-num system="original-air-date">2026-11-26 18:30:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <star-rating>
-      <value>7.1/10</value>
-    </star-rating>
-    <image type="poster" size="3" orient="P">https://image.tmdb.org/t/p/original/66wkm14IWdrY5LaKZDAbkD2T9Jt.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://image.tmdb.org/t/p/original/qAq9RBeHZoTMDFqQZ2o4cE5CJIQ.jpg</image>
-  </programme><programme start="20261126185000 +0000" stop="20261126191000 +0000" channel="mjh-tvnz-2">
-    <title>Teen Titans Go!</title>
-    <desc>Superhero roommates Robin, Cyborg, Starfire, Raven and Beast Boy love saving the day, but what happens when they're done fighting crime?</desc>
-    <date>2013</date>
-    <category>Other</category>
-    <orig-language>English</orig-language>
-    <icon src="https://image.tmdb.org/t/p/original/kPKAigYUlWRpnfo4Ptiwlz4FWXU.jpg"/>
-    <url>https://www.tvnz.co.nz/tvseries/teen-titans-go</url>
-    <country>United States of America</country>
-    <episode-num system="dd_progid">EPmac_sh_ptc2073737509.mac_ptc1039229954</episode-num>
-    <episode-num system="themoviedb.org">series/45140</episode-num>
-    <episode-num system="original-air-date">2026-11-26 18:50:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <star-rating>
-      <value>6.4/10</value>
-    </star-rating>
-    <image type="poster" size="3" orient="P">https://image.tmdb.org/t/p/original/kPKAigYUlWRpnfo4Ptiwlz4FWXU.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://image.tmdb.org/t/p/original/bIHCUqaapZdRjd2kzSDiwzYyrpC.jpg</image>
-  </programme><programme start="20261126191000 +0000" stop="20261126193500 +0000" channel="mjh-tvnz-2">
-    <title>Maddie + Triggs</title>
-    <desc>Maddie, an adventurous youngster who happens to be visually impaired, sets out with her best doggy friend Triggs to discover the music and adventure in the sounds of the world around them.</desc>
-    <date>2024</date>
-    <category>Other</category>
-    <orig-language>English</orig-language>
-    <icon src="https://image.tmdb.org/t/p/original/tOLQ3aodmqjiDotcaTEPKJmMoJN.jpg"/>
-    <url>https://www.tvnz.co.nz/tvseries/maddie-triggs</url>
-    <country>United Kingdom</country>
-    <episode-num system="dd_progid">EPmac_sh_ptc233627619.mac_ptc1781842019</episode-num>
-    <episode-num system="themoviedb.org">series/257723</episode-num>
-    <episode-num system="original-air-date">2026-11-26 19:10:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <star-rating>
-      <value>10.0/10</value>
-    </star-rating>
-    <image type="poster" size="3" orient="P">https://image.tmdb.org/t/p/original/tOLQ3aodmqjiDotcaTEPKJmMoJN.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://image.tmdb.org/t/p/original/poDJP5e9JzyTSY1bYdcZkAjivVr.jpg</image>
-  </programme><programme start="20261126193500 +0000" stop="20261126200000 +0000" channel="mjh-tvnz-2">
-    <title>Takaro Tribe</title>
-    <desc>Come join the Takaro Tribe as they sing and dance their way through their magical alphabet forest, meeting friends and whanau and learning as they go.</desc>
-    <category>Pre-School Childrens Programme</category>
-    <icon src="https://img-store-prod.switch.tv/images/e5a48a2a-d6bf-4643-bfae-a68a2759fe50/takarotribe_showtile.png.7b01c27a5ff9ceb72ff79acc125fe39b.jpg"/>
-    <url>https://www.maoriplus.co.nz/show/takaro-tribe</url>
-    <episode-num system="dd_progid">EPmac_sh_ptc1170768964.mac_ptc1807455411</episode-num>
-    <episode-num system="original-air-date">2026-11-26 19:35:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <image type="poster" size="3" orient="L">https://img-store-prod.switch.tv/images/e5a48a2a-d6bf-4643-bfae-a68a2759fe50/takarotribe_showtile.png.7b01c27a5ff9ceb72ff79acc125fe39b.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://www.maoriplus.co.nz/api/background-media/file/takaro%20tribe%20BG%201920x1080.jpg</image>
-  </programme><programme start="20261126200000 +0000" stop="20261126203000 +0000" channel="mjh-tvnz-2">
-    <title>Infomercial</title>
-    <desc>Infomercial</desc>
-    <category>Advertisement/Shopping</category>
-    <icon src="https://images.nzxmltv.com/posters/infomercial_tvnz2.jpg"/>
-    <episode-num system="dd_progid">EPmac_sh_ptc1466170275.mac_ptc572456692</episode-num>
-    <episode-num system="original-air-date">2026-11-26 20:00:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/infomercial_tvnz2.jpg</image>
-  </programme><programme start="20261126203000 +0000" stop="20261126210000 +0000" channel="mjh-tvnz-2">
-    <title>Les Mills Adult Classes</title>
-    <desc>Les Mills and TVNZ are thrilled to be working together to offer you free access to renowned Les Mills classes; BODYBALANCE, BODYCOMBAT, BODYATTACK, LES MILLS CORE and LES MILLS GRIT Cardio.</desc>
-    <date>2026</date>
-    <category>Lifestyle</category>
-    <icon src="https://images.nzxmltv.com/posters/les-mills-adult-classes_tvnz2.jpg"/>
-    <url>https://www.tvnz.co.nz/tvseries/do-not-use-les-mills-adult-classes</url>
-    <episode-num system="dd_progid">EPmac_sh_ptc199798068.mac_ptc1282092569</episode-num>
-    <episode-num system="original-air-date">2026-11-26 20:30:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/les-mills-adult-classes_tvnz2.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://img-store-prod.switch.tv/images/ea0595f2-007c-42e0-93e6-29c09df01c87/7148.image-hbbtv.jpg</image>
-  </programme><programme start="20261126210000 +0000" stop="20261126213000 +0000" channel="mjh-tvnz-2">
-    <title>Everyday Gourmet With Justine Schofield</title>
-    <desc>MasterChef Australia finalist Justine Schofield shares some of her favourite recipes in this cookery program aimed at ideas for the home cook.</desc>
-    <category>Food/Cooking</category>
-    <orig-language>English</orig-language>
-    <icon src="https://img-store-prod.switch.tv/images/fb9fe111-17a2-4db9-a924-41c913853cc2/Everyday_Gourmet_with_Justine_Schofield_Show_Tile.png.584f71922ddcda4ed6cd8406054d6dc2.jpg"/>
-    <url>https://www.tvnz.co.nz/tvseries/everyday-gourmet-with-justine-schofield</url>
-    <country>Australia</country>
-    <episode-num system="dd_progid">EPmac_sh_ptc2015768926.mac_ptc157876096</episode-num>
-    <episode-num system="themoviedb.org">series/40365</episode-num>
-    <episode-num system="original-air-date">2026-11-26 21:00:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <star-rating>
-      <value>0.0/10</value>
-    </star-rating>
-    <image type="poster" size="3" orient="L">https://img-store-prod.switch.tv/images/fb9fe111-17a2-4db9-a924-41c913853cc2/Everyday_Gourmet_with_Justine_Schofield_Show_Tile.png.584f71922ddcda4ed6cd8406054d6dc2.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://img-store-prod.switch.tv/images/edf5c291-5691-40b8-9ea4-a0a90b9bf90a/Everyday_Gourmet_with_Justine_Schofield_Cover_Image.png.8fa76a2b395ba6bb7d052752af436e89.jpg%3Fwidth%3D800%26height%3D450</image>
-  </programme><programme start="20261126213000 +0000" stop="20261126220000 +0000" channel="mjh-tvnz-2">
-    <title>Farm To Fork</title>
-    <desc>Masterchef Australia Judge Andy Allen, alongside Michael Weldon and Courtney Roulston take you on a food journey to find the freshest produce and create inspiring recipes in the kitchen.</desc>
-    <date>2019</date>
-    <category>Food/Cooking</category>
-    <orig-language>English</orig-language>
-    <icon src="https://image.tmdb.org/t/p/original/uqgRy30nsHU1g6XCxp4pwATo8AE.jpg"/>
-    <url>https://www.tvnz.co.nz/tvseries/farm-to-fork</url>
-    <country>Australia</country>
-    <episode-num system="dd_progid">EPmac_sh_ptc1937957806.mac_ptc687156557</episode-num>
-    <episode-num system="themoviedb.org">series/205709</episode-num>
-    <episode-num system="original-air-date">2026-11-26 21:30:00</episode-num>
-    <video>
-      <quality>HDTV</quality>
-    </video>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <star-rating>
-      <value>0.0/10</value>
-    </star-rating>
-    <image type="poster" size="3" orient="P">https://image.tmdb.org/t/p/original/uqgRy30nsHU1g6XCxp4pwATo8AE.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://image.tmdb.org/t/p/original/47xtctFmCYNGGQM7XVBNow9CjhB.jpg</image>
   </programme><programme start="20261126220000 +0000" stop="20261126223000 +0000" channel="mjh-tvnz-2">
     <title>Come Dine With Me</title>
     <desc>The knives are out as a group of strangers compete for the title of ultimate dinner party host. The prize money adds spice to the proceedings as there's no end to what contestants will do to win!</desc>
@@ -175405,392 +174605,6 @@ Napoli vs Torino.</desc>
     </star-rating>
     <image type="poster" size="3" orient="P">https://image.tmdb.org/t/p/original/rpuNe29T0ZnBhw7nHpDDgimfObe.jpg</image>
     <image type="backdrop" size="3" orient="L">https://image.tmdb.org/t/p/original/1hu8Gx4xd9mnrrd53STKIFLEXgK.jpg</image>
-  </programme><programme start="20261126173000 +0000" stop="20261126173600 +0000" channel="mjh-maori-tv">
-    <title>Kori Club</title>
-    <desc>Kori Club is a captivating series for 0-8-year-olds that marries the charm of "The Wiggles" with the magic of Te Ao Māori. (R)</desc>
-    <icon src="https://www.maoriplus.co.nz/api/thumbnail-media/file/Kori%20Club.jpg"/>
-    <url>https://www.maoriplus.co.nz/show/kori-club</url>
-    <episode-num system="xmltv_ns">0.2.0</episode-num>
-    <episode-num system="original-air-date">2026-11-26 17:30:00</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <image type="poster" size="3" orient="L">https://www.maoriplus.co.nz/api/thumbnail-media/file/Kori%20Club.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://www.maoriplus.co.nz/api/background-media/file/KoriClub_BG%20(1).jpeg</image>
-  </programme><programme start="20261126173600 +0000" stop="20261126173800 +0000" channel="mjh-maori-tv">
-    <title>Cocomelon</title>
-    <desc>Join the CoComelon family in a world that centres on the everyday experiences of young children through toe-tapping music.</desc>
-    <date>2020</date>
-    <orig-language>English</orig-language>
-    <icon src="https://image.tmdb.org/t/p/original/7gliOqwY7YwFAxrjfMVcryuvnW.jpg"/>
-    <url>https://www.maoriplus.co.nz/show/cocomelon</url>
-    <country>United Kingdom</country>
-    <episode-num system="xmltv_ns">0.122.0</episode-num>
-    <episode-num system="themoviedb.org">series/114718</episode-num>
-    <episode-num system="original-air-date">2026-11-26 17:36:00</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new/>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <star-rating>
-      <value>6.3/10</value>
-    </star-rating>
-    <image type="poster" size="3" orient="P">https://image.tmdb.org/t/p/original/7gliOqwY7YwFAxrjfMVcryuvnW.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://www.maoriplus.co.nz/api/background-media/file/Cocomelon%20Bg.jpg</image>
-  </programme><programme start="20261126173800 +0000" stop="20261126175300 +0000" channel="mjh-maori-tv">
-    <title>Takaro Tribe</title>
-    <desc>Takaro Tribe is an animated series for 0-6 year olds. We follow our cute characters as they enter the magical Alphabet Forest where our talking Papa Rakau, Pond Koka, Pu and Waea Wao live. 
- (R)</desc>
-    <icon src="https://www.maoriplus.co.nz/api/thumbnail-media/file/Takaro%20tribe%20se6%20TN%20960x540.jpg"/>
-    <url>https://www.maoriplus.co.nz/show/takaro-tribe</url>
-    <episode-num system="xmltv_ns">5.21.0</episode-num>
-    <episode-num system="original-air-date">2026-11-26 17:38:00</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <image type="poster" size="3" orient="L">https://www.maoriplus.co.nz/api/thumbnail-media/file/Takaro%20tribe%20se6%20TN%20960x540.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://www.maoriplus.co.nz/api/background-media/file/takaro%20tribe%20BG%201920x1080.jpg</image>
-  </programme><programme start="20261126175300 +0000" stop="20261126175900 +0000" channel="mjh-maori-tv">
-    <title>Kiri &amp; Lou</title>
-    <desc>Reversioned into reo Māori. Follows the adventures of two friends living in pre-historic Aotearoa NZ. (R)</desc>
-    <date>2019</date>
-    <orig-language>English</orig-language>
-    <icon src="https://image.tmdb.org/t/p/original/oRehzbU7U9kNk90fexAO09401S2.jpg"/>
-    <url>https://www.maoriplus.co.nz/show/kiri-and-lou</url>
-    <country>Canada</country>
-    <episode-num system="xmltv_ns">1.12.0</episode-num>
-    <episode-num system="themoviedb.org">series/102882</episode-num>
-    <episode-num system="original-air-date">2026-11-26 17:53:00</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <star-rating>
-      <value>8.8/10</value>
-    </star-rating>
-    <image type="poster" size="3" orient="P">https://image.tmdb.org/t/p/original/oRehzbU7U9kNk90fexAO09401S2.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://www.maoriplus.co.nz/api/background-media/file/2025-11-04-15-40-19-Kiri%20and%20Lou%20BG1920x1080.jpg</image>
-  </programme><programme start="20261126175900 +0000" stop="20261126180700 +0000" channel="mjh-maori-tv">
-    <title>Bigsies and Littles</title>
-    <desc>An animated series for tamariki about two little kororā living their lives between the moving of the tides. (R)</desc>
-    <icon src="https://www.maoriplus.co.nz/api/thumbnail-media/file/2026-01-27-16-11-30-Bigsies%20and%20Littles%20TN1920x1080.jpg"/>
-    <url>https://www.maoriplus.co.nz/show/bigsies-and-littles</url>
-    <episode-num system="xmltv_ns">0.3.0</episode-num>
-    <episode-num system="original-air-date">2026-11-26 17:59:00</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <image type="poster" size="3" orient="L">https://www.maoriplus.co.nz/api/thumbnail-media/file/2026-01-27-16-11-30-Bigsies%20and%20Littles%20TN1920x1080.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://www.maoriplus.co.nz/api/background-media/file/2026-01-27-16-11-43-Bigsies%20and%20Littles%20BG1920x1080.jpg</image>
-  </programme><programme start="20261126180700 +0000" stop="20261126182000 +0000" channel="mjh-maori-tv">
-    <title>Island of Mystery</title>
-    <desc>Island of Mystery is an animation series that features Josh and his boisterous dog Kazumi as they unwittingly crash back 700 years in time.  (R)</desc>
-    <icon src="https://www.maoriplus.co.nz/api/thumbnail-media/file/IslandofMystery%20TN.jpg"/>
-    <url>https://www.maoriplus.co.nz/show/island-of-mystery</url>
-    <episode-num system="xmltv_ns">2.5.0</episode-num>
-    <episode-num system="original-air-date">2026-11-26 18:07:00</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <image type="poster" size="3" orient="L">https://www.maoriplus.co.nz/api/thumbnail-media/file/IslandofMystery%20TN.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://www.maoriplus.co.nz/api/background-media/file/2026-02-20-10-13-12-island%20of%20mystery%20new%20bg.jpg</image>
-  </programme><programme start="20261126182000 +0000" stop="20261126182900 +0000" channel="mjh-maori-tv">
-    <title>Mahi Pai</title>
-    <desc>We take a deep dive into the ocean exploring the interesting world of whales with Kamaka along for the ride. (R)</desc>
-    <icon src="https://www.maoriplus.co.nz/api/thumbnail-media/file/MahipaiS2%20TN.jpg"/>
-    <url>https://www.maoriplus.co.nz/show/mahi-pai</url>
-    <episode-num system="xmltv_ns">1.1.0</episode-num>
-    <episode-num system="original-air-date">2026-11-26 18:20:00</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <image type="poster" size="3" orient="L">https://www.maoriplus.co.nz/api/thumbnail-media/file/MahipaiS2%20TN.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://www.maoriplus.co.nz/api/background-media/file/mahi-pai_BG.jpg</image>
-  </programme><programme start="20261126182900 +0000" stop="20261126183900 +0000" channel="mjh-maori-tv">
-    <title>Tamaiti Tū Spring</title>
-    <desc>Helping hands, happy hearts. The whanau gathers under spring blooms to prepare a hangi feast.  (R)</desc>
-    <icon src="https://www.maoriplus.co.nz/api/thumbnail-media/file/Tamaiti%20Tu%20Spring%20TN%201.jpg"/>
-    <url>https://www.maoriplus.co.nz/show/tamaiti-tu</url>
-    <episode-num system="xmltv_ns">2.14.0</episode-num>
-    <episode-num system="original-air-date">2026-11-26 18:29:00</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <image type="poster" size="3" orient="L">https://www.maoriplus.co.nz/api/thumbnail-media/file/Tamaiti%20Tu%20Spring%20TN%201.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://www.maoriplus.co.nz/api/background-media/file/Tamaiti%20Tu%20Spring%20BG2.jpg</image>
-  </programme><programme start="20261126183900 +0000" stop="20261126185000 +0000" channel="mjh-maori-tv">
-    <title>Mahi Tika Ana! Terenga 2</title>
-    <desc>HĀNGĪ ME TE POUNAMU: Hinewai and Hine Te Kura travel south to Hokitika for a day with Te Rua Mason.  (R)</desc>
-    <icon src="https://images.nzxmltv.com/posters/mahi-tika-ana-terenga-2_maoritv.jpg"/>
-    <episode-num system="xmltv_ns">1.4.0</episode-num>
-    <episode-num system="original-air-date">2026-11-26 18:39:00</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/mahi-tika-ana-terenga-2_maoritv.jpg</image>
-  </programme><programme start="20261126185000 +0000" stop="20261126185500 +0000" channel="mjh-maori-tv">
-    <title>Tūhura</title>
-    <desc>Niua and Hura travel to Tāmaki Makaurau to uncover the story behind how Rangitoto was carried from the West Coast of Tāmaki to the Te Waitematā Harbour. (R)</desc>
-    <category>Informational/Educational/Scho</category>
-    <icon src="https://www.maoriplus.co.nz/api/thumbnail-media/file/tuhura%20tn%202%20960x540.jpg"/>
-    <url>https://www.maoriplus.co.nz/show/tuhura</url>
-    <episode-num system="dd_progid">EPmac_sh_ptc2119718729.mac_ptc1238086107</episode-num>
-    <episode-num system="xmltv_ns">0.7.0</episode-num>
-    <episode-num system="original-air-date">2026-11-26 18:50:00</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <image type="poster" size="3" orient="L">https://www.maoriplus.co.nz/api/thumbnail-media/file/tuhura%20tn%202%20960x540.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://www.maoriplus.co.nz/api/background-media/file/TUHURA-BG2-min.jpg</image>
-  </programme><programme start="20261126185500 +0000" stop="20261126190100 +0000" channel="mjh-maori-tv">
-    <title>Te Ohu o Pūkana</title>
-    <desc>NEW: Shorter, sharper and cooler, Pūkana has been reinvented for our digitally savvy tamariki and taiohi</desc>
-    <icon src="https://images.nzxmltv.com/posters/te-ohu-o-pkana_maoritv.jpg"/>
-    <episode-num system="xmltv_ns">2025.133.0</episode-num>
-    <episode-num system="original-air-date">2026-11-26 18:55:00</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new/>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/te-ohu-o-pkana_maoritv.jpg</image>
-  </programme><programme start="20261126190100 +0000" stop="20261126192800 +0000" channel="mjh-maori-tv">
-    <title>Te Nūtube Haka</title>
-    <desc>A fusion of haka and tamariki awesome-ness with Te Nūtube stars Atareta and Te Haakura. (R)</desc>
-    <icon src="https://www.maoriplus.co.nz/api/thumbnail-media/file/TeNutube%20TN.jpg"/>
-    <url>https://www.maoriplus.co.nz/show/te-nutube</url>
-    <episode-num system="xmltv_ns">0.3.0</episode-num>
-    <episode-num system="original-air-date">2026-11-26 19:01:00</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <image type="poster" size="3" orient="L">https://www.maoriplus.co.nz/api/thumbnail-media/file/TeNutube%20TN.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://www.maoriplus.co.nz/api/background-media/file/TeNutubeHaka_POSTER.jpg</image>
-  </programme><programme start="20261126192800 +0000" stop="20261126193900 +0000" channel="mjh-maori-tv">
-    <title>Mauri Reo Mauri Ora</title>
-    <desc>Mauri Reo, Mauri Ora is a series of programme content that focus on entertaining and education Kōhungahunga and Kura Tuatahi audiences. (R)</desc>
-    <icon src="https://www.maoriplus.co.nz/api/thumbnail-media/file/MAURI%20REO%20Koanga%202021.jpg"/>
-    <url>https://www.maoriplus.co.nz/show/mauri-reo-mauri-ora-koanga-2021</url>
-    <episode-num system="xmltv_ns">1.125.0</episode-num>
-    <episode-num system="original-air-date">2026-11-26 19:28:00</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <image type="poster" size="3" orient="L">https://www.maoriplus.co.nz/api/thumbnail-media/file/MAURI%20REO%20Koanga%202021.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://www.maoriplus.co.nz/api/background-media/file/20261106-155151-BG%20MRMO.jpg</image>
-  </programme><programme start="20261126193900 +0000" stop="20261126203100 +0000" channel="mjh-maori-tv">
-    <title>Oranga Ngākau</title>
-    <desc>Yvonne Te Wanihi Edwards presents uniquely Māori exercise workouts for young and old to keep fit and healthy. (R)</desc>
-    <icon src="https://www.maoriplus.co.nz/api/thumbnail-media/file/oranga%20ngakau.jpg"/>
-    <url>https://www.maoriplus.co.nz/show/oranga-ngakau</url>
-    <episode-num system="xmltv_ns">0.8.0</episode-num>
-    <episode-num system="original-air-date">2026-11-26 19:39:00</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <image type="poster" size="3" orient="L">https://www.maoriplus.co.nz/api/thumbnail-media/file/oranga%20ngakau.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://www.maoriplus.co.nz/api/background-media/file/oranga-ngakau_poster.jpg</image>
-  </programme><programme start="20261126203100 +0000" stop="20261126210000 +0000" channel="mjh-maori-tv">
-    <title>Sidewalk Karaoke</title>
-    <desc>Te Hāmua Nikora hits the streets in search of karaoke talent. (R)</desc>
-    <date>2016</date>
-    <orig-language>English</orig-language>
-    <icon src="https://image.tmdb.org/t/p/original/g7ArsZG3SeNvtyg8DkPw8jHBRcx.jpg"/>
-    <url>https://www.maoriplus.co.nz/show/sidewalk-karaoke</url>
-    <country>United States of America</country>
-    <episode-num system="xmltv_ns">2.15.0</episode-num>
-    <episode-num system="themoviedb.org">series/318034</episode-num>
-    <episode-num system="original-air-date">2026-11-26 20:31:00</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <star-rating>
-      <value>0.0/10</value>
-    </star-rating>
-    <image type="poster" size="3" orient="P">https://image.tmdb.org/t/p/original/g7ArsZG3SeNvtyg8DkPw8jHBRcx.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://www.maoriplus.co.nz/api/background-media/file/sidewalk-karaoke_poster.jpg</image>
-  </programme><programme start="20261126210000 +0000" stop="20261126212600 +0000" channel="mjh-maori-tv">
-    <title>Toi Te Ora - Our Way Of Life</title>
-    <desc>Join Tiare Tawera and Pohoira Iopata for Māori stories, life hacks, recipes, health tips, DIY ideas and more. The best business stories of the season. (R)</desc>
-    <icon src="https://www.maoriplus.co.nz/api/thumbnail-media/file/Toi%20Te%20Ora.jpg"/>
-    <url>https://www.maoriplus.co.nz/show/toi-te-ora</url>
-    <episode-num system="xmltv_ns">0.23.0</episode-num>
-    <episode-num system="original-air-date">2026-11-26 21:00:00</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <image type="poster" size="3" orient="L">https://www.maoriplus.co.nz/api/thumbnail-media/file/Toi%20Te%20Ora.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://www.maoriplus.co.nz/api/background-media/file/toi-te-ora_poster.jpg</image>
-  </programme><programme start="20261126212600 +0000" stop="20261126213000 +0000" channel="mjh-maori-tv">
-    <title>Waiata Anthems</title>
-    <desc>What was once a traditional love song becomes a celebration of universal love and connection in te reo Māori, when iconic band The Black Seeds revisit their anthemic tune "˜So True'. (R)</desc>
-    <date>2021</date>
-    <orig-language>English</orig-language>
-    <icon src="https://image.tmdb.org/t/p/original/c1icgyVgMmf0BEiq4E7bNgm4dig.jpg"/>
-    <url>https://www.maoriplus.co.nz/show/waiata-anthems</url>
-    <country>New Zealand</country>
-    <episode-num system="xmltv_ns">2.1.0</episode-num>
-    <episode-num system="themoviedb.org">series/242970</episode-num>
-    <episode-num system="original-air-date">2026-11-26 21:26:00</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <star-rating>
-      <value>0.0/10</value>
-    </star-rating>
-    <image type="poster" size="3" orient="P">https://image.tmdb.org/t/p/original/c1icgyVgMmf0BEiq4E7bNgm4dig.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://www.maoriplus.co.nz/api/background-media/file/WAIATAANTHEMS_BG-min.jpg</image>
-  </programme><programme start="20261126213000 +0000" stop="20261126220500 +0000" channel="mjh-maori-tv">
-    <title>The People's Game</title>
-    <desc>Look into the world of touch with some of the legends of the game.  We learn the history, meet the legends and are with those who owe their success to touch. (R)</desc>
-    <icon src="https://www.maoriplus.co.nz/api/thumbnail-media/file/2025-10-14-12-56-44-The%20Peoples%20Game%20TN1920x1080.jpg"/>
-    <url>https://www.maoriplus.co.nz/show/the-peoples-game</url>
-    <episode-num system="xmltv_ns">0.0.0</episode-num>
-    <episode-num system="original-air-date">2026-11-26 21:30:00</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <image type="poster" size="3" orient="L">https://www.maoriplus.co.nz/api/thumbnail-media/file/2025-10-14-12-56-44-The%20Peoples%20Game%20TN1920x1080.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://www.maoriplus.co.nz/api/background-media/file/2025-10-14-12-57-08-The%20Peoples%20Game%20BG1920x1080.jpg</image>
   </programme><programme start="20261126220500 +0000" stop="20261126223100 +0000" channel="mjh-maori-tv">
     <title>Te Hekenga ā Rangi</title>
     <desc>Featuring Te Hekenga ā Rangi, Whakaata Māori presents Te Matatini o Te Kāhui Maunga - the ultimate celebration of haka excellence. Experience the passion, precision, and power of Aotearoa's finest teams as they bring te reo, identity, and tradition to the stage. This is haka at its finest! (R)</desc>
@@ -384892,171 +383706,6 @@ creatures that have overstayed their welcome (R)</desc>
       <stereo>stereo</stereo>
     </audio>
     <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/whakaata-mori_maoritv.jpg</image>
-  </programme><programme start="20261126120000 +0000" stop="20261126123000 +0000" channel="SkySport1.nz">
-    <title lang="en">The Crowd Goes Wild</title>
-    <desc lang="en">THU 26 NOV - Join the team for an alternative dose of sports news, delivering the best (and worst) sporting moments the only way they know how, with a little cheek!</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126123000 +0000" stop="20261126124500 +0000" channel="SkySport1.nz">
-    <title lang="en">Women's Big Bash League</title>
-    <sub-title lang="en">WBBL: Thunder v Strikers Hls</sub-title>
-    <desc lang="en">Highlights from the Women's Big Bash League match 34 between the Sydney Thunder and Adelaide Strikers at Drummoyne Oval, Sydney.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126124500 +0000" stop="20261126130000 +0000" channel="SkySport1.nz">
-    <title lang="en">WM New Zealand Netball Series</title>
-    <sub-title lang="en">Silver Ferns v Net Blacks: G3 HLs</sub-title>
-    <desc lang="en">Highlights from Game 3 of the WM New Zealand Netball Series at Claudelands Arena, Hamilton, as the Silver Ferns take on the Net Blacks NZ Men’s in the thrilling final chapter of this three-game series.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126130000 +0000" stop="20261126143000 +0000" channel="SkySport1.nz">
-    <title lang="en">BLACKCAPS v India</title>
-    <sub-title lang="en">BLACKCAPS v India: 1st Test Wrap</sub-title>
-    <desc lang="en">A complete wrap-up of the first Test between New Zealand and India at Basin Reserve, Wellington, featuring the key moments, standout performances and major talking points from the match.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126143000 +0000" stop="20261126144500 +0000" channel="SkySport1.nz">
-    <title lang="en">Women's Big Bash League</title>
-    <sub-title lang="en">WBBL: Thunder v Strikers Hls</sub-title>
-    <desc lang="en">Highlights from the Women's Big Bash League match 34 between the Sydney Thunder and Adelaide Strikers at Drummoyne Oval, Sydney.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126144500 +0000" stop="20261126150000 +0000" channel="SkySport1.nz">
-    <title lang="en">Women's Big Bash League</title>
-    <sub-title lang="en">WBBL: Sixers v Stars Hls</sub-title>
-    <desc lang="en">Highlights from the Women's Big Bash League match 35 between the Sydney Sixers and Melbourne Stars at North Sydney Oval, Sydney.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126150000 +0000" stop="20261126153000 +0000" channel="SkySport1.nz">
-    <title lang="en">Late Braking</title>
-    <desc lang="en">TUE 24th NOV - Late Braking, the new Sky Sport motorsport show with Greg Murphy, brings fans the comments, controversies and opinions from drivers and experts on what happened, what's happening, and the excuses for why it all went wrong!</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126153000 +0000" stop="20261126154500 +0000" channel="SkySport1.nz">
-    <title lang="en">Rugby: Nations Championship</title>
-    <sub-title lang="en">NC: England v All Blacks Hls</sub-title>
-    <desc lang="en">Highlights from Round 6 of the Nations Championship between England and the All Blacks at Allianz Stadium Twickenham, London.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126154500 +0000" stop="20261126160000 +0000" channel="SkySport1.nz">
-    <title lang="en">Rugby: Nations Championship</title>
-    <sub-title lang="en">NC: Scotland v Japan Hls</sub-title>
-    <desc lang="en">Highlights from Round 6 of the Nations Championship between Scotland and Japan at Scottish Gas Murrayfield, Edinburgh.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126160000 +0000" stop="20261126161500 +0000" channel="SkySport1.nz">
-    <title lang="en">Rugby: Nations Championship</title>
-    <sub-title lang="en">NC: Ireland v South Africa Hls</sub-title>
-    <desc lang="en">Highlights from Round 6 of the Nations Championship between Ireland and South Africa at Aviva Stadium, Dublin.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126161500 +0000" stop="20261126163000 +0000" channel="SkySport1.nz">
-    <title lang="en">Rugby: Nations Championship</title>
-    <sub-title lang="en">NC: Italy v Fiji Hls</sub-title>
-    <desc lang="en">Highlights from Round 6 of the Nations Championship between Italy and Fiji at Bluenergy Stadium, Udine.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126163000 +0000" stop="20261126164500 +0000" channel="SkySport1.nz">
-    <title lang="en">Rugby: Nations Championship</title>
-    <sub-title lang="en">NC: France v Argentina Hls</sub-title>
-    <desc lang="en">Highlights from Round 6 of the Nations Championship between France and Argentina at Stade de France, Paris.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126164500 +0000" stop="20261126170000 +0000" channel="SkySport1.nz">
-    <title lang="en">Rugby: Nations Championship</title>
-    <sub-title lang="en">NC: Wales v Australia Hls</sub-title>
-    <desc lang="en">Highlights from Round 6 of the Nations Championship between Wales and Australia at Principality Stadium, Cardiff.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126170000 +0000" stop="20261126171500 +0000" channel="SkySport1.nz">
-    <title lang="en">Women's Big Bash League</title>
-    <sub-title lang="en">WBBL: Thunder v Strikers Hls</sub-title>
-    <desc lang="en">Highlights from the Women's Big Bash League match 34 between the Sydney Thunder and Adelaide Strikers at Drummoyne Oval, Sydney.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126171500 +0000" stop="20261126173000 +0000" channel="SkySport1.nz">
-    <title lang="en">Women's Big Bash League</title>
-    <sub-title lang="en">WBBL: Sixers v Stars Hls</sub-title>
-    <desc lang="en">Highlights from the Women's Big Bash League match 35 between the Sydney Sixers and Melbourne Stars at North Sydney Oval, Sydney.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126173000 +0000" stop="20261126180000 +0000" channel="SkySport1.nz">
-    <title lang="en">The Crowd Goes Wild</title>
-    <desc lang="en">THU 26 NOV - Join the team for an alternative dose of sports news, delivering the best (and worst) sporting moments the only way they know how, with a little cheek!</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126180000 +0000" stop="20261126183000 +0000" channel="SkySport1.nz">
-    <title lang="en">FIA Formula One World Championship</title>
-    <sub-title lang="en">FIA Formula One: Paddock Uncut</sub-title>
-    <desc lang="en">A look ahead at all the action to come in the Qatar Grand Prix.</desc>
-    <category lang="en">Episode</category>
-    <category lang="en">Series</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126183000 +0000" stop="20261126190000 +0000" channel="SkySport1.nz">
-    <title lang="en">Late Braking</title>
-    <desc lang="en">TUE 24th NOV - Late Braking, the new Sky Sport motorsport show with Greg Murphy, brings fans the comments, controversies and opinions from drivers and experts on what happened, what's happening, and the excuses for why it all went wrong!</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126190000 +0000" stop="20261126191500 +0000" channel="SkySport1.nz">
-    <title lang="en">Intl Cricket: Australia v England</title>
-    <sub-title lang="en">Australia v England: 1st T20 Hls</sub-title>
-    <desc lang="en">Highlights of the first T20 International between Australia and England at the MCG, Melbourne.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126191500 +0000" stop="20261126193000 +0000" channel="SkySport1.nz">
-    <title lang="en">Intl Cricket: Australia v England</title>
-    <sub-title lang="en">Australia v England: 2nd T20 Hls</sub-title>
-    <desc lang="en">Highlights of the second T20 International between Australia and England at Gold Coast Stadium, Gold Coast.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126193000 +0000" stop="20261126210000 +0000" channel="SkySport1.nz">
-    <title lang="en">BLACKCAPS v India</title>
-    <sub-title lang="en">BLACKCAPS v India: 1st Test Wrap</sub-title>
-    <desc lang="en">A complete wrap-up of the first Test between New Zealand and India at Basin Reserve, Wellington, featuring the key moments, standout performances and major talking points from the match.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
   </programme><programme start="20261126210000 +0000" stop="20261127060000 +0000" channel="SkySport1.nz">
     <title lang="en">BLACKCAPS v India</title>
     <sub-title lang="en">BLACKCAPS v India: 2nd Test D1</sub-title>
@@ -385066,128 +383715,10 @@ creatures that have overstayed their welcome (R)</desc>
     <rating system="BSA">
       <value>G</value>
     </rating>
-  </programme><programme start="20261126103000 +0000" stop="20261126123000 +0000" channel="SkySport2.nz">
-    <title lang="en">Rugby: Nations Cup</title>
-    <sub-title lang="en">NC: Georgia v USA</sub-title>
-    <desc lang="en">Coverage from Round 6 of the Nations Cup between Georgia and the USA at Mikheil Meshki Stadium, Tbilisi.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126123000 +0000" stop="20261126143000 +0000" channel="SkySport2.nz">
-    <title lang="en">Rugby: Nations Cup</title>
-    <sub-title lang="en">NC: Zimbabwe v Chile</sub-title>
-    <desc lang="en">Coverage from Round 6 of the Nations Cup between Zimbabwe and Chile at Stade Chanzy, Angouleme.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126143000 +0000" stop="20261126163000 +0000" channel="SkySport2.nz">
-    <title lang="en">A-League: Women</title>
-    <sub-title lang="en">ALW: Wanderers v Phoenix</sub-title>
-    <desc lang="en">Coverage from Round 6 of the Women's A-League as the Western Sydney Wanderers take on Wellington Phoenix at CommBank Stadium, Sydney.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126163000 +0000" stop="20261126170000 +0000" channel="SkySport2.nz">
-    <title lang="en">Late Braking</title>
-    <desc lang="en">TUE 24th NOV - Late Braking, the new Sky Sport motorsport show with Greg Murphy, brings fans the comments, controversies and opinions from drivers and experts on what happened, what's happening, and the excuses for why it all went wrong!</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126170000 +0000" stop="20261126183000 +0000" channel="SkySport2.nz">
-    <title lang="en">BLACKCAPS v India</title>
-    <sub-title lang="en">BLACKCAPS v India: 1st Test Wrap</sub-title>
-    <desc lang="en">A complete wrap-up of the first Test between New Zealand and India at Basin Reserve, Wellington, featuring the key moments, standout performances and major talking points from the match.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126183000 +0000" stop="20261126193000 +0000" channel="SkySport2.nz">
-    <title lang="en">A-League Highlights</title>
-    <sub-title lang="en">A-League Men Week 5 HLs</sub-title>
-    <desc lang="en">Goals and highlights from Week 5 of the 2026/2027 Men's A-League season.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126193000 +0000" stop="20261126203000 +0000" channel="SkySport2.nz">
-    <title lang="en">A-League Highlights</title>
-    <sub-title lang="en">A-League Women Week 6 HLs</sub-title>
-    <desc lang="en">Goals and highlights from Week 6 of the 2026/2027 Women's A-League season.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126203000 +0000" stop="20261126210000 +0000" channel="SkySport2.nz">
-    <title lang="en">The Crowd Goes Wild</title>
-    <desc lang="en">THU 26 NOV - Join the team for an alternative dose of sports news, delivering the best (and worst) sporting moments the only way they know how, with a little cheek!</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126210000 +0000" stop="20261126213000 +0000" channel="SkySport2.nz">
-    <title lang="en">FIA Formula One World Championship</title>
-    <sub-title lang="en">FIA Formula One: Paddock Uncut</sub-title>
-    <desc lang="en">A look ahead at all the action to come in the Qatar Grand Prix.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
   </programme><programme start="20261126213000 +0000" stop="20261127073000 +0000" channel="SkySport2.nz">
     <title lang="en">LIVE Supercars</title>
     <sub-title lang="en">Supercars</sub-title>
     <desc lang="en">LIVE: Supercars.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126113000 +0000" stop="20261126144500 +0000" channel="SkySport3.nz">
-    <title lang="en">Women's Big Bash League</title>
-    <sub-title lang="en">WBBL: Thunder v Strikers</sub-title>
-    <desc lang="en">Coverage from the Women's Big Bash League match 34 between the Sydney Thunder and Adelaide Strikers at Drummoyne Oval, Sydney.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126144500 +0000" stop="20261126150000 +0000" channel="SkySport3.nz">
-    <title lang="en">WM New Zealand Netball Series</title>
-    <sub-title lang="en">Silver Ferns v Net Blacks: G3 HLs</sub-title>
-    <desc lang="en">Highlights from Game 3 of the WM New Zealand Netball Series at Claudelands Arena, Hamilton, as the Silver Ferns take on the Net Blacks NZ Men’s in the thrilling final chapter of this three-game series.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126150000 +0000" stop="20261126160000 +0000" channel="SkySport3.nz">
-    <title lang="en">A-League Highlights</title>
-    <sub-title lang="en">A-League Men Week 5 HLs</sub-title>
-    <desc lang="en">Goals and highlights from Week 5 of the 2026/2027 Men's A-League season.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126160000 +0000" stop="20261126170000 +0000" channel="SkySport3.nz">
-    <title lang="en">A-League Highlights</title>
-    <sub-title lang="en">A-League Women Week 3 HLs</sub-title>
-    <desc lang="en">Goals and highlights from Week 3 of the 2026/2027 Women's A-League season.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126170000 +0000" stop="20261126173000 +0000" channel="SkySport3.nz">
-    <title lang="en">Australian PGA Championship</title>
-    <sub-title lang="en">Australian PGA Champ Round 1 Hls</sub-title>
-    <desc lang="en">Highlights of Round 1 BMW Australian PGA Championship held at The Lakes Golf Club in Sydney.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126173000 +0000" stop="20261126204500 +0000" channel="SkySport3.nz">
-    <title lang="en">Women's Big Bash League</title>
-    <sub-title lang="en">WBBL: Sixers v Stars</sub-title>
-    <desc lang="en">Coverage from the Women's Big Bash League match 35 between the Sydney Sixers and Melbourne Stars at North Sydney Oval, Sydney.</desc>
     <category lang="en">Episode</category>
     <rating system="BSA">
       <value>G</value>
@@ -385200,134 +383731,6 @@ creatures that have overstayed their welcome (R)</desc>
     <rating system="BSA">
       <value>G</value>
     </rating>
-  </programme><programme start="20261126120000 +0000" stop="20261126140000 +0000" channel="SkySport4.nz">
-    <title lang="en">A-League: Women</title>
-    <sub-title lang="en">ALW: Wanderers v Phoenix</sub-title>
-    <desc lang="en">Coverage from Round 6 of the Women's A-League as the Western Sydney Wanderers take on Wellington Phoenix at CommBank Stadium, Sydney.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126140000 +0000" stop="20261126141500 +0000" channel="SkySport4.nz">
-    <title lang="en">Premier League</title>
-    <sub-title lang="en">PL: Manchester City v Fulham Hls</sub-title>
-    <desc lang="en">Highlights from Matchweek 11 of the Premier League between Manchester City and Fulham at Etihad Stadium, Manchester.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126141500 +0000" stop="20261126143000 +0000" channel="SkySport4.nz">
-    <title lang="en">Premier League</title>
-    <sub-title lang="en">PL: Aston Villa v Sunderland Hls</sub-title>
-    <desc lang="en">Highlights from Matchweek 11 of the Premier League between Aston Villa and Sunderland at Villa Park, Birmingham.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126143000 +0000" stop="20261126144500 +0000" channel="SkySport4.nz">
-    <title lang="en">Premier League</title>
-    <sub-title lang="en">PL: Bournemouth v Nottingham Forest Hls</sub-title>
-    <desc lang="en">Highlights from Matchweek 11 of the Premier League between Bournemouth and Nottingham Forest at Vitality Stadium, Bournemouth.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126144500 +0000" stop="20261126150000 +0000" channel="SkySport4.nz">
-    <title lang="en">Premier League</title>
-    <sub-title lang="en">PL: Chelsea v Leeds United Hls</sub-title>
-    <desc lang="en">Highlights from Matchweek 11 of the Premier League between Chelsea and Leeds United at Stamford Bridge, London.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126150000 +0000" stop="20261126151500 +0000" channel="SkySport4.nz">
-    <title lang="en">Premier League</title>
-    <sub-title lang="en">PL: Coventry v Crystal Palace Hls</sub-title>
-    <desc lang="en">Highlights from Matchweek 11 of the Premier League between Coventry City and Crystal Palace at Coventry Building Society Arena.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126151500 +0000" stop="20261126153000 +0000" channel="SkySport4.nz">
-    <title lang="en">Premier League</title>
-    <sub-title lang="en">PL: Tottenham Hotspur v Ipswich Hls</sub-title>
-    <desc lang="en">Highlights from Matchweek 11 of the Premier League between Tottenham Hotspur and Ipswich Town at Tottenham Hotspur Stadium, London.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126153000 +0000" stop="20261126154500 +0000" channel="SkySport4.nz">
-    <title lang="en">Premier League</title>
-    <sub-title lang="en">PL: Newcastle United v Arsenal Hls</sub-title>
-    <desc lang="en">Highlights from Matchweek 11 of the Premier League between Newcastle United and Arsenal at St. James' Park, Newcastle upon Tyne.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126154500 +0000" stop="20261126160000 +0000" channel="SkySport4.nz">
-    <title lang="en">Premier League</title>
-    <sub-title lang="en">PL: Liverpool v Manchester United Hls</sub-title>
-    <desc lang="en">Highlights from Matchweek 11 of the Premier League between Liverpool and Manchester United at Anfield, Liverpool.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126160000 +0000" stop="20261126161500 +0000" channel="SkySport4.nz">
-    <title lang="en">Premier League</title>
-    <sub-title lang="en">PL: Brentford v Everton Hls</sub-title>
-    <desc lang="en">Highlights from Matchweek 11 of the Premier League between Brentford and Everton at Gtech Community Stadium, London.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126161500 +0000" stop="20261126163000 +0000" channel="SkySport4.nz">
-    <title lang="en">WM New Zealand Netball Series</title>
-    <sub-title lang="en">Silver Ferns v Net Blacks: G3 HLs</sub-title>
-    <desc lang="en">Highlights from Game 3 of the WM New Zealand Netball Series at Claudelands Arena, Hamilton, as the Silver Ferns take on the Net Blacks NZ Men’s in the thrilling final chapter of this three-game series.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126163000 +0000" stop="20261126170000 +0000" channel="SkySport4.nz">
-    <title lang="en">Tauihi Basketball Aotearoa</title>
-    <sub-title lang="en">Tauihi: Round 9 Hls</sub-title>
-    <desc lang="en">Highlights from Round 9 of Tauihi Basketball Aotearoa.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126170000 +0000" stop="20261126190000 +0000" channel="SkySport4.nz">
-    <title lang="en">Rugby: Nations Cup</title>
-    <sub-title lang="en">NC: Hong Kong v Tonga</sub-title>
-    <desc lang="en">Coverage from Round 6 of the Nations Cup between Hong Kong and Tonga at Kai Tak Youth Sports Ground, Hong Kong.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126190000 +0000" stop="20261126192000 +0000" channel="SkySport4.nz">
-    <title lang="en">Rugby: Nations Cup</title>
-    <sub-title lang="en">NC: Georgia v USA Hls</sub-title>
-    <desc lang="en">Highlights from Round 6 of the Nations Cup between Georgia and the USA at Mikheil Meshki Stadium, Tbilisi.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126192000 +0000" stop="20261126193500 +0000" channel="SkySport4.nz">
-    <title lang="en">Rugby: Nations Cup</title>
-    <sub-title lang="en">NC: Hong Kong v Tonga Hls</sub-title>
-    <desc lang="en">Highlights from Round 6 of the Nations Cup between Hong Kong and Tonga at Kai Tak Youth Sports Ground, Hong Kong.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126193500 +0000" stop="20261126195500 +0000" channel="SkySport4.nz">
-    <title lang="en">Rugby: Nations Cup</title>
-    <sub-title lang="en">NC: Spain v Samoa Hls</sub-title>
-    <desc lang="en">Highlights from Round 6 of the Nations Cup between Spain and Samoa in Estadio Ciudad de Malaga, Malaga.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
   </programme><programme start="20261126195500 +0000" stop="20261127020000 +0000" channel="SkySport4.nz">
     <title lang="en">Rugby League: Fijian Cup</title>
     <sub-title lang="en">Fijian Cup Nines D1</sub-title>
@@ -385336,46 +383739,6 @@ creatures that have overstayed their welcome (R)</desc>
     <category lang="en">Series</category>
     <rating system="BSA">
       <value>PG</value>
-    </rating>
-  </programme><programme start="20261126103000 +0000" stop="20261126123000 +0000" channel="SkySport5.nz">
-    <title lang="en">Australian PGA Championship</title>
-    <sub-title lang="en">Australian PGA Champ Round 1</sub-title>
-    <desc lang="en">Coverage of Round 1 of the BMW Australian PGA Championship held at The Lakes Golf Club in Sydney.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126123000 +0000" stop="20261126163000 +0000" channel="SkySport5.nz">
-    <title lang="en">Intl Cricket: Australia v England</title>
-    <sub-title lang="en">Australia v England: 2nd T20</sub-title>
-    <desc lang="en">Coverage of the second T20 International between Australia and England at Gold Coast Stadium, Gold Coast.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126163000 +0000" stop="20261126170000 +0000" channel="SkySport5.nz">
-    <title lang="en">Inside Sailing</title>
-    <sub-title lang="en">Inside Sailing Ep.11</sub-title>
-    <desc lang="en">From the elegance of super yachts to the toughness of dinghy racing, and to the extremes of kite surfing - set sail with Inside Sailing and the premier events from around the planet, and experience proper windswept action.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126170000 +0000" stop="20261126190000 +0000" channel="SkySport5.nz">
-    <title lang="en">Rugby World Cup 2027</title>
-    <sub-title lang="en">2023 RWC: France v South Africa QF</sub-title>
-    <desc lang="en">One of the most tense games of rugby in recent memory saw the World Cup hosts face off against the defending champions in the quarterfinals. Relive France taking on South Africa at the Stade de France in the 2023 Rugby World Cup.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126190000 +0000" stop="20261126210000 +0000" channel="SkySport5.nz">
-    <title lang="en">Sanzar NZ June Internationals</title>
-    <sub-title lang="en">2014: All Blacks v England</sub-title>
-    <desc lang="en">Ahead of the ABs taking on England at Twickenham in the Nations Championship, we go back to Forsyth Barr Stadium in 2014 for a 1-point thriller between two titans of world rugby.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
     </rating>
   </programme><programme start="20261126210000 +0000" stop="20261126230000 +0000" channel="SkySport5.nz">
     <title lang="en">Australian PGA Championship</title>
@@ -385418,80 +383781,6 @@ creatures that have overstayed their welcome (R)</desc>
     <rating system="BSA">
       <value>G</value>
     </rating>
-  </programme><programme start="20261126113000 +0000" stop="20261126123000 +0000" channel="SkySport6.nz">
-    <title lang="en">Golf: Queensland PGA</title>
-    <sub-title lang="en">Queensland PGA: Event Hls</sub-title>
-    <desc lang="en">Event highlights of the Queensland PGA Championship from Nudgee Golf Course, Kurrai Course, Brisbane.</desc>
-    <category lang="en">Episode</category>
-  </programme><programme start="20261126123000 +0000" stop="20261126133000 +0000" channel="SkySport6.nz">
-    <title lang="en">PGA Tour</title>
-    <sub-title lang="en">PGA Tour: Event Hls</sub-title>
-    <desc lang="en">Event Highlights of the PGA Tour: The Rsm Classic held at Sea Island Golf Club, St. Simons Island, USA.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126133000 +0000" stop="20261126143000 +0000" channel="SkySport6.nz">
-    <title lang="en">LPGA</title>
-    <sub-title lang="en">LPGA: Event Hls</sub-title>
-    <desc lang="en">Event highlights of the CME Group Tour Championship from Tiburon Golf Club, Naples, Florida.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126143000 +0000" stop="20261126163000 +0000" channel="SkySport6.nz">
-    <title lang="en">Australian PGA Championship</title>
-    <sub-title lang="en">Australian PGA Champ Round 1</sub-title>
-    <desc lang="en">Coverage of Round 1 of the BMW Australian PGA Championship held at The Lakes Golf Club in Sydney.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126163000 +0000" stop="20261126164500 +0000" channel="SkySport6.nz">
-    <title lang="en">Rugby: Nations Cup</title>
-    <sub-title lang="en">NC: Hong Kong v Tonga Hls</sub-title>
-    <desc lang="en">Highlights from Round 6 of the Nations Cup between Hong Kong and Tonga at Kai Tak Youth Sports Ground, Hong Kong.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126164500 +0000" stop="20261126170000 +0000" channel="SkySport6.nz">
-    <title lang="en">Rugby: Nations Cup</title>
-    <sub-title lang="en">NC: Spain v Samoa Hls</sub-title>
-    <desc lang="en">Highlights from Round 6 of the Nations Cup between Spain and Samoa in Estadio Ciudad de Malaga, Malaga.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126170000 +0000" stop="20261126173000 +0000" channel="SkySport6.nz">
-    <title lang="en">Inside Sailing</title>
-    <sub-title lang="en">Inside Sailing Ep.11</sub-title>
-    <desc lang="en">From the elegance of super yachts to the toughness of dinghy racing, and to the extremes of kite surfing - set sail with Inside Sailing and the premier events from around the planet, and experience proper windswept action.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126173000 +0000" stop="20261126193000 +0000" channel="SkySport6.nz">
-    <title lang="en">Australian PGA Championship</title>
-    <sub-title lang="en">Australian PGA Champ Round 1</sub-title>
-    <desc lang="en">Coverage of Round 1 of the BMW Australian PGA Championship held at The Lakes Golf Club in Sydney.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126193000 +0000" stop="20261126203000 +0000" channel="SkySport6.nz">
-    <title lang="en">Golf: Queensland PGA</title>
-    <sub-title lang="en">Queensland PGA: Event Hls</sub-title>
-    <desc lang="en">Event highlights of the Queensland PGA Championship from Nudgee Golf Course, Kurrai Course, Brisbane.</desc>
-    <category lang="en">Episode</category>
-  </programme><programme start="20261126203000 +0000" stop="20261126213000 +0000" channel="SkySport6.nz">
-    <title lang="en">PGA Tour</title>
-    <sub-title lang="en">PGA Tour: Event Hls</sub-title>
-    <desc lang="en">Event Highlights of the PGA Tour: The Rsm Classic held at Sea Island Golf Club, St. Simons Island, USA.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
   </programme><programme start="20261126213000 +0000" stop="20261126223000 +0000" channel="SkySport6.nz">
     <title lang="en">LPGA</title>
     <sub-title lang="en">LPGA: Event Hls</sub-title>
@@ -385504,46 +383793,6 @@ creatures that have overstayed their welcome (R)</desc>
     <title lang="en">WTGL</title>
     <sub-title lang="en">WTGL: Atlanta v Boston</sub-title>
     <desc lang="en">Coverage of the WTGL 2026 showdown. The Atlanta Drive GC take on the Boston Common Golf at the SoFi Center in Palm Beach Gardens, Florida.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126110000 +0000" stop="20261126130000 +0000" channel="SkySport7.nz">
-    <title lang="en">Premier League</title>
-    <sub-title lang="en">PL: Bournemouth v Nottingham Forest</sub-title>
-    <desc lang="en">Coverage from Matchweek 11 of the Premier League between Bournemouth and Nottingham Forest at Vitality Stadium, Bournemouth.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126130000 +0000" stop="20261126150000 +0000" channel="SkySport7.nz">
-    <title lang="en">Football: Women's Super League</title>
-    <sub-title lang="en">WSL: London City v Crystal Palace</sub-title>
-    <desc lang="en">Coverage of the Women's Super League Round 11 match between the London City Lionesses and Crystal Palace at the Copperjax Community Stadium in Bromley.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126150000 +0000" stop="20261126170000 +0000" channel="SkySport7.nz">
-    <title lang="en">Football: Women's Super League</title>
-    <sub-title lang="en">WSL: Everton v Brighton</sub-title>
-    <desc lang="en">Coverage of the Women's Super League Round 11 match between Everton and Brighton &amp; Hove Albion at Goodison Park in Liverpool.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126170000 +0000" stop="20261126191000 +0000" channel="SkySport7.nz">
-    <title lang="en">Women's AFL</title>
-    <sub-title lang="en">AFLW PF1: North Melbourne v Sydney</sub-title>
-    <desc lang="en">Coverage of the AFL Women's Preliminary Final 1 between North Melbourne and the Sydney Swans at IKON Park, Melbourne.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126191000 +0000" stop="20261126210500 +0000" channel="SkySport7.nz">
-    <title lang="en">Women's AFL</title>
-    <sub-title lang="en">AFLW PF2: Melbourne v Carlton</sub-title>
-    <desc lang="en">Coverage of the AFL Women's Preliminary Final 2 between Melbourne and Carlton at IKON Park, Melbourne.</desc>
     <category lang="en">Episode</category>
     <rating system="BSA">
       <value>PG</value>
@@ -385564,105 +383813,6 @@ creatures that have overstayed their welcome (R)</desc>
     <rating system="BSA">
       <value>PG</value>
     </rating>
-  </programme><programme start="20261126120000 +0000" stop="20261126130000 +0000" channel="SkySport8.nz">
-    <title lang="en">THE CATCH-UP SHOW</title>
-    <desc lang="en">EP14. The Catch-Up Show is your chance to relive the 'best bits'  from across the Premier League week with a compilation of all PLP content and programming.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126130000 +0000" stop="20261126133000 +0000" channel="SkySport8.nz">
-    <title lang="en">PL STORIES</title>
-    <desc lang="en">EP26: (Subbed) PEDRO PORRO. From his early days in Spain to life at Tottenham Hotspur, Pedro Porro reflects on the people and decisions that have shaped his career. We explore his development into an attacking full-back, the demands of his position and hi.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126133000 +0000" stop="20261126140000 +0000" channel="SkySport8.nz">
-    <title lang="en">THE BIG INTERVIEW</title>
-    <desc lang="en">EP15:. Extended sit-downs and more informal ‘out and about’ interview with the Premier League’s biggest stars, providing players with a platform to tell their story in their own words.</desc>
-    <category lang="en">Episode</category>
-    <category lang="en">Series</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126140000 +0000" stop="20261126143000 +0000" channel="SkySport8.nz">
-    <title lang="en">THE BIG INTERVIEW</title>
-    <desc lang="en">EP08: HAYDEN HACKNEY. From Middlesbrough ball boy to the Championship Player of the Season in 2025/26, Hayden Hackney tells Betty Glover about his start to life in the Premier League with Everton, the culmination of a lifetime of persistence and turning a.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126143000 +0000" stop="20261126150000 +0000" channel="SkySport8.nz">
-    <title lang="en">CLASSIC MATCH</title>
-    <desc lang="en">EVE v LIV. We delve into the Premier League archive to bring you a Classic Match from the 2013/2014 season.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126150000 +0000" stop="20261126153000 +0000" channel="SkySport8.nz">
-    <title lang="en">PL STORIES</title>
-    <desc lang="en">EP24: MIKEL ARTETA. We explore Mikel Arteta’s impact at Arsenal and the managerial approach behind his success, reflecting on how his upbringing and football education in the Basque region shaped his thinking. We examine his tactics, how he develops playe.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126153000 +0000" stop="20261126163000 +0000" channel="SkySport8.nz">
-    <title lang="en">GOALS OF THE SEASON</title>
-    <desc lang="en">2015/2016 (GB: KANE). We take a look back at some of the most spectacular and important goals from previous Premier League seasons.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126163000 +0000" stop="20261126170000 +0000" channel="SkySport8.nz">
-    <title lang="en">REWIND</title>
-    <desc lang="en">EP08: DARREN BENT: MY PREMIER LEAGUE YEARS. Darren Bent is one of a select number of players to have scored a century of goals in the Premier League. The prolific striker recalls his days at Ipswich, Charlton, Spurs, Sunderland, and Aston Villa and the go.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126170000 +0000" stop="20261126180000 +0000" channel="SkySport8.nz">
-    <title lang="en">THE CATCH-UP SHOW</title>
-    <desc lang="en">EP14. The Catch-Up Show is your chance to relive the 'best bits'  from across the Premier League week with a compilation of all PLP content and programming.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126180000 +0000" stop="20261126190000 +0000" channel="SkySport8.nz">
-    <title lang="en">REVIEW</title>
-    <desc lang="en">MW11. An extensive recap of Matchweek 11, showcasing the thrills, spills and major talking points from each Premier League fixture.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126190000 +0000" stop="20261126193000 +0000" channel="SkySport8.nz">
-    <title lang="en">THE BIG INTERVIEW</title>
-    <desc lang="en">EP15:. Extended sit-downs and more informal ‘out and about’ interview with the Premier League’s biggest stars, providing players with a platform to tell their story in their own words.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126193000 +0000" stop="20261126200000 +0000" channel="SkySport8.nz">
-    <title lang="en">PL STORIES</title>
-    <desc lang="en">EP26: (Subbed) PEDRO PORRO. From his early days in Spain to life at Tottenham Hotspur, Pedro Porro reflects on the people and decisions that have shaped his career. We explore his development into an attacking full-back, the demands of his position and hi.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126200000 +0000" stop="20261126210000 +0000" channel="SkySport8.nz">
-    <title lang="en">PL MOMENTS</title>
-    <desc lang="en">EP10: PATRICK VIEIRA. Patrick Vieira revisits the defining moments of his legendary Premier League career, counting down the 10 greatest memories from his time in England. From fierce rivalries and title triumphs to unforgettable performances in midfield,.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126210000 +0000" stop="20261126213000 +0000" channel="SkySport8.nz">
-    <title lang="en">NETBUSTERS</title>
-    <desc lang="en">MW11. A fast-paced music and commentary driven ISO angle highlights show featuring every game and every goal from each match round.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
   </programme><programme start="20261126213000 +0000" stop="20261126223000 +0000" channel="SkySport8.nz">
     <title lang="en">THE CATCH-UP SHOW</title>
     <desc lang="en">EP14. The Catch-Up Show is your chance to relive the 'best bits'  from across the Premier League week with a compilation of all PLP content and programming.</desc>
@@ -385680,133 +383830,6 @@ creatures that have overstayed their welcome (R)</desc>
   </programme><programme start="20261126230000 +0000" stop="20261127010000 +0000" channel="SkySport8.nz">
     <title lang="en">CLASSIC MATCH</title>
     <desc lang="en">SUN v TOT. We delve into the Premier League archive to bring you a Classic Match from the 2009/2010 season.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126120000 +0000" stop="20261126140000 +0000" channel="SkySport9.nz">
-    <title lang="en">Tauihi Basketball Aotearoa</title>
-    <sub-title lang="en">Tauihi: Queens v Hoiho</sub-title>
-    <desc lang="en">Coverage from Round 9 of Tauihi Basketball Aotearoa between the Tokomanawa Queens and Southern Hoiho at Te Rauparaha Arena, Porirua.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126140000 +0000" stop="20261126141500 +0000" channel="SkySport9.nz">
-    <title lang="en">WM New Zealand Netball Series</title>
-    <sub-title lang="en">Silver Ferns v Net Blacks: G3 HLs</sub-title>
-    <desc lang="en">Highlights from Game 3 of the WM New Zealand Netball Series at Claudelands Arena, Hamilton, as the Silver Ferns take on the Net Blacks NZ Men’s in the thrilling final chapter of this three-game series.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126141500 +0000" stop="20261126160000 +0000" channel="SkySport9.nz">
-    <title lang="en">Grand Slam Of Darts</title>
-    <sub-title lang="en">Grand Slam of Darts: D9 Eve</sub-title>
-    <desc lang="en">Coverage of Grand Slam of Darts 2026, Day 9, evening session held at Aldersley Leisure Village, Wolverhampton.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme><programme start="20261126160000 +0000" stop="20261126170000 +0000" channel="SkySport9.nz">
-    <title lang="en">Between Two Posts</title>
-    <desc lang="en">TUE 24 NOV - Not your typical rugby show as Sean, Morgs and Hoilesy return with sharp analysis, big stories and plenty of banter as they break down each weekend’s rugby action, joined by special guests for insights on and off the field.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126170000 +0000" stop="20261126171500 +0000" channel="SkySport9.nz">
-    <title lang="en">Premier League</title>
-    <sub-title lang="en">PL: Manchester City v Fulham Hls</sub-title>
-    <desc lang="en">Highlights from Matchweek 11 of the Premier League between Manchester City and Fulham at Etihad Stadium, Manchester.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126171500 +0000" stop="20261126173000 +0000" channel="SkySport9.nz">
-    <title lang="en">Premier League</title>
-    <sub-title lang="en">PL: Aston Villa v Sunderland Hls</sub-title>
-    <desc lang="en">Highlights from Matchweek 11 of the Premier League between Aston Villa and Sunderland at Villa Park, Birmingham.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126173000 +0000" stop="20261126174500 +0000" channel="SkySport9.nz">
-    <title lang="en">Premier League</title>
-    <sub-title lang="en">PL: Bournemouth v Nottingham Forest Hls</sub-title>
-    <desc lang="en">Highlights from Matchweek 11 of the Premier League between Bournemouth and Nottingham Forest at Vitality Stadium, Bournemouth.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126174500 +0000" stop="20261126180000 +0000" channel="SkySport9.nz">
-    <title lang="en">Premier League</title>
-    <sub-title lang="en">PL: Chelsea v Leeds United Hls</sub-title>
-    <desc lang="en">Highlights from Matchweek 11 of the Premier League between Chelsea and Leeds United at Stamford Bridge, London.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126180000 +0000" stop="20261126181500 +0000" channel="SkySport9.nz">
-    <title lang="en">Premier League</title>
-    <sub-title lang="en">PL: Coventry v Crystal Palace Hls</sub-title>
-    <desc lang="en">Highlights from Matchweek 11 of the Premier League between Coventry City and Crystal Palace at Coventry Building Society Arena.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126181500 +0000" stop="20261126183000 +0000" channel="SkySport9.nz">
-    <title lang="en">Premier League</title>
-    <sub-title lang="en">PL: Tottenham Hotspur v Ipswich Hls</sub-title>
-    <desc lang="en">Highlights from Matchweek 11 of the Premier League between Tottenham Hotspur and Ipswich Town at Tottenham Hotspur Stadium, London.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126183000 +0000" stop="20261126184500 +0000" channel="SkySport9.nz">
-    <title lang="en">Premier League</title>
-    <sub-title lang="en">PL: Newcastle United v Arsenal Hls</sub-title>
-    <desc lang="en">Highlights from Matchweek 11 of the Premier League between Newcastle United and Arsenal at St. James' Park, Newcastle upon Tyne.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126184500 +0000" stop="20261126190000 +0000" channel="SkySport9.nz">
-    <title lang="en">Premier League</title>
-    <sub-title lang="en">PL: Liverpool v Manchester United Hls</sub-title>
-    <desc lang="en">Highlights from Matchweek 11 of the Premier League between Liverpool and Manchester United at Anfield, Liverpool.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126190000 +0000" stop="20261126191500 +0000" channel="SkySport9.nz">
-    <title lang="en">Premier League</title>
-    <sub-title lang="en">PL: Brentford v Everton Hls</sub-title>
-    <desc lang="en">Highlights from Matchweek 11 of the Premier League between Brentford and Everton at Gtech Community Stadium, London.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126191500 +0000" stop="20261126193500 +0000" channel="SkySport9.nz">
-    <title lang="en">Football: Women's Super League</title>
-    <sub-title lang="en">WSL: Arsenal v West Ham Hls</sub-title>
-    <desc lang="en">Highlights of the Women's Super League Round 11 match between Arsenal and West Ham United at the Emirates Stadium in London.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126193500 +0000" stop="20261126195500 +0000" channel="SkySport9.nz">
-    <title lang="en">Football: Women's Super League</title>
-    <sub-title lang="en">WSL: London City v Crystal Palace Hls</sub-title>
-    <desc lang="en">Highlights of the Women's Super League Round 11 match between the London City Lionesses and Crystal Palace at the Copperjax Community Stadium in Bromley.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme><programme start="20261126195500 +0000" stop="20261126215500 +0000" channel="SkySport9.nz">
-    <title lang="en">Rugby: Nations Cup</title>
-    <sub-title lang="en">NC: Spain v Samoa</sub-title>
-    <desc lang="en">Coverage from Round 6 of the Nations Cup between Spain and Samoa in Estadio Ciudad de Malaga, Malaga.</desc>
     <category lang="en">Episode</category>
     <rating system="BSA">
       <value>G</value>
@@ -1807394,4 +1805417,1100 @@ Action from the last 16 of the 36 Vegas Mixed Pairs, as the two UP No.1s Declan 
     <title>No Data</title>
     <desc>https://iptv-epg.org/help</desc>
     <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW"/>
+  </programme><programme start="20261206170000 +0000" stop="20261206173000 +0000" channel="mjh-three">
+    <title>My Lottery Dream Home</title>
+    <sub-title>Winning Big In Florida</sub-title>
+    <desc>A couple who won big are ready to buy big in Cape Coral, Florida. They call on David Bromstad's real estate expertise to help find their dream home.</desc>
+    <date>2019</date>
+    <category>Factual</category>
+    <orig-language>English</orig-language>
+    <icon src="https://images.skyone.co.nz/mac/479214/DAM/950E0311-8857-461F-861A955B9EA0399D.jpg"/>
+    <url>https://www.threenow.co.nz/shows/my-lottery-dream-home/S3445-642</url>
+    <country>United States</country>
+    <episode-num system="dd_progid">EPmac_sh_107787.mac_11935297</episode-num>
+    <episode-num system="xmltv_ns">6.5.0</episode-num>
+    <episode-num system="themoviedb.org">series/77684</episode-num>
+    <episode-num system="original-air-date">2026-11-28 18:21:13</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <subtitle type="teletext">
+      <language>English (NZ)</language>
+    </subtitle>
+    <rating system="NZ">
+      <value>G</value>
+    </rating>
+    <star-rating>
+      <value>6.4/10</value>
+    </star-rating>
+    <image type="poster" size="3" orient="P">https://images.skyone.co.nz/mac/479214/DAM/950E0311-8857-461F-861A955B9EA0399D.jpg</image>
+    <image type="backdrop" size="3" orient="L">https://images.skyone.co.nz/mac/479214/DAM/72073AD9-567F-4761-AF739536AABF1124.jpg</image>
+    <image type="still" size="3" orient="L">https://images.skyone.co.nz/mac/479214/DAM/7E43D032-ECBC-4482-81635FE4180AF0A3.JPG</image>
+  </programme><programme start="20261206173000 +0000" stop="20261206180000 +0000" channel="mjh-three">
+    <title>Herald Now Business</title>
+    <desc>Join Herald NOW Business with host Garth Bray as he brings you the business news of the day, subject matter expert interviews, along with local and global thought leaders.</desc>
+    <date>2025</date>
+    <category>News</category>
+    <icon src="https://images.skyone.co.nz/mac/479214/DAM/1ED12D89-A88E-475E-B63FE0392E5FB37F.jpg"/>
+    <episode-num system="dd_progid">EPmac_sh_180854.mac_11940004</episode-num>
+    <episode-num system="xmltv_ns">0.0.0</episode-num>
+    <episode-num system="original-air-date">2026-08-03 18:30:00</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <live/>
+    <subtitle type="teletext">
+      <language>English (NZ)</language>
+    </subtitle>
+    <image type="poster" size="3" orient="P">https://images.skyone.co.nz/mac/479214/DAM/1ED12D89-A88E-475E-B63FE0392E5FB37F.jpg</image>
+    <image type="backdrop" size="3" orient="L">https://images.skyone.co.nz/mac/479214/DAM/01C3DB34-1E57-43F3-A4D540E6FFAF972A.jpg</image>
+    <image type="still" size="3" orient="L">https://mac-images.digital.skyone.co.nz/v3/479214/DAM/13BF115E-05E6-4BD3-851FB13422C02EE4.jpg?width=[width]&amp;height=[height]&amp;crop=auto</image>
+  </programme><programme start="20261206180000 +0000" stop="20261206200000 +0000" channel="mjh-three">
+    <title>Ryan Bridge TODAY</title>
+    <desc>Join Ryan Bridge TODAY with host Ryan Bridge as he brings you the day's news, interviews and panel discussions live from the NZ Herald newsroom.</desc>
+    <date>2026</date>
+    <category>News</category>
+    <icon src="https://images.skyone.co.nz/mac/479214/DAM/737AB8F1-C850-4AD6-8C0B2225122AA093.jpg"/>
+    <episode-num system="dd_progid">EPmac_sh_180794.mac_11940522</episode-num>
+    <episode-num system="xmltv_ns">0.0.0</episode-num>
+    <episode-num system="original-air-date">2026-08-03 19:00:00</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <live/>
+    <subtitle type="teletext">
+      <language>English (NZ)</language>
+    </subtitle>
+    <image type="poster" size="3" orient="P">https://images.skyone.co.nz/mac/479214/DAM/737AB8F1-C850-4AD6-8C0B2225122AA093.jpg</image>
+    <image type="backdrop" size="3" orient="L">https://images.skyone.co.nz/mac/479214/DAM/60F5E0E3-2E65-4073-A9C29AAE12ED729F.jpg</image>
+    <image type="still" size="3" orient="L">https://mac-images.digital.skyone.co.nz/v3/479214/DAM/A8622B3F-E27A-4E26-AA3610D1DD79A711.jpg?width=[width]&amp;height=[height]&amp;crop=auto</image>
+  </programme><programme start="20261206200000 +0000" stop="20261206213500 +0000" channel="mjh-three">
+    <title>Infomercials</title>
+    <desc>Infomercials</desc>
+    <category>Entertainment</category>
+    <category>Movie</category>
+    <icon src="https://images.nzxmltv.com/posters/infomercials_three.jpg"/>
+    <url>https://www.skygo.co.nz/movie/mac_11317297</url>
+    <episode-num system="dd_progid">EPmac_11317297.mac_11317297</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitle type="teletext">
+      <language>English (NZ)</language>
+    </subtitle>
+    <rating system="NZ">
+      <value>G</value>
+    </rating>
+    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/infomercials_three.jpg</image>
+  </programme><programme start="20261206213500 +0000" stop="20261206223000 +0000" channel="mjh-three">
+    <title>Home Town</title>
+    <sub-title>Mississippi Made</sub-title>
+    <desc>Ben and Erin present a woman moving to Laurel with two houses. They're on a mission to bring a little bit of local Mississippi into her home.</desc>
+    <date>2024</date>
+    <category>Factual</category>
+    <orig-language>English</orig-language>
+    <icon src="https://images.skyone.co.nz/mac/479214/DAM/82DE73CD-B819-4889-82530955EA56BBC9.jpg"/>
+    <url>https://www.threenow.co.nz/shows/home-town/S2956-214</url>
+    <country>United States</country>
+    <episode-num system="dd_progid">EPmac_sh_132459.mac_11976376</episode-num>
+    <episode-num system="xmltv_ns">5.17.0</episode-num>
+    <episode-num system="themoviedb.org">series/71359</episode-num>
+    <episode-num system="original-air-date">2026-12-06 21:35:00</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitle type="teletext">
+      <language>English (NZ)</language>
+    </subtitle>
+    <rating system="NZ">
+      <value>G</value>
+    </rating>
+    <star-rating>
+      <value>6.2/10</value>
+    </star-rating>
+    <image type="poster" size="3" orient="P">https://images.skyone.co.nz/mac/479214/DAM/82DE73CD-B819-4889-82530955EA56BBC9.jpg</image>
+    <image type="backdrop" size="3" orient="L">https://images.skyone.co.nz/mac/479214/DAM/4B660532-3BE0-4EE5-99F1C0759DD3B469.jpg</image>
+    <image type="still" size="3" orient="L">https://images.skyone.co.nz/mac/479214/DAM/3EE88D58-9C38-4909-88E0D5E982D30F2B.jpg</image>
+  </programme><programme start="20261206123000 +0000" stop="20261206130000 +0000" channel="mjh-tvnz-1">
+    <title>Infomercials</title>
+    <desc>Infomercials</desc>
+    <category>Advertisement/Shopping</category>
+    <icon src="https://images.nzxmltv.com/posters/infomercials_tvnz1.jpg"/>
+    <episode-num system="dd_progid">EPmac_sh_ptc1564315203.mac_ptc1155428153</episode-num>
+    <episode-num system="original-air-date">2026-12-06 12:30:00</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitle type="teletext">
+      <language>English (NZ)</language>
+    </subtitle>
+    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/infomercials_tvnz1.jpg</image>
+  </programme><programme start="20261206130000 +0000" stop="20261206133000 +0000" channel="mjh-tvnz-1">
+    <title>Infomercials</title>
+    <desc>Infomercials</desc>
+    <category>Advertisement/Shopping</category>
+    <icon src="https://images.nzxmltv.com/posters/infomercials_tvnz1.jpg"/>
+    <episode-num system="dd_progid">EPmac_sh_ptc1564315203.mac_ptc2109234734</episode-num>
+    <episode-num system="original-air-date">2026-12-06 13:00:00</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitle type="teletext">
+      <language>English (NZ)</language>
+    </subtitle>
+    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/infomercials_tvnz1.jpg</image>
+  </programme><programme start="20261206133000 +0000" stop="20261206140000 +0000" channel="mjh-tvnz-1">
+    <title>Infomercials</title>
+    <desc>Infomercials</desc>
+    <category>Advertisement/Shopping</category>
+    <icon src="https://images.nzxmltv.com/posters/infomercials_tvnz1.jpg"/>
+    <episode-num system="dd_progid">EPmac_sh_ptc1564315203.mac_ptc1572186052</episode-num>
+    <episode-num system="original-air-date">2026-12-06 13:30:00</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitle type="teletext">
+      <language>English (NZ)</language>
+    </subtitle>
+    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/infomercials_tvnz1.jpg</image>
+  </programme><programme start="20261206140000 +0000" stop="20261206143000 +0000" channel="mjh-tvnz-1">
+    <title>Infomercials</title>
+    <desc>Infomercials</desc>
+    <category>Advertisement/Shopping</category>
+    <icon src="https://images.nzxmltv.com/posters/infomercials_tvnz1.jpg"/>
+    <episode-num system="dd_progid">EPmac_sh_ptc1564315203.mac_ptc459651929</episode-num>
+    <episode-num system="original-air-date">2026-12-06 14:00:00</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitle type="teletext">
+      <language>English (NZ)</language>
+    </subtitle>
+    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/infomercials_tvnz1.jpg</image>
+  </programme><programme start="20261206143000 +0000" stop="20261206150000 +0000" channel="mjh-tvnz-1">
+    <title>Infomercials</title>
+    <desc>Infomercials</desc>
+    <category>Advertisement/Shopping</category>
+    <icon src="https://images.nzxmltv.com/posters/infomercials_tvnz1.jpg"/>
+    <episode-num system="dd_progid">EPmac_sh_ptc1564315203.mac_ptc1724160055</episode-num>
+    <episode-num system="original-air-date">2026-12-06 14:30:00</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitle type="teletext">
+      <language>English (NZ)</language>
+    </subtitle>
+    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/infomercials_tvnz1.jpg</image>
+  </programme><programme start="20261206150000 +0000" stop="20261206153000 +0000" channel="mjh-tvnz-1">
+    <title>Infomercials</title>
+    <desc>Infomercials</desc>
+    <category>Advertisement/Shopping</category>
+    <icon src="https://images.nzxmltv.com/posters/infomercials_tvnz1.jpg"/>
+    <episode-num system="dd_progid">EPmac_sh_ptc1564315203.mac_ptc845461579</episode-num>
+    <episode-num system="original-air-date">2026-12-06 15:00:00</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitle type="teletext">
+      <language>English (NZ)</language>
+    </subtitle>
+    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/infomercials_tvnz1.jpg</image>
+  </programme><programme start="20261206153000 +0000" stop="20261206160000 +0000" channel="mjh-tvnz-1">
+    <title>Infomercials</title>
+    <desc>Infomercials</desc>
+    <category>Advertisement/Shopping</category>
+    <icon src="https://images.nzxmltv.com/posters/infomercials_tvnz1.jpg"/>
+    <episode-num system="dd_progid">EPmac_sh_ptc1564315203.mac_ptc645336256</episode-num>
+    <episode-num system="original-air-date">2026-12-06 15:30:00</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitle type="teletext">
+      <language>English (NZ)</language>
+    </subtitle>
+    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/infomercials_tvnz1.jpg</image>
+  </programme><programme start="20261206160000 +0000" stop="20261206163000 +0000" channel="mjh-tvnz-1">
+    <title>Infomercials</title>
+    <desc>Infomercials</desc>
+    <category>Advertisement/Shopping</category>
+    <icon src="https://images.nzxmltv.com/posters/infomercials_tvnz1.jpg"/>
+    <episode-num system="dd_progid">EPmac_sh_ptc1564315203.mac_ptc729413637</episode-num>
+    <episode-num system="original-air-date">2026-12-06 16:00:00</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitle type="teletext">
+      <language>English (NZ)</language>
+    </subtitle>
+    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/infomercials_tvnz1.jpg</image>
+  </programme><programme start="20261206163000 +0000" stop="20261206170000 +0000" channel="mjh-tvnz-1">
+    <title>Infomercials</title>
+    <desc>Infomercials</desc>
+    <category>Advertisement/Shopping</category>
+    <icon src="https://images.nzxmltv.com/posters/infomercials_tvnz1.jpg"/>
+    <episode-num system="dd_progid">EPmac_sh_ptc1564315203.mac_ptc850186072</episode-num>
+    <episode-num system="original-air-date">2026-12-06 16:30:00</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitle type="teletext">
+      <language>English (NZ)</language>
+    </subtitle>
+    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/infomercials_tvnz1.jpg</image>
+  </programme><programme start="20261206170000 +0000" stop="20261206173000 +0000" channel="mjh-tvnz-1">
+    <title>BNZ Business Breakfast</title>
+    <desc>Join BNZ Business Breakfast for a sharp, authoritative start to the business day. In just 30 minutes we set the agenda - fast, focused, and forward-looking.</desc>
+    <date>2026</date>
+    <category>News/Current Affairs</category>
+    <icon src="https://img-store-prod.switch.tv/images/50915c50-eb86-46a6-9b19-bca04104b4cf/0-16x9.jpg%3Fwidth%3D1000"/>
+    <url>https://www.tvnz.co.nz/tvseries/bnz-business-breakfast</url>
+    <episode-num system="dd_progid">EPmac_sh_ptc79981881.mac_ptc217024413</episode-num>
+    <episode-num system="original-air-date">2026-12-06 17:00:00</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitle type="teletext">
+      <language>English (NZ)</language>
+    </subtitle>
+    <image type="poster" size="3" orient="L">https://img-store-prod.switch.tv/images/50915c50-eb86-46a6-9b19-bca04104b4cf/0-16x9.jpg%3Fwidth%3D1000</image>
+    <image type="backdrop" size="3" orient="L">https://img-store-prod.switch.tv/images/50915c50-eb86-46a6-9b19-bca04104b4cf/0-16x9.jpg%3Fwidth%3D1000</image>
+  </programme><programme start="20261206173000 +0000" stop="20261206200000 +0000" channel="mjh-tvnz-1">
+    <title>Breakfast</title>
+    <desc>Start your day off right as the Breakfast team brings you all the latest in news, weather, sport and entertainment.</desc>
+    <category>News/Current Affairs</category>
+    <orig-language>English</orig-language>
+    <icon src="https://img-store-prod.switch.tv/images/e32f874c-3991-4212-9cfd-ce358b1efb99/Breakfast_2026_Showtile_v2.png.c2e3d4faed228dd850e07f9040ff99e6.jpg"/>
+    <url>https://www.tvnz.co.nz/tvseries/breakfast</url>
+    <country>Philippines</country>
+    <episode-num system="dd_progid">EPmac_sh_ptc186140459.mac_ptc1340487030</episode-num>
+    <episode-num system="themoviedb.org">series/15274</episode-num>
+    <episode-num system="original-air-date">2026-12-06 17:30:00</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitle type="teletext">
+      <language>English (NZ)</language>
+    </subtitle>
+    <star-rating>
+      <value>0.0/10</value>
+    </star-rating>
+    <image type="poster" size="3" orient="L">https://img-store-prod.switch.tv/images/e32f874c-3991-4212-9cfd-ce358b1efb99/Breakfast_2026_Showtile_v2.png.c2e3d4faed228dd850e07f9040ff99e6.jpg</image>
+    <image type="backdrop" size="3" orient="L">https://img-store-prod.switch.tv/images/65c1b8cc-9ea4-445b-b293-a19e56886ee6/Breakfast_2026_Cover_Image.png.7462f63dc05f280f1455153cb3b747b1.jpg%3Fwidth%3D800%26height%3D450</image>
+  </programme><programme start="20261206200000 +0000" stop="20261206210000 +0000" channel="mjh-tvnz-1">
+    <title>Lingo</title>
+    <desc>Quiz show hosted by Adil Ray in which three pairs of contestants use their powers of deduction to work out words that appear in the Lingo grids and Puzzlewords.</desc>
+    <date>2021</date>
+    <category>Game Show/Quiz/Contest</category>
+    <orig-language>English</orig-language>
+    <icon src="https://image.tmdb.org/t/p/original/q2wGmDu29yJeIcoJnncICuy2ayt.jpg"/>
+    <url>https://www.tvnz.co.nz/tvseries/lingo</url>
+    <country>United Kingdom</country>
+    <episode-num system="dd_progid">EPmac_sh_ptc12333905.mac_ptc1246883229</episode-num>
+    <episode-num system="themoviedb.org">series/116129</episode-num>
+    <episode-num system="original-air-date">2026-12-06 20:00:00</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitle type="teletext">
+      <language>English (NZ)</language>
+    </subtitle>
+    <rating system="NZ">
+      <value>G</value>
+    </rating>
+    <star-rating>
+      <value>6.0/10</value>
+    </star-rating>
+    <image type="poster" size="3" orient="P">https://image.tmdb.org/t/p/original/q2wGmDu29yJeIcoJnncICuy2ayt.jpg</image>
+    <image type="backdrop" size="3" orient="L">https://image.tmdb.org/t/p/original/qtzr0L40wBJqc6LO47J71GPv937.jpg</image>
+  </programme><programme start="20261206210000 +0000" stop="20261206220000 +0000" channel="mjh-tvnz-1">
+    <title>Tipping Point</title>
+    <desc>Fantastic quiz show in which four players take on a machine in the hopes of winning its 10,000 pounds jackpot. Only one can win!</desc>
+    <date>2012</date>
+    <category>Entertainment</category>
+    <orig-language>English</orig-language>
+    <icon src="https://image.tmdb.org/t/p/original/wMOFdn5vJ9ET1gAWgFqPfjED2i0.jpg"/>
+    <url>https://www.tvnz.co.nz/tvseries/tipping-point</url>
+    <country>United Kingdom</country>
+    <episode-num system="dd_progid">EPmac_sh_ptc29696951.mac_ptc1521382155</episode-num>
+    <episode-num system="themoviedb.org">series/56926</episode-num>
+    <episode-num system="original-air-date">2026-12-06 21:00:00</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitle type="teletext">
+      <language>English (NZ)</language>
+    </subtitle>
+    <rating system="NZ">
+      <value>G</value>
+    </rating>
+    <star-rating>
+      <value>6.1/10</value>
+    </star-rating>
+    <image type="poster" size="3" orient="P">https://image.tmdb.org/t/p/original/wMOFdn5vJ9ET1gAWgFqPfjED2i0.jpg</image>
+    <image type="backdrop" size="3" orient="L">https://image.tmdb.org/t/p/original/tfIQAHP3xvpYdt5V6ZUu4v8Ag6i.jpg</image>
+  </programme><programme start="20261206220000 +0000" stop="20261206230000 +0000" channel="mjh-tvnz-1">
+    <title>The Chase</title>
+    <desc>It's game on as teams of complete strangers work together to win money and try and defeat the Chaser, a ruthless quiz genius, who wants to leave them with nothing!</desc>
+    <date>2009</date>
+    <category>Game Show/Quiz/Contest</category>
+    <orig-language>English</orig-language>
+    <icon src="https://image.tmdb.org/t/p/original/rPg5T51DAHn7tANKgOVtMG5JQdN.jpg"/>
+    <url>https://www.tvnz.co.nz/tvseries/the-chase</url>
+    <country>United Kingdom</country>
+    <episode-num system="dd_progid">EPmac_sh_ptc1927921065.mac_ptc1311850511</episode-num>
+    <episode-num system="themoviedb.org">series/21502</episode-num>
+    <episode-num system="original-air-date">2026-12-06 22:00:00</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitle type="teletext">
+      <language>English (NZ)</language>
+    </subtitle>
+    <rating system="NZ">
+      <value>G</value>
+    </rating>
+    <star-rating>
+      <value>6.5/10</value>
+    </star-rating>
+    <image type="poster" size="3" orient="P">https://image.tmdb.org/t/p/original/rPg5T51DAHn7tANKgOVtMG5JQdN.jpg</image>
+    <image type="backdrop" size="3" orient="L">https://image.tmdb.org/t/p/original/gzqOVv4s5IZEK61y2bckbgisJP3.jpg</image>
+  </programme><programme start="20261206134500 +0000" stop="20261206150000 +0000" channel="mjh-tvnz-2">
+    <title>TVNZ2 Quiz</title>
+    <desc>TVNZ2 Quiz</desc>
+    <category>Advertisement/Shopping</category>
+    <icon src="https://images.nzxmltv.com/posters/tvnz2-quiz_tvnz2.jpg"/>
+    <episode-num system="dd_progid">EPmac_sh_ptc34338410.mac_ptc34318437</episode-num>
+    <episode-num system="original-air-date">2026-12-06 13:45:00</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <new/>
+    <subtitle type="teletext">
+      <language>English (NZ)</language>
+    </subtitle>
+    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/tvnz2-quiz_tvnz2.jpg</image>
+  </programme><programme start="20261206150000 +0000" stop="20261206153000 +0000" channel="mjh-tvnz-2">
+    <title>Infomercial</title>
+    <desc>Infomercial</desc>
+    <category>Advertisement/Shopping</category>
+    <icon src="https://images.nzxmltv.com/posters/infomercial_tvnz2.jpg"/>
+    <episode-num system="dd_progid">EPmac_sh_ptc1466170275.mac_ptc22439551</episode-num>
+    <episode-num system="original-air-date">2026-12-06 15:00:00</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <new/>
+    <subtitle type="teletext">
+      <language>English (NZ)</language>
+    </subtitle>
+    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/infomercial_tvnz2.jpg</image>
+  </programme><programme start="20261206153000 +0000" stop="20261206160000 +0000" channel="mjh-tvnz-2">
+    <title>Infomercial</title>
+    <desc>Infomercial</desc>
+    <category>Advertisement/Shopping</category>
+    <icon src="https://images.nzxmltv.com/posters/infomercial_tvnz2.jpg"/>
+    <episode-num system="dd_progid">EPmac_sh_ptc1466170275.mac_ptc317756792</episode-num>
+    <episode-num system="original-air-date">2026-12-06 15:30:00</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <new/>
+    <subtitle type="teletext">
+      <language>English (NZ)</language>
+    </subtitle>
+    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/infomercial_tvnz2.jpg</image>
+  </programme><programme start="20261206160000 +0000" stop="20261206163000 +0000" channel="mjh-tvnz-2">
+    <title>Infomercial</title>
+    <desc>Infomercial</desc>
+    <category>Advertisement/Shopping</category>
+    <icon src="https://images.nzxmltv.com/posters/infomercial_tvnz2.jpg"/>
+    <episode-num system="dd_progid">EPmac_sh_ptc1466170275.mac_ptc16632934</episode-num>
+    <episode-num system="original-air-date">2026-12-06 16:00:00</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <new/>
+    <subtitle type="teletext">
+      <language>English (NZ)</language>
+    </subtitle>
+    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/infomercial_tvnz2.jpg</image>
+  </programme><programme start="20261206163000 +0000" stop="20261206170000 +0000" channel="mjh-tvnz-2">
+    <title>Infomercial</title>
+    <desc>Infomercial</desc>
+    <category>Advertisement/Shopping</category>
+    <icon src="https://images.nzxmltv.com/posters/infomercial_tvnz2.jpg"/>
+    <episode-num system="dd_progid">EPmac_sh_ptc1466170275.mac_ptc1931543934</episode-num>
+    <episode-num system="original-air-date">2026-12-06 16:30:00</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <new/>
+    <subtitle type="teletext">
+      <language>English (NZ)</language>
+    </subtitle>
+    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/infomercial_tvnz2.jpg</image>
+  </programme><programme start="20261206170000 +0000" stop="20261206172500 +0000" channel="mjh-tvnz-2">
+    <title>Les Mills Born To Move</title>
+    <desc>Designed to nurture a life-long love of physical activity, BORN TO MOVE helps children experience the joy and vitality of moving to music, combining fun and fitness in way that children love.</desc>
+    <date>2026</date>
+    <category>Lifestyle</category>
+    <icon src="https://img-store-prod.switch.tv/images/34f81677-6d6b-45ee-91ae-9a1cb765643a/0-16x9.jpg%3Fwidth%3D1000"/>
+    <url>https://www.tvnz.co.nz/tvseries/les-mills-born-to-move</url>
+    <episode-num system="dd_progid">EPmac_sh_ptc639191730.mac_ptc2093602238</episode-num>
+    <episode-num system="original-air-date">2026-12-06 17:00:00</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitle type="teletext">
+      <language>English (NZ)</language>
+    </subtitle>
+    <rating system="NZ">
+      <value>G</value>
+    </rating>
+    <image type="poster" size="3" orient="L">https://img-store-prod.switch.tv/images/34f81677-6d6b-45ee-91ae-9a1cb765643a/0-16x9.jpg%3Fwidth%3D1000</image>
+    <image type="backdrop" size="3" orient="L">https://img-store-prod.switch.tv/images/34f81677-6d6b-45ee-91ae-9a1cb765643a/0-16x9.jpg%3Fwidth%3D1000</image>
+  </programme><programme start="20261206172500 +0000" stop="20261206173000 +0000" channel="mjh-tvnz-2">
+    <title>Be With Zee</title>
+    <desc>Follow Zee and caregiver Matua as they embark on adventures while sharing mindfulness and wellbeing tools to better connect with their emotions and each other.</desc>
+    <date>2026</date>
+    <category>Pre-School Childrens Programme</category>
+    <icon src="https://image-resizer-cloud-cdn.cms-api.tvnz.co.nz/image/B2185AFD-6407-4DFC-9059-F7B298C5E7FB/0-16x9.png?width=1920&amp;updatedTime=0&amp;dt=Web"/>
+    <url>https://www.tvnz.co.nz/tvseries/be-with-zee</url>
+    <episode-num system="dd_progid">EPmac_sh_ptc752494493.mac_ptc809539161</episode-num>
+    <episode-num system="original-air-date">2026-12-06 17:25:00</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitle type="teletext">
+      <language>English (NZ)</language>
+    </subtitle>
+    <rating system="NZ">
+      <value>G</value>
+    </rating>
+    <image type="poster" size="3" orient="L">https://image-resizer-cloud-cdn.cms-api.tvnz.co.nz/image/B2185AFD-6407-4DFC-9059-F7B298C5E7FB/0-16x9.png?width=1920&amp;updatedTime=0&amp;dt=Web</image>
+    <image type="backdrop" size="3" orient="L">https://image-resizer-cloud-cdn.cms-api.tvnz.co.nz/image/B2185AFD-6407-4DFC-9059-F7B298C5E7FB/2-16x9.png?width=1920&amp;updatedTime=0&amp;dt=Web</image>
+  </programme><programme start="20261206173000 +0000" stop="20261206180000 +0000" channel="mjh-tvnz-2">
+    <title>Toi Time</title>
+    <desc>Toi Time is back for Season 4 with more laughter and learning. Join Aunty Anika, Maia, Jojo, Riki, and Buzz as they explore the world around them.</desc>
+    <date>2025</date>
+    <category>Pre-School Childrens Programme</category>
+    <orig-language>English</orig-language>
+    <icon src="https://image.tmdb.org/t/p/original/nHH8hmIHzRIqeIvPqRsPVjfOGXF.jpg"/>
+    <url>https://www.tvnz.co.nz/tvseries/toi-time</url>
+    <country>New Zealand</country>
+    <episode-num system="dd_progid">EPmac_sh_ptc1477672238.mac_ptc1217147808</episode-num>
+    <episode-num system="themoviedb.org">series/243636</episode-num>
+    <episode-num system="original-air-date">2026-12-06 17:30:00</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitle type="teletext">
+      <language>English (NZ)</language>
+    </subtitle>
+    <rating system="NZ">
+      <value>G</value>
+    </rating>
+    <star-rating>
+      <value>0.0/10</value>
+    </star-rating>
+    <image type="poster" size="3" orient="P">https://image.tmdb.org/t/p/original/nHH8hmIHzRIqeIvPqRsPVjfOGXF.jpg</image>
+    <image type="backdrop" size="3" orient="L">https://image.tmdb.org/t/p/original/wWFUJdSBJhzwSrRxS8v4tjLw296.jpg</image>
+  </programme><programme start="20261206180000 +0000" stop="20261206182500 +0000" channel="mjh-tvnz-2">
+    <title>Robin Hood: Mischief In Sherwood</title>
+    <desc>Sherwood is in danger from the tyrannical Prince John! Teenage Robin and his merry band of outlaws fight back.</desc>
+    <category>Other</category>
+    <icon src="https://img-store-prod.switch.tv/images/67b08620-2f97-401b-8ee1-0ef80da3ba62/Robin_Hood_Mischief_in_Sherwood_showtile.png.c85d7cc7d560b13eb5f9179f17dbd3a8.jpg"/>
+    <url>https://www.tvnz.co.nz/tvseries/robin-hood-mischief-in-sherwood</url>
+    <episode-num system="dd_progid">EPmac_sh_ptc2054461428.mac_ptc1334320581</episode-num>
+    <episode-num system="original-air-date">2026-12-06 18:00:00</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitle type="teletext">
+      <language>English (NZ)</language>
+    </subtitle>
+    <rating system="NZ">
+      <value>G</value>
+    </rating>
+    <image type="poster" size="3" orient="L">https://img-store-prod.switch.tv/images/67b08620-2f97-401b-8ee1-0ef80da3ba62/Robin_Hood_Mischief_in_Sherwood_showtile.png.c85d7cc7d560b13eb5f9179f17dbd3a8.jpg</image>
+    <image type="backdrop" size="3" orient="L">https://img-store-prod.switch.tv/images/5678e292-8219-46d7-8416-23030d27e1cf/Robin_Hood_Mischief_in_Sherwood_coverimg.png.785a2d6ec391d504881fed525242c198.jpg%3Fwidth%3D800%26height%3D450</image>
+  </programme><programme start="20261206182500 +0000" stop="20261206185000 +0000" channel="mjh-tvnz-2">
+    <title>Beyblade X</title>
+    <desc>Four beybladers and their genius friend travel the world as team 'Bladebreakers' to win a championship, realising there's much more at stake on the go.</desc>
+    <date>2023</date>
+    <category>Other</category>
+    <orig-language>Japanese</orig-language>
+    <icon src="https://image.tmdb.org/t/p/original/66wkm14IWdrY5LaKZDAbkD2T9Jt.jpg"/>
+    <url>https://www.tvnz.co.nz/tvseries/beyblade-x</url>
+    <country>Japan</country>
+    <episode-num system="dd_progid">EPmac_sh_ptc162530249.mac_ptc127941267</episode-num>
+    <episode-num system="themoviedb.org">series/226688</episode-num>
+    <episode-num system="original-air-date">2026-12-06 18:25:00</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitle type="teletext">
+      <language>English (NZ)</language>
+    </subtitle>
+    <rating system="NZ">
+      <value>G</value>
+    </rating>
+    <star-rating>
+      <value>7.1/10</value>
+    </star-rating>
+    <image type="poster" size="3" orient="P">https://image.tmdb.org/t/p/original/66wkm14IWdrY5LaKZDAbkD2T9Jt.jpg</image>
+    <image type="backdrop" size="3" orient="L">https://image.tmdb.org/t/p/original/qAq9RBeHZoTMDFqQZ2o4cE5CJIQ.jpg</image>
+  </programme><programme start="20261206185000 +0000" stop="20261206191000 +0000" channel="mjh-tvnz-2">
+    <title>Teen Titans Go!</title>
+    <desc>Superhero roommates Robin, Cyborg, Starfire, Raven and Beast Boy love saving the day, but what happens when they're done fighting crime?</desc>
+    <date>2013</date>
+    <category>Other</category>
+    <orig-language>English</orig-language>
+    <icon src="https://image.tmdb.org/t/p/original/kPKAigYUlWRpnfo4Ptiwlz4FWXU.jpg"/>
+    <url>https://www.tvnz.co.nz/tvseries/teen-titans-go</url>
+    <country>United States</country>
+    <episode-num system="dd_progid">EPmac_sh_ptc2073737509.mac_ptc1130381261</episode-num>
+    <episode-num system="themoviedb.org">series/45140</episode-num>
+    <episode-num system="original-air-date">2026-12-06 18:50:00</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitle type="teletext">
+      <language>English (NZ)</language>
+    </subtitle>
+    <rating system="NZ">
+      <value>G</value>
+    </rating>
+    <star-rating>
+      <value>6.4/10</value>
+    </star-rating>
+    <image type="poster" size="3" orient="P">https://image.tmdb.org/t/p/original/kPKAigYUlWRpnfo4Ptiwlz4FWXU.jpg</image>
+    <image type="backdrop" size="3" orient="L">https://image.tmdb.org/t/p/original/bIHCUqaapZdRjd2kzSDiwzYyrpC.jpg</image>
+  </programme><programme start="20261206191000 +0000" stop="20261206193000 +0000" channel="mjh-tvnz-2">
+    <title>Maddie + Triggs</title>
+    <desc>Maddie, an adventurous youngster who happens to be visually impaired, sets out with her best doggy friend Triggs to discover the music and adventure in the sounds of the world around them.</desc>
+    <date>2024</date>
+    <category>Other</category>
+    <orig-language>English</orig-language>
+    <icon src="https://image.tmdb.org/t/p/original/tOLQ3aodmqjiDotcaTEPKJmMoJN.jpg"/>
+    <url>https://www.tvnz.co.nz/tvseries/maddie-triggs</url>
+    <country>United Kingdom</country>
+    <episode-num system="dd_progid">EPmac_sh_ptc233627619.mac_ptc1212901467</episode-num>
+    <episode-num system="themoviedb.org">series/257723</episode-num>
+    <episode-num system="original-air-date">2026-12-06 19:10:00</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitle type="teletext">
+      <language>English (NZ)</language>
+    </subtitle>
+    <rating system="NZ">
+      <value>G</value>
+    </rating>
+    <star-rating>
+      <value>10.0/10</value>
+    </star-rating>
+    <image type="poster" size="3" orient="P">https://image.tmdb.org/t/p/original/tOLQ3aodmqjiDotcaTEPKJmMoJN.jpg</image>
+    <image type="backdrop" size="3" orient="L">https://image.tmdb.org/t/p/original/poDJP5e9JzyTSY1bYdcZkAjivVr.jpg</image>
+  </programme><programme start="20261206193000 +0000" stop="20261206200000 +0000" channel="mjh-tvnz-2">
+    <title>Takaro Tribe</title>
+    <desc>Come join the Takaro Tribe! They sing and dance their way through their magical alphabet forest, meeting friends and whanau and learning as they go.</desc>
+    <category>Pre-School Childrens Programme</category>
+    <icon src="https://img-store-prod.switch.tv/images/e5a48a2a-d6bf-4643-bfae-a68a2759fe50/takarotribe_showtile.png.7b01c27a5ff9ceb72ff79acc125fe39b.jpg"/>
+    <url>https://www.maoriplus.co.nz/show/takaro-tribe</url>
+    <episode-num system="dd_progid">EPmac_sh_ptc1170768964.mac_ptc486192440</episode-num>
+    <episode-num system="original-air-date">2026-12-06 19:30:00</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitle type="teletext">
+      <language>English (NZ)</language>
+    </subtitle>
+    <rating system="NZ">
+      <value>G</value>
+    </rating>
+    <image type="poster" size="3" orient="L">https://img-store-prod.switch.tv/images/e5a48a2a-d6bf-4643-bfae-a68a2759fe50/takarotribe_showtile.png.7b01c27a5ff9ceb72ff79acc125fe39b.jpg</image>
+    <image type="backdrop" size="3" orient="L">https://www.maoriplus.co.nz/api/background-media/file/takaro%20tribe%20BG%201920x1080.jpg</image>
+  </programme><programme start="20261206200000 +0000" stop="20261206203000 +0000" channel="mjh-tvnz-2">
+    <title>Infomercial</title>
+    <desc>Infomercial</desc>
+    <category>Advertisement/Shopping</category>
+    <icon src="https://images.nzxmltv.com/posters/infomercial_tvnz2.jpg"/>
+    <episode-num system="dd_progid">EPmac_sh_ptc1466170275.mac_ptc831807230</episode-num>
+    <episode-num system="original-air-date">2026-12-06 20:00:00</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitle type="teletext">
+      <language>English (NZ)</language>
+    </subtitle>
+    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/infomercial_tvnz2.jpg</image>
+  </programme><programme start="20261206203000 +0000" stop="20261206210000 +0000" channel="mjh-tvnz-2">
+    <title>Les Mills Adult Classes</title>
+    <desc>Les Mills and TVNZ are thrilled to be working together to offer you free access to renowned Les Mills classes; BODYBALANCE, BODYCOMBAT, BODYATTACK, LES MILLS CORE and LES MILLS GRIT Cardio.</desc>
+    <date>2026</date>
+    <category>Lifestyle</category>
+    <icon src="https://images.nzxmltv.com/posters/les-mills-adult-classes_tvnz2.jpg"/>
+    <url>https://www.tvnz.co.nz/tvseries/do-not-use-les-mills-adult-classes</url>
+    <episode-num system="dd_progid">EPmac_sh_ptc199798068.mac_ptc1183485436</episode-num>
+    <episode-num system="original-air-date">2026-12-06 20:30:00</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitle type="teletext">
+      <language>English (NZ)</language>
+    </subtitle>
+    <rating system="NZ">
+      <value>G</value>
+    </rating>
+    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/les-mills-adult-classes_tvnz2.jpg</image>
+    <image type="backdrop" size="3" orient="L">https://img-store-prod.switch.tv/images/ea0595f2-007c-42e0-93e6-29c09df01c87/7148.image-hbbtv.jpg</image>
+  </programme><programme start="20261206210000 +0000" stop="20261206213000 +0000" channel="mjh-tvnz-2">
+    <title>Everyday Gourmet With Justine Schofield</title>
+    <desc>MasterChef Australia finalist Justine Schofield shares some of her favourite recipes in this cookery program aimed at ideas for the home cook.</desc>
+    <category>Food/Cooking</category>
+    <orig-language>English</orig-language>
+    <icon src="https://img-store-prod.switch.tv/images/fb9fe111-17a2-4db9-a924-41c913853cc2/Everyday_Gourmet_with_Justine_Schofield_Show_Tile.png.584f71922ddcda4ed6cd8406054d6dc2.jpg"/>
+    <url>https://www.tvnz.co.nz/tvseries/everyday-gourmet-with-justine-schofield</url>
+    <country>Australia</country>
+    <episode-num system="dd_progid">EPmac_sh_ptc2015768926.mac_ptc1753262816</episode-num>
+    <episode-num system="themoviedb.org">series/40365</episode-num>
+    <episode-num system="original-air-date">2026-12-06 21:00:00</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitle type="teletext">
+      <language>English (NZ)</language>
+    </subtitle>
+    <rating system="NZ">
+      <value>G</value>
+    </rating>
+    <star-rating>
+      <value>0.0/10</value>
+    </star-rating>
+    <image type="poster" size="3" orient="L">https://img-store-prod.switch.tv/images/fb9fe111-17a2-4db9-a924-41c913853cc2/Everyday_Gourmet_with_Justine_Schofield_Show_Tile.png.584f71922ddcda4ed6cd8406054d6dc2.jpg</image>
+    <image type="backdrop" size="3" orient="L">https://img-store-prod.switch.tv/images/edf5c291-5691-40b8-9ea4-a0a90b9bf90a/Everyday_Gourmet_with_Justine_Schofield_Cover_Image.png.8fa76a2b395ba6bb7d052752af436e89.jpg%3Fwidth%3D800%26height%3D450</image>
+  </programme><programme start="20261206213000 +0000" stop="20261206223000 +0000" channel="mjh-tvnz-2">
+    <title>Travel Guides</title>
+    <desc>Six groups of ordinary Aussies take on the job of travel critics, rating and reviewing their experience in some of the world's hottest travel spots. This week they're off to Tokyo!</desc>
+    <date>2017</date>
+    <category>Other</category>
+    <orig-language>English</orig-language>
+    <icon src="https://image.tmdb.org/t/p/original/3KtBDT3QkXbs7DKJCsRzkocFpNz.jpg"/>
+    <url>https://www.tvnz.co.nz/tvseries/travel-guides</url>
+    <country>Australia</country>
+    <episode-num system="dd_progid">EPmac_sh_ptc35689916.mac_ptc1617859457</episode-num>
+    <episode-num system="themoviedb.org">series/99625</episode-num>
+    <episode-num system="original-air-date">2026-12-06 21:30:00</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitle type="teletext">
+      <language>English (NZ)</language>
+    </subtitle>
+    <rating system="NZ">
+      <value>G</value>
+    </rating>
+    <star-rating>
+      <value>10.0/10</value>
+    </star-rating>
+    <image type="poster" size="3" orient="P">https://image.tmdb.org/t/p/original/3KtBDT3QkXbs7DKJCsRzkocFpNz.jpg</image>
+    <image type="backdrop" size="3" orient="L">https://image.tmdb.org/t/p/original/gEqLXdxNwWI4HZH66GUGYsIj5Di.jpg</image>
+  </programme><programme start="20261206173000 +0000" stop="20261206174000 +0000" channel="mjh-maori-tv">
+    <title>Kori Club</title>
+    <desc>Kori Club is a captivating series for 0-8-year-olds that marries the charm of "The Wiggles" with the magic of Te Ao Māori. (R)</desc>
+    <category>Informational/Educational/Scho</category>
+    <icon src="https://www.maoriplus.co.nz/api/thumbnail-media/file/Kori%20Club.jpg"/>
+    <url>https://www.maoriplus.co.nz/show/kori-club</url>
+    <episode-num system="dd_progid">EPmac_sh_ptc1147515668.mac_ptc1878398005</episode-num>
+    <episode-num system="xmltv_ns">0.2.0</episode-num>
+    <episode-num system="original-air-date">2026-12-06 17:30:00</episode-num>
+    <video>
+      <present>yes</present>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <rating system="NZ">
+      <value>G</value>
+    </rating>
+    <image type="poster" size="3" orient="L">https://www.maoriplus.co.nz/api/thumbnail-media/file/Kori%20Club.jpg</image>
+    <image type="backdrop" size="3" orient="L">https://www.maoriplus.co.nz/api/background-media/file/KoriClub_BG%20(1).jpeg</image>
+  </programme><programme start="20261206174000 +0000" stop="20261206174500 +0000" channel="mjh-maori-tv">
+    <title>Cocomelon</title>
+    <desc>Join the CoComelon family in a world that centres on the everyday experiences of young children through toe-tapping music.</desc>
+    <date>2020</date>
+    <category>Informational/Educational/Scho</category>
+    <orig-language>English</orig-language>
+    <icon src="https://image.tmdb.org/t/p/original/7gliOqwY7YwFAxrjfMVcryuvnW.jpg"/>
+    <url>https://www.maoriplus.co.nz/show/cocomelon</url>
+    <country>United Kingdom</country>
+    <episode-num system="dd_progid">EPmac_sh_ptc406762196.mac_ptc408605200</episode-num>
+    <episode-num system="xmltv_ns">0.130.0</episode-num>
+    <episode-num system="themoviedb.org">series/114718</episode-num>
+    <episode-num system="original-air-date">2026-12-06 17:40:00</episode-num>
+    <video>
+      <present>yes</present>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new/>
+    <rating system="NZ">
+      <value>G</value>
+    </rating>
+    <star-rating>
+      <value>6.3/10</value>
+    </star-rating>
+    <image type="poster" size="3" orient="P">https://image.tmdb.org/t/p/original/7gliOqwY7YwFAxrjfMVcryuvnW.jpg</image>
+    <image type="backdrop" size="3" orient="L">https://www.maoriplus.co.nz/api/background-media/file/Cocomelon%20Bg.jpg</image>
+  </programme><programme start="20261206174500 +0000" stop="20261206180000 +0000" channel="mjh-maori-tv">
+    <title>Takaro Tribe</title>
+    <desc>Takaro Tribe is an animated series for 0-6 year olds. We follow our cute characters as they enter the magical Alphabet Forest where our talking Papa Rakau, Pond Koka, Pu and Waea Wao live. 
+ (R)</desc>
+    <category>Pre-School Childrens Programme</category>
+    <icon src="https://img-store-prod.switch.tv/images/e5a48a2a-d6bf-4643-bfae-a68a2759fe50/takarotribe_showtile.png.7b01c27a5ff9ceb72ff79acc125fe39b.jpg"/>
+    <url>https://www.maoriplus.co.nz/show/takaro-tribe</url>
+    <episode-num system="dd_progid">EPmac_sh_ptc1170768964.mac_ptc2072138811</episode-num>
+    <episode-num system="xmltv_ns">5.27.0</episode-num>
+    <episode-num system="original-air-date">2026-12-06 17:45:00</episode-num>
+    <video>
+      <present>yes</present>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <rating system="NZ">
+      <value>G</value>
+    </rating>
+    <image type="poster" size="3" orient="L">https://img-store-prod.switch.tv/images/e5a48a2a-d6bf-4643-bfae-a68a2759fe50/takarotribe_showtile.png.7b01c27a5ff9ceb72ff79acc125fe39b.jpg</image>
+    <image type="backdrop" size="3" orient="L">https://www.maoriplus.co.nz/api/background-media/file/takaro%20tribe%20BG%201920x1080.jpg</image>
+  </programme><programme start="20261206180000 +0000" stop="20261206180500 +0000" channel="mjh-maori-tv">
+    <title>Kiri &amp; Lou</title>
+    <desc>Reversioned into reo Māori. Follows the adventures of two friends living in pre-historic Aotearoa NZ. (R)</desc>
+    <date>2019</date>
+    <category>Informational/Educational/Scho</category>
+    <orig-language>English</orig-language>
+    <icon src="https://image.tmdb.org/t/p/original/oRehzbU7U9kNk90fexAO09401S2.jpg"/>
+    <url>https://www.maoriplus.co.nz/show/kiri-and-lou</url>
+    <country>Canada</country>
+    <episode-num system="dd_progid">EPmac_sh_ptc821897940.mac_ptc402888591</episode-num>
+    <episode-num system="xmltv_ns">1.22.0</episode-num>
+    <episode-num system="themoviedb.org">series/102882</episode-num>
+    <episode-num system="original-air-date">2026-12-06 18:00:00</episode-num>
+    <video>
+      <present>yes</present>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <rating system="NZ">
+      <value>G</value>
+    </rating>
+    <star-rating>
+      <value>8.8/10</value>
+    </star-rating>
+    <image type="poster" size="3" orient="P">https://image.tmdb.org/t/p/original/oRehzbU7U9kNk90fexAO09401S2.jpg</image>
+    <image type="backdrop" size="3" orient="L">https://www.maoriplus.co.nz/api/background-media/file/2025-11-04-15-40-19-Kiri%20and%20Lou%20BG1920x1080.jpg</image>
+  </programme><programme start="20261206180500 +0000" stop="20261206181000 +0000" channel="mjh-maori-tv">
+    <title>Bigsies and Littles</title>
+    <desc>An animated series for tamariki about two little kororā living their lives between the moving of the tides. (R)</desc>
+    <category>Pre-School Childrens Programme</category>
+    <icon src="https://image-resizer-cloud-cdn.cms-api.tvnz.co.nz/image/C0F4621C-0FF1-4A18-92CC-57058386EDC3/0-16x9.png?width=1920&amp;updatedTime=0&amp;dt=Web"/>
+    <url>https://www.maoriplus.co.nz/show/bigsies-and-littles</url>
+    <episode-num system="dd_progid">EPmac_sh_ptc589875268.mac_ptc71055110</episode-num>
+    <episode-num system="xmltv_ns">0.3.0</episode-num>
+    <episode-num system="original-air-date">2026-12-06 18:05:00</episode-num>
+    <video>
+      <present>yes</present>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <rating system="NZ">
+      <value>G</value>
+    </rating>
+    <image type="poster" size="3" orient="L">https://image-resizer-cloud-cdn.cms-api.tvnz.co.nz/image/C0F4621C-0FF1-4A18-92CC-57058386EDC3/0-16x9.png?width=1920&amp;updatedTime=0&amp;dt=Web</image>
+    <image type="backdrop" size="3" orient="L">https://www.maoriplus.co.nz/api/background-media/file/2026-01-27-16-11-43-Bigsies%20and%20Littles%20BG1920x1080.jpg</image>
+  </programme><programme start="20261206181000 +0000" stop="20261206182000 +0000" channel="mjh-maori-tv">
+    <title>Island of Mystery</title>
+    <desc>Still trying to make up for her mistake, Rangi calls on mysterious friends in the mist to help them trick the ponaturi and get the godstick back. (R)</desc>
+    <category>Drama</category>
+    <icon src="https://www.maoriplus.co.nz/api/thumbnail-media/file/IslandofMystery%20TN.jpg"/>
+    <url>https://www.maoriplus.co.nz/show/island-of-mystery</url>
+    <episode-num system="dd_progid">EPmac_sh_ptc2014268876.mac_ptc104231694</episode-num>
+    <episode-num system="xmltv_ns">0.5.0</episode-num>
+    <episode-num system="original-air-date">2026-12-06 18:10:00</episode-num>
+    <video>
+      <present>yes</present>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <rating system="NZ">
+      <value>G</value>
+    </rating>
+    <image type="poster" size="3" orient="L">https://www.maoriplus.co.nz/api/thumbnail-media/file/IslandofMystery%20TN.jpg</image>
+    <image type="backdrop" size="3" orient="L">https://www.maoriplus.co.nz/api/background-media/file/2026-02-20-10-13-12-island%20of%20mystery%20new%20bg.jpg</image>
+  </programme><programme start="20261206182000 +0000" stop="20261206183000 +0000" channel="mjh-maori-tv">
+    <title>Mahi Pai</title>
+    <desc>Kori learns all about his favourite shape, tapawhā, and we make some amazing square bubbles! (R)</desc>
+    <category>Informational/Educational/Scho</category>
+    <icon src="https://www.maoriplus.co.nz/api/thumbnail-media/file/MahipaiS2%20TN.jpg"/>
+    <url>https://www.maoriplus.co.nz/show/mahi-pai</url>
+    <episode-num system="dd_progid">EPmac_sh_ptc147146501.mac_ptc790931329</episode-num>
+    <episode-num system="xmltv_ns">1.11.0</episode-num>
+    <episode-num system="original-air-date">2026-12-06 18:20:00</episode-num>
+    <video>
+      <present>yes</present>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <rating system="NZ">
+      <value>G</value>
+    </rating>
+    <image type="poster" size="3" orient="L">https://www.maoriplus.co.nz/api/thumbnail-media/file/MahipaiS2%20TN.jpg</image>
+    <image type="backdrop" size="3" orient="L">https://www.maoriplus.co.nz/api/background-media/file/mahi-pai_BG.jpg</image>
+  </programme><programme start="20261206183000 +0000" stop="20261206184000 +0000" channel="mjh-maori-tv">
+    <title>Tama Tu Tama Taiao</title>
+    <desc>NEW: Maunga Rere
+The tamariki head to the maunga for snow, speed and adventure, carving the slopes while connecting the ride to the stories of the whenua.</desc>
+    <category>Informational/Educational/Scho</category>
+    <icon src="https://www.maoriplus.co.nz/api/thumbnail-media/file/20261118-165608-Tama%20Tu%20Tama%20Taiao%20TN1920x1080.jpg"/>
+    <url>https://www.maoriplus.co.nz/show/tama-tu-tama-taiao</url>
+    <episode-num system="dd_progid">EPmac_sh_ptc1947576633.mac_ptc1888772439</episode-num>
+    <episode-num system="xmltv_ns">0.4.0</episode-num>
+    <episode-num system="original-air-date">2026-12-06 18:30:00</episode-num>
+    <video>
+      <present>yes</present>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new/>
+    <rating system="NZ">
+      <value>G</value>
+    </rating>
+    <image type="poster" size="3" orient="L">https://www.maoriplus.co.nz/api/thumbnail-media/file/20261118-165608-Tama%20Tu%20Tama%20Taiao%20TN1920x1080.jpg</image>
+    <image type="backdrop" size="3" orient="L">https://www.maoriplus.co.nz/api/background-media/file/20261118-165329-Tama%20Tu%20Tama%20Taiao%20BG1920x1080.jpg</image>
+  </programme><programme start="20261206184000 +0000" stop="20261206185000 +0000" channel="mjh-maori-tv">
+    <title>Mahi Tika Ana! Terenga 2</title>
+    <desc>KINA: Hinewai and Hine Te Kura head out to Rangitoto with Hinerapa Rupuha to dive for kina, learning how to safely open and prepare them before enjoying this prized kai from Tangaroa. (R)</desc>
+    <category>Informational/Educational/Scho</category>
+    <icon src="https://images.nzxmltv.com/posters/mahi-tika-ana-terenga-2_maoritv.jpg"/>
+    <episode-num system="dd_progid">EPmac_sh_ptc242470226.mac_ptc803873366</episode-num>
+    <episode-num system="xmltv_ns">1.0.0</episode-num>
+    <episode-num system="original-air-date">2026-12-06 18:40:00</episode-num>
+    <video>
+      <present>yes</present>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <rating system="NZ">
+      <value>G</value>
+    </rating>
+    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/mahi-tika-ana-terenga-2_maoritv.jpg</image>
+  </programme><programme start="20261206185000 +0000" stop="20261206185500 +0000" channel="mjh-maori-tv">
+    <title>Tūhura</title>
+    <desc>Niua and Hura travel to Tāmaki Makaurau to uncover the story behind the rock formation at Karekare beach called ‘Te Kākāwhakaara.’ (R)</desc>
+    <category>Informational/Educational/Scho</category>
+    <icon src="https://www.maoriplus.co.nz/api/thumbnail-media/file/tuhura%20tn%202%20960x540.jpg"/>
+    <url>https://www.maoriplus.co.nz/show/tuhura</url>
+    <episode-num system="dd_progid">EPmac_sh_ptc2119718729.mac_ptc1195377418</episode-num>
+    <episode-num system="xmltv_ns">0.1.0</episode-num>
+    <episode-num system="original-air-date">2026-12-06 18:50:00</episode-num>
+    <video>
+      <present>yes</present>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <rating system="NZ">
+      <value>G</value>
+    </rating>
+    <image type="poster" size="3" orient="L">https://www.maoriplus.co.nz/api/thumbnail-media/file/tuhura%20tn%202%20960x540.jpg</image>
+    <image type="backdrop" size="3" orient="L">https://www.maoriplus.co.nz/api/background-media/file/TUHURA-BG2-min.jpg</image>
+  </programme><programme start="20261206185500 +0000" stop="20261206190000 +0000" channel="mjh-maori-tv">
+    <title>Te Ohu o Pūkana</title>
+    <desc>NEW: Shorter, sharper and cooler, Pūkana has been reinvented for our digitally savvy tamariki and taiohi</desc>
+    <category>Informational/Educational/Scho</category>
+    <icon src="https://images.nzxmltv.com/posters/te-ohu-o-pkana_maoritv.jpg"/>
+    <episode-num system="dd_progid">EPmac_sh_ptc1537252874.mac_ptc1775001375</episode-num>
+    <episode-num system="xmltv_ns">2025.139.0</episode-num>
+    <episode-num system="original-air-date">2026-12-06 18:55:00</episode-num>
+    <video>
+      <present>yes</present>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new/>
+    <rating system="NZ">
+      <value>G</value>
+    </rating>
+    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/te-ohu-o-pkana_maoritv.jpg</image>
+  </programme><programme start="20261206190000 +0000" stop="20261206193000 +0000" channel="mjh-maori-tv">
+    <title>Te Nūtube Haka</title>
+    <desc>A fusion of haka and tamariki awesome-ness with Te Nūtube stars Atareta and Te Haakura. (R)</desc>
+    <category>Informational/Educational/Scho</category>
+    <icon src="https://www.maoriplus.co.nz/api/thumbnail-media/file/TeNutube%20TN.jpg"/>
+    <url>https://www.maoriplus.co.nz/show/te-nutube</url>
+    <episode-num system="dd_progid">EPmac_sh_ptc65343603.mac_ptc1536003041</episode-num>
+    <episode-num system="xmltv_ns">0.6.0</episode-num>
+    <episode-num system="original-air-date">2026-12-06 19:00:00</episode-num>
+    <video>
+      <present>yes</present>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <rating system="NZ">
+      <value>G</value>
+    </rating>
+    <image type="poster" size="3" orient="L">https://www.maoriplus.co.nz/api/thumbnail-media/file/TeNutube%20TN.jpg</image>
+    <image type="backdrop" size="3" orient="L">https://www.maoriplus.co.nz/api/background-media/file/TeNutubeHaka_POSTER.jpg</image>
+  </programme><programme start="20261206193000 +0000" stop="20261206200000 +0000" channel="mjh-maori-tv">
+    <title>Ōpaki</title>
+    <desc>Pānia Papa uses games, music and activities to teach Māori. (R)</desc>
+    <credits>
+      <actor>Pānia Papa</actor>
+    </credits>
+    <category>Informational/Educational/Scho</category>
+    <icon src="https://www.maoriplus.co.nz/api/thumbnail-media/file/20260813-081506-%C5%8Cpaki%20TN.jpg"/>
+    <url>https://www.maoriplus.co.nz/show/opaki</url>
+    <episode-num system="dd_progid">EPmac_sh_ptc990338740.mac_ptc1329066815</episode-num>
+    <episode-num system="xmltv_ns">1.45.0</episode-num>
+    <episode-num system="original-air-date">2026-12-06 19:30:00</episode-num>
+    <video>
+      <present>yes</present>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <rating system="NZ">
+      <value>G</value>
+    </rating>
+    <image type="poster" size="3" orient="L">https://www.maoriplus.co.nz/api/thumbnail-media/file/20260813-081506-%C5%8Cpaki%20TN.jpg</image>
+    <image type="backdrop" size="3" orient="L">https://www.maoriplus.co.nz/api/background-media/file/opaki_poster%20(2).jpg</image>
+  </programme><programme start="20261206200000 +0000" stop="20261206203000 +0000" channel="mjh-maori-tv">
+    <title>Tōku Reo</title>
+    <desc>Professor John Moorfield's Māori language course supported by an interactive website. (R)</desc>
+    <category>Informational/Educational/Scho</category>
+    <icon src="https://www.maoriplus.co.nz/api/thumbnail-media/file/toku-reo_thumbnail.jpg"/>
+    <url>https://www.maoriplus.co.nz/show/toku-reo</url>
+    <episode-num system="dd_progid">EPmac_sh_ptc1269348654.mac_ptc1965472542</episode-num>
+    <episode-num system="xmltv_ns">3.0.0</episode-num>
+    <episode-num system="original-air-date">2026-12-06 20:00:00</episode-num>
+    <video>
+      <present>yes</present>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <rating system="NZ">
+      <value>G</value>
+    </rating>
+    <image type="poster" size="3" orient="L">https://www.maoriplus.co.nz/api/thumbnail-media/file/toku-reo_thumbnail.jpg</image>
+    <image type="backdrop" size="3" orient="L">https://www.maoriplus.co.nz/api/background-media/file/TokuReo_BG.jpg</image>
+  </programme><programme start="20261206203000 +0000" stop="20261206210000 +0000" channel="mjh-maori-tv">
+    <title>Te Hokinga Mai - The Return</title>
+    <desc>The journey of Māori reconnecting with their whakapapa and whenua. Gabriel was brought up on the Whanganui River. She left to go to university, and it was the river that brought her home. (R)</desc>
+    <category>Documentary</category>
+    <icon src="https://www.maoriplus.co.nz/api/thumbnail-media/file/TeHokingaMaiReturn_ACCEDO%20TN.jpg"/>
+    <url>https://www.maoriplus.co.nz/show/te-hokinga-mai-the-return</url>
+    <episode-num system="dd_progid">EPmac_sh_ptc1553167228.mac_ptc1587012516</episode-num>
+    <episode-num system="xmltv_ns">0.3.0</episode-num>
+    <episode-num system="original-air-date">2026-12-06 20:30:00</episode-num>
+    <video>
+      <present>yes</present>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <rating system="NZ">
+      <value>G</value>
+    </rating>
+    <image type="poster" size="3" orient="L">https://www.maoriplus.co.nz/api/thumbnail-media/file/TeHokingaMaiReturn_ACCEDO%20TN.jpg</image>
+    <image type="backdrop" size="3" orient="L">https://www.maoriplus.co.nz/api/background-media/file/TeHokingaMaiReturn_TN2-min.jpg</image>
+  </programme><programme start="20261206210000 +0000" stop="20261206213000 +0000" channel="mjh-maori-tv">
+    <title>Tagata Pasifika 2026</title>
+    <desc>Aotearoa’s longest-running Pacific news and current affairs television programme, Tagata Pasifika covers stories of Pacific Island communities here and around the Pacific region. (R)</desc>
+    <category>News/Current Affairs</category>
+    <icon src="https://www.maoriplus.co.nz/api/thumbnail-media/file/20260827-060713-Tagata%20Pasifika.jpg"/>
+    <url>https://www.maoriplus.co.nz/show/tagata-pasifika</url>
+    <episode-num system="dd_progid">EPmac_sh_ptc57974317.mac_ptc24438919</episode-num>
+    <episode-num system="xmltv_ns">22.1.0</episode-num>
+    <episode-num system="original-air-date">2026-12-06 21:00:00</episode-num>
+    <video>
+      <present>yes</present>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <image type="poster" size="3" orient="L">https://www.maoriplus.co.nz/api/thumbnail-media/file/20260827-060713-Tagata%20Pasifika.jpg</image>
+    <image type="backdrop" size="3" orient="L">https://www.maoriplus.co.nz/api/background-media/file/20260902-090905-Tagata%20Pasifika%20BG.jpg</image>
+  </programme><programme start="20261206213000 +0000" stop="20261206223000 +0000" channel="mjh-maori-tv">
+    <title>Fungi Web of Life</title>
+    <desc>Reveals the hidden kingdom of fungi and the vast underground networks that sustain life on Earth.</desc>
+    <category>Documentary</category>
+    <category>Movie</category>
+    <icon src="https://www.maoriplus.co.nz/api/thumbnail-media/file/20261015-125201-Fungi%20Web%20of%20life%20TN%201920x1080%20(2).jpg"/>
+    <url>https://www.maoriplus.co.nz/movie/fungi-web-of-life</url>
+    <episode-num system="dd_progid">EPmac_sh_ptc143056548.mac_ptc979421407</episode-num>
+    <video>
+      <present>yes</present>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new/>
+    <rating system="NZ">
+      <value>G</value>
+    </rating>
+    <image type="poster" size="3" orient="L">https://www.maoriplus.co.nz/api/thumbnail-media/file/20261015-125201-Fungi%20Web%20of%20life%20TN%201920x1080%20(2).jpg</image>
+    <image type="backdrop" size="3" orient="L">https://www.maoriplus.co.nz/api/background-media/file/20261007-132236-Fungi%20Web%20of%20Life%20BG%201920x1080.jpg</image>
   </programme></tv>
