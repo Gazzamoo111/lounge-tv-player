@@ -18,10 +18,10 @@ jobs:
     timeout-minutes: 25
     steps:
       - name: Checkout verified US guide generator only
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: 7b8f92515a805d63bd9e05a9fa160d55af52da98
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
       - run: python -m pip install lxml==5.4.0
@@ -76,7 +76,7 @@ jobs:
           PY
       - name: Keep exact source EPG revision with candidate
         run: cp /tmp/lounge-us-live/source-head.txt qa/epg/us-live-out/source-head.txt
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: us-epg-verified-candidate
           path: |
@@ -94,11 +94,11 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: epg-data
           path: published
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           name: us-epg-verified-candidate
           path: verified
