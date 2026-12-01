@@ -1,15 +1,15 @@
 {
-  "generatedAtUtc": "2026-11-30T14:11:04.099185+00:00",
+  "generatedAtUtc": "2026-12-01T05:59:07.804884+00:00",
   "nzChannels": 14,
   "conflicts": [],
   "sourceErrors": {},
   "coreNowCovered": 5,
-  "matchedChannels": 14,
-  "changedChannels": 14,
-  "addedProgrammes": 330,
-  "prunedExpired": 194,
-  "originalProgrammes": 114430,
-  "finalProgrammes": 114566,
+  "matchedChannels": 5,
+  "changedChannels": 5,
+  "addedProgrammes": 113,
+  "prunedExpired": 94,
+  "originalProgrammes": 108825,
+  "finalProgrammes": 108844,
   "sevenDayChannels": 5,
   "matched": [
     {
@@ -18,8 +18,8 @@
       "source": "mjh",
       "sourceId": "mjh-te-reo",
       "match": "exact-id",
-      "added": 24,
-      "latestUtc": "2026-12-08T22:30:00+00:00"
+      "added": 15,
+      "latestUtc": "2026-12-09T06:00:00+00:00"
     },
     {
       "name": "Three",
@@ -27,8 +27,8 @@
       "source": "mjh",
       "sourceId": "mjh-three",
       "match": "exact-id",
-      "added": 16,
-      "latestUtc": "2026-12-08T17:00:00+00:00"
+      "added": 15,
+      "latestUtc": "2026-12-09T06:00:00+00:00"
     },
     {
       "name": "TVNZ 1",
@@ -36,8 +36,8 @@
       "source": "mjh",
       "sourceId": "mjh-tvnz-1",
       "match": "exact-id",
-      "added": 21,
-      "latestUtc": "2026-12-08T14:30:00+00:00"
+      "added": 19,
+      "latestUtc": "2026-12-09T06:00:00+00:00"
     },
     {
       "name": "TVNZ 2",
@@ -45,8 +45,8 @@
       "source": "mjh",
       "sourceId": "mjh-tvnz-2",
       "match": "exact-id",
-      "added": 20,
-      "latestUtc": "2026-12-08T14:20:00+00:00"
+      "added": 26,
+      "latestUtc": "2026-12-09T06:00:00+00:00"
     },
     {
       "name": "Whakaata M\u0101ori",
@@ -54,89 +54,8 @@
       "source": "mjh",
       "sourceId": "mjh-maori-tv",
       "match": "exact-id",
-      "added": 30,
-      "latestUtc": "2026-12-08T17:30:00+00:00"
-    },
-    {
-      "name": "SKY SPORT 1",
-      "epgId": "SkySport1.nz",
-      "source": "nz1",
-      "sourceId": "Sky.Sport.1.nz",
-      "match": "unique-nz-name",
-      "added": 20,
-      "latestUtc": "2026-12-04T00:00:00+00:00"
-    },
-    {
-      "name": "SKY SPORT 2",
-      "epgId": "SkySport2.nz",
-      "source": "nz1",
-      "sourceId": "Sky.Sport.2.nz",
-      "match": "unique-nz-name",
-      "added": 29,
-      "latestUtc": "2026-12-04T00:00:00+00:00"
-    },
-    {
-      "name": "SKY SPORT 3",
-      "epgId": "SkySport3.nz",
-      "source": "nz1",
-      "sourceId": "Sky.Sport.3.nz",
-      "match": "unique-nz-name",
-      "added": 15,
-      "latestUtc": "2026-12-04T00:40:00+00:00"
-    },
-    {
-      "name": "SKY SPORT 4",
-      "epgId": "SkySport4.nz",
-      "source": "nz1",
-      "sourceId": "Sky.Sport.4.nz",
-      "match": "unique-nz-name",
-      "added": 10,
-      "latestUtc": "2026-12-04T01:35:00+00:00"
-    },
-    {
-      "name": "SKY SPORT 5",
-      "epgId": "SkySport5.nz",
-      "source": "nz1",
-      "sourceId": "Sky.Sport.5.nz",
-      "match": "unique-nz-name",
-      "added": 18,
-      "latestUtc": "2026-12-04T07:30:00+00:00"
-    },
-    {
-      "name": "SKY SPORT 6",
-      "epgId": "SkySport6.nz",
-      "source": "nz1",
-      "sourceId": "Sky.Sport.6.nz",
-      "match": "unique-nz-name",
-      "added": 21,
-      "latestUtc": "2026-12-04T07:30:00+00:00"
-    },
-    {
-      "name": "SKY SPORT 7",
-      "epgId": "SkySport7.nz",
-      "source": "nz1",
-      "sourceId": "Sky.Sport.7.nz",
-      "match": "unique-nz-name",
-      "added": 24,
-      "latestUtc": "2026-12-04T08:00:00+00:00"
-    },
-    {
-      "name": "SKY SPORT 8",
-      "epgId": "SkySport8.nz",
-      "source": "nz1",
-      "sourceId": "Sky.Sport.8.nz",
-      "match": "unique-nz-name",
       "added": 38,
-      "latestUtc": "2026-12-04T00:00:00+00:00"
-    },
-    {
-      "name": "SKY SPORT 9",
-      "epgId": "SkySport9.nz",
-      "source": "nz1",
-      "sourceId": "Sky.Sport.9.nz",
-      "match": "unique-nz-name",
-      "added": 44,
-      "latestUtc": "2026-12-04T00:15:00+00:00"
+      "latestUtc": "2026-12-09T06:00:00+00:00"
     }
   ]
 }
