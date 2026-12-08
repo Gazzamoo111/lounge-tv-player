@@ -1,5 +1,5 @@
 {
-  "generatedAtUtc": "2026-12-07T10:31:37.481008+00:00",
+  "generatedAtUtc": "2026-12-08T03:10:42.306239+00:00",
   "sources": [
     "all",
     "us2",
@@ -24,16 +24,16 @@
   },
   "selectedSources": {
     "national": 99,
-    "all": 159,
-    "us2": 26
+    "all": 77,
+    "us2": 108
   },
   "region": "US only",
   "usEligible": 549,
   "usMatched": 284,
   "usRepaired": 284,
-  "usNewProgrammes": 30628,
-  "usRemovedOldProgrammes": 34299,
-  "preservedNonUsProgrammes": 78747,
+  "usNewProgrammes": 27958,
+  "usRemovedOldProgrammes": 34066,
+  "preservedNonUsProgrammes": 79106,
   "targetCategoryCounts": {
     "US TV": 96,
     "US FAST TV": 95,
@@ -48,8 +48,8 @@
   },
   "usUnmatchedReasons": {},
   "usLatestProgrammeUtc": "2026-12-13T12:00:00+00:00",
-  "usEarliestProgrammeUtc": "2026-12-07T01:30:00+00:00",
-  "guideProgrammeCount": 109375,
+  "usEarliestProgrammeUtc": "2026-12-08T00:00:00+00:00",
+  "guideProgrammeCount": 107064,
   "repairedIds": [
     "ACCNetwork.us",
     "ATTSportsNetPittsburgh.us",
@@ -343,7 +343,7 @@
       "sourceId": "I612.111905.schedulesdirect.org",
       "method": "unique-name-in-us-only-feed",
       "feed": "national",
-      "programmes": 96
+      "programmes": 82
     },
     {
       "id": "ATTSportsNetPittsburgh.us",
@@ -351,7 +351,7 @@
       "sourceId": "I428.49882.gracenote.com",
       "method": "unique-name-in-us-only-feed",
       "feed": "national",
-      "programmes": 156
+      "programmes": 140
     },
     {
       "id": "AXSTV.us",
@@ -359,7 +359,7 @@
       "sourceId": "I340.28506.schedulesdirect.org",
       "method": "unique-name-in-us-only-feed",
       "feed": "national",
-      "programmes": 188
+      "programmes": 159
     },
     {
       "id": "AandE.us",
@@ -367,7 +367,7 @@
       "sourceId": "I265.10035.schedulesdirect.org",
       "method": "unique-name-in-us-only-feed",
       "feed": "national",
-      "programmes": 217
+      "programmes": 193
     },
     {
       "id": "Accuweather.us",
@@ -375,7 +375,7 @@
       "sourceId": "I361.91994.schedulesdirect.org",
       "method": "unique-name-in-us-only-feed",
       "feed": "national",
-      "programmes": 35
+      "programmes": 30
     },
     {
       "id": "ActionMax.us",
@@ -383,7 +383,7 @@
       "sourceId": "I519.59948.schedulesdirect.org",
       "method": "unique-name-in-us-only-feed",
       "feed": "national",
-      "programmes": 76
+      "programmes": 69
     },
     {
       "id": "AltitudeSports.us",
@@ -391,15 +391,15 @@
       "sourceId": "I413.65596.gracenote.com",
       "method": "unique-name-in-us-only-feed",
       "feed": "national",
-      "programmes": 146
+      "programmes": 130
     },
     {
       "id": "AntennaTV.us",
       "name": "ANTENNA TV",
       "sourceId": "Antenna.TV.us2",
       "method": "unique-name-in-us-only-feed",
-      "feed": "all",
-      "programmes": 141
+      "feed": "us2",
+      "programmes": 155
     },
     {
       "id": "AspireTV.us",
@@ -407,15 +407,15 @@
       "sourceId": "I381.97409.schedulesdirect.org",
       "method": "unique-name-in-us-only-feed",
       "feed": "national",
-      "programmes": 221
+      "programmes": 195
     },
     {
       "id": "BBCAmerica.us",
       "name": "BBC AMERICA",
       "sourceId": "BBC.America.HD.us2",
       "method": "unique-name-in-us-only-feed",
-      "feed": "all",
-      "programmes": 40
+      "feed": "us2",
+      "programmes": 47
     },
     {
       "id": "BET.us",
@@ -423,7 +423,7 @@
       "sourceId": "BET.HD.us2",
       "method": "unique-name-in-us-only-feed",
       "feed": "us2",
-      "programmes": 109
+      "programmes": 123
     },
     {
       "id": "BETGospel.us",
@@ -431,55 +431,55 @@
       "sourceId": "I362.16484.gracenote.com",
       "method": "unique-name-in-us-only-feed",
       "feed": "national",
-      "programmes": 152
+      "programmes": 134
     },
     {
       "id": "BETSoul.us",
       "name": "BET SOUL",
       "sourceId": "BET.Soul.us2",
       "method": "unique-name-in-us-only-feed",
-      "feed": "all",
-      "programmes": 48
+      "feed": "us2",
+      "programmes": 56
     },
     {
       "id": "BETjams.us",
       "name": "BET JAMS",
       "sourceId": "BET.Jams.us2",
       "method": "unique-name-in-us-only-feed",
-      "feed": "all",
-      "programmes": 68
+      "feed": "us2",
+      "programmes": 75
     },
     {
       "id": "BigTenNetwork.us",
       "name": "BIG TEN NETWORK",
       "sourceId": "Big.Ten.Network.HD.us2",
       "method": "unique-name-in-us-only-feed",
-      "feed": "all",
-      "programmes": 73
+      "feed": "us2",
+      "programmes": 84
     },
     {
       "id": "BilliardsTV.kr",
       "name": "BILLIARD TV",
-      "sourceId": "BilliardsTV.kr",
-      "method": "exact-id",
-      "feed": "all",
-      "programmes": 49
+      "sourceId": "Billiard.TV.us2",
+      "method": "unique-name-in-us-only-feed",
+      "feed": "us2",
+      "programmes": 43
     },
     {
       "id": "BlazeTV.us",
       "name": "BLAZE TV",
       "sourceId": "Blaze.TV.us2",
       "method": "unique-name-in-us-only-feed",
-      "feed": "all",
-      "programmes": 45
+      "feed": "us2",
+      "programmes": 49
     },
     {
       "id": "BounceTV.us",
       "name": "BOUNCE TV",
       "sourceId": "Bounce.TV.us2",
       "method": "unique-name-in-us-only-feed",
-      "feed": "all",
-      "programmes": 70
+      "feed": "us2",
+      "programmes": 82
     },
     {
       "id": "Bravo.us",
@@ -487,7 +487,7 @@
       "sourceId": "Bravo.HD.us2",
       "method": "unique-name-in-us-only-feed",
       "feed": "us2",
-      "programmes": 66
+      "programmes": 76
     },
     {
       "id": "BuzzrTV.us",
@@ -495,15 +495,15 @@
       "sourceId": "plex.tv.BUZZR.plex",
       "method": "unique-name-in-us-only-feed",
       "feed": "all",
-      "programmes": 142
+      "programmes": 114
     },
     {
       "id": "CBSSportsGolazo.us",
       "name": "CBS Sports Golazo Network",
       "sourceId": "CBS.Sports.Golazo.Network.us2",
       "method": "unique-name-in-us-only-feed",
-      "feed": "all",
-      "programmes": 54
+      "feed": "us2",
+      "programmes": 53
     },
     {
       "id": "CMDTVHD Comedy.TV HD",
@@ -511,15 +511,15 @@
       "sourceId": "I382.82470.schedulesdirect.org",
       "method": "unique-name-in-us-only-feed",
       "feed": "national",
-      "programmes": 255
+      "programmes": 226
     },
     {
       "id": "CMT.us",
       "name": "CMT",
       "sourceId": "CMT.HD.us2",
       "method": "unique-name-in-us-only-feed",
-      "feed": "all",
-      "programmes": 118
+      "feed": "us2",
+      "programmes": 130
     },
     {
       "id": "CNBCWorld.us",
@@ -527,23 +527,23 @@
       "sourceId": "I357.26849.schedulesdirect.org",
       "method": "unique-name-in-us-only-feed",
       "feed": "national",
-      "programmes": 193
+      "programmes": 166
     },
     {
       "id": "CatchyComedy.us",
       "name": "CATCHY COMEDY",
       "sourceId": "Catchy.Comedy.us2",
       "method": "unique-name-in-us-only-feed",
-      "feed": "all",
-      "programmes": 135
+      "feed": "us2",
+      "programmes": 149
     },
     {
       "id": "ChargeTV.us",
       "name": "CHARGE!",
       "sourceId": "CHARGE!.us2",
       "method": "unique-name-in-us-only-feed",
-      "feed": "all",
-      "programmes": 77
+      "feed": "us2",
+      "programmes": 87
     },
     {
       "id": "CleoTV.us",
@@ -551,32 +551,32 @@
       "sourceId": "I341.110289.schedulesdirect.org",
       "method": "unique-name-in-us-only-feed",
       "feed": "national",
-      "programmes": 270
+      "programmes": 237
     },
     {
       "id": "Comet.us",
       "name": "COMET",
       "sourceId": "Comet.us2",
       "method": "unique-name-in-us-only-feed",
-      "feed": "all",
-      "programmes": 74
+      "feed": "us2",
+      "programmes": 79
     },
     {
       "id": "CookingChannel.us",
       "name": "COOKING CHANNEL",
       "sourceId": "Cooking.Channel.HD.us2",
       "method": "unique-name-in-us-only-feed",
-      "feed": "all",
-      "programmes": 114
+      "feed": "us2",
+      "programmes": 119
     },
     {
       "id": "DestinationAmerica.us",
       "name": "DESTINATION AMERICA",
       "sourceId": "Destination.America.HD.us2",
       "method": "unique-name-in-us-only-feed",
-      "feed": "all",
-      "programmes": 135
+      "feed": "us2",
+      "programmes": 145
     }
   ],
-  "previousGuideGitSha": "df84e356afd18493aee61876fbd26c9623d96aa9"
+  "previousGuideGitSha": "a592a03230e9e9abc8505264bc5e44f820ff1c02"
 }
