@@ -1,27 +1,27 @@
 {
-  "generatedAtUtc": "2026-12-17T05:59:13.519164+00:00",
-  "requiredThroughUtc": "2026-12-20T05:59:13.519164+00:00",
-  "preferredThroughUtc": "2026-12-24T05:59:13.519164+00:00",
+  "generatedAtUtc": "2026-12-17T17:56:50.200473+00:00",
+  "requiredThroughUtc": "2026-12-20T17:56:50.200473+00:00",
+  "preferredThroughUtc": "2026-12-24T17:56:50.200473+00:00",
   "minimumRealDays": 3,
   "sourceErrors": {},
   "auChannels": 38,
   "auChannelsWithThreeDaySource": 29,
   "auChannelsWithSevenDaySource": 11,
-  "auProgrammesAdded": 638,
+  "auProgrammesAdded": 216,
   "auMatches": {
     "BEIN SPORTS 1": {
       "source": "primary",
       "sourceId": "beINSPORTS1.au",
       "match": "exact-id",
-      "added": 0,
-      "latest": "2026-12-23T00:30:00+00:00"
+      "added": 20,
+      "latest": "2026-12-24T00:30:00+00:00"
     },
     "BEIN SPORTS 3": {
       "source": "primary",
       "sourceId": "beINSPORTS3.au",
       "match": "exact-id",
-      "added": 0,
-      "latest": "2026-12-23T00:30:00+00:00"
+      "added": 24,
+      "latest": "2026-12-24T00:50:00+00:00"
     },
     "ESPN Australia": "no-three-day-source",
     "ESPN2 Australia": "no-three-day-source",
@@ -29,63 +29,63 @@
       "source": "epgshare",
       "sourceId": "FoxCricket.au",
       "match": "exact-id",
-      "added": 24,
+      "added": 0,
       "latest": "2026-12-22T13:20:00+00:00"
     },
     "FOX SPORTS 501": {
       "source": "epgshare",
       "sourceId": "FoxCricket.au",
       "match": "reviewed-alias",
-      "added": 24,
+      "added": 0,
       "latest": "2026-12-22T13:20:00+00:00"
     },
     "FOX SPORTS 502": {
       "source": "epgshare",
       "sourceId": "FoxLeague.au",
       "match": "reviewed-alias",
-      "added": 26,
+      "added": 0,
       "latest": "2026-12-22T15:00:00+00:00"
     },
     "FOX SPORTS 503": {
       "source": "epgshare",
       "sourceId": "FoxSports503.au",
       "match": "reviewed-alias",
-      "added": 14,
+      "added": 0,
       "latest": "2026-12-22T15:30:00+00:00"
     },
     "FOX SPORTS 504": {
       "source": "epgshare",
       "sourceId": "FoxFooty.au",
       "match": "reviewed-alias",
-      "added": 24,
+      "added": 0,
       "latest": "2026-12-22T14:00:00+00:00"
     },
     "FOX SPORTS 505": {
       "source": "epgshare",
       "sourceId": "FoxSports505.au",
       "match": "reviewed-alias",
-      "added": 43,
+      "added": 0,
       "latest": "2026-12-22T11:40:00+00:00"
     },
     "FOX SPORTS 506": {
       "source": "epgshare",
       "sourceId": "FoxSports506.au",
       "match": "reviewed-alias",
-      "added": 24,
+      "added": 0,
       "latest": "2026-12-22T14:30:00+00:00"
     },
     "FOX SPORTS 507": {
       "source": "epgshare",
       "sourceId": "FoxSportsMore.au",
       "match": "reviewed-alias",
-      "added": 13,
+      "added": 0,
       "latest": "2026-12-22T12:30:00+00:00"
     },
     "Fox Sports News Australia": {
       "source": "epgshare",
       "sourceId": "FoxSportsNews.au",
       "match": "exact-id",
-      "added": 52,
+      "added": 0,
       "latest": "2026-12-22T15:30:00+00:00"
     },
     "10 BOLD": "shared-epg-id-skipped",
@@ -93,78 +93,78 @@
       "source": "xmltv-net",
       "sourceId": "403769auepg.com.au",
       "match": "official-rename-reviewed-id",
-      "added": 16,
-      "latest": "2026-12-24T06:00:00+00:00"
+      "added": 25,
+      "latest": "2026-12-24T18:00:00+00:00"
     },
     "10 Shake": "no-three-day-source",
     "7flix": {
       "source": "xmltv-net",
       "sourceId": "431541auepg.com.au",
       "match": "unique-name",
-      "added": 10,
-      "latest": "2026-12-24T06:02:55+00:00"
+      "added": 14,
+      "latest": "2026-12-24T19:00:00+00:00"
     },
     "7mate": {
       "source": "sydney",
       "sourceId": "mjh-7mate-syd",
       "match": "unique-name",
-      "added": 33,
+      "added": 0,
       "latest": "2026-12-24T00:26:00+00:00"
     },
     "7two": {
       "source": "xmltv-net",
       "sourceId": "410798auepg.com.au",
       "match": "unique-name",
-      "added": 10,
-      "latest": "2026-12-24T06:30:15+00:00"
+      "added": 14,
+      "latest": "2026-12-24T17:57:00+00:00"
     },
     "9Gem": {
       "source": "sydney",
       "sourceId": "mjh-gem-nsw",
       "match": "unique-name",
-      "added": 26,
+      "added": 0,
       "latest": "2026-12-24T00:24:00+00:00"
     },
     "9Go!": {
       "source": "sydney",
       "sourceId": "mjh-go-nsw",
       "match": "unique-name",
-      "added": 43,
+      "added": 0,
       "latest": "2026-12-24T00:28:00+00:00"
     },
     "9Life": {
       "source": "xmltv-net",
       "sourceId": "431510auepg.com.au",
       "match": "unique-name",
-      "added": 12,
-      "latest": "2026-12-24T06:00:00+00:00"
+      "added": 17,
+      "latest": "2026-12-24T18:00:00+00:00"
     },
     "9Rush": {
       "source": "sydney",
       "sourceId": "mjh-rush-nsw",
       "match": "unique-name",
-      "added": 28,
-      "latest": "2026-12-24T01:00:00+00:00"
+      "added": 0,
+      "latest": "2026-12-24T00:58:00+00:00"
     },
     "ABC": {
       "source": "xmltv-net",
       "sourceId": "431733auepg.com.au",
       "match": "official-rename-reviewed-id",
       "added": 11,
-      "latest": "2026-12-24T06:30:00+00:00"
+      "latest": "2026-12-24T18:00:00+00:00"
     },
     "ABC Comedy": {
       "source": "xmltv-net",
       "sourceId": "411316auepg.com.au",
       "match": "official-rename-reviewed-id",
-      "added": 17,
-      "latest": "2026-12-24T06:40:00+00:00"
+      "added": 18,
+      "latest": "2026-12-24T18:10:00+00:00"
     },
     "ABC Kids": {
       "source": "sydney",
       "sourceId": "mjh-abc-kids",
       "match": "unique-name",
-      "added": 83,
+      "added": 0,
       "latest": "2026-12-24T00:05:00+00:00"
     },
     "ABC ME": "no-three-day-source",
@@ -172,14 +172,14 @@
       "source": "xmltv-net",
       "sourceId": "391135auepg.com.au",
       "match": "official-rename-reviewed-id",
-      "added": 8,
-      "latest": "2026-12-24T06:30:00+00:00"
+      "added": 23,
+      "latest": "2026-12-24T18:00:00+00:00"
     },
     "Channel 9": {
       "source": "sydney",
       "sourceId": "mjh-channel-9-nsw",
       "match": "unique-name",
-      "added": 25,
+      "added": 0,
       "latest": "2026-12-24T00:30:00+00:00"
     },
     "Red Bull TV": "no-three-day-source",
@@ -187,35 +187,35 @@
       "source": "xmltv-net",
       "sourceId": "251831auepg.com.au",
       "match": "official-rename-reviewed-id",
-      "added": 14,
-      "latest": "2026-12-24T06:05:00+00:00"
+      "added": 16,
+      "latest": "2026-12-24T18:00:00+00:00"
     },
     "SBS Food": {
       "source": "xmltv-net",
       "sourceId": "431491auepg.com.au",
       "match": "official-rename-reviewed-id",
-      "added": 16,
-      "latest": "2026-12-24T06:00:00+00:00"
+      "added": 19,
+      "latest": "2026-12-24T18:00:00+00:00"
     },
     "SBS Viceland": {
       "source": "xmltv-net",
       "sourceId": "431775auepg.com.au",
       "match": "official-rename-reviewed-id",
-      "added": 15,
-      "latest": "2026-12-24T06:50:00+00:00"
+      "added": 10,
+      "latest": "2026-12-24T18:00:00+00:00"
     },
     "SBS World Movies": {
       "source": "xmltv-net",
       "sourceId": "432033auepg.com.au",
       "match": "official-rename-reviewed-id",
       "added": 5,
-      "latest": "2026-12-24T08:00:00+00:00"
+      "latest": "2026-12-24T18:00:00+00:00"
     },
     "Seven": {
       "source": "sydney",
       "sourceId": "mjh-seven-syd",
       "match": "unique-name",
-      "added": 22,
+      "added": 0,
       "latest": "2026-12-24T01:00:00+00:00"
     },
     "SKY NEWS": "no-three-day-source",
@@ -231,10 +231,10 @@
       {
         "feed": "sydney",
         "sourceId": "mjh-redbull-tv",
-        "programmes": 50,
-        "first": "2026-12-17T05:48:23+00:00",
-        "last": "2026-12-18T04:41:48+00:00",
-        "daysAhead": 0.95
+        "programmes": 47,
+        "first": "2026-12-17T17:25:25+00:00",
+        "last": "2026-12-18T15:31:29+00:00",
+        "daysAhead": 0.9
       }
     ],
     "SKY NEWS": [],
@@ -246,21 +246,15 @@
   "changedEpgIds": [
     "10Peach.au",
     "7Flix.au",
-    "7Mate.au",
     "7TWO.au",
-    "ABC Kids",
     "ABC.au",
     "ABCComedy.au",
-    "Channel9.au",
-    "FOXCricket.au",
-    "FoxSports3.au",
-    "FoxSports5.au",
-    "FoxSports6.au",
-    "FoxSportsNews.au",
     "SBS.au",
     "SBSFood.au",
     "SBSViceland.au",
     "SBSWorldMovies.au",
+    "beINSports1.au",
+    "beINSports3.au",
     "live:24-7-ahiru-no-sora",
     "live:24-7-american-dad",
     "live:24-7-aqua-teen-hunger-force",
@@ -812,15 +806,7 @@
     "live:247-wwe-wrestling",
     "live:247-x-men",
     "live:abc-news-sydney",
-    "live:au-9gem",
-    "live:au-9go",
     "live:au-9life",
-    "live:au-9rush",
-    "live:au-fox-sports-501",
-    "live:au-fox-sports-502",
-    "live:au-fox-sports-504",
-    "live:au-fox-sports-507",
-    "live:au-seven",
     "live:oneplay-007",
     "live:oneplay-007classic",
     "live:oneplay-123",
@@ -944,10 +930,10 @@
     "live:oneplay-zig-sharko",
     "live:the-teenage-witch"
   ],
-  "untouchedExistingProgrammeEntries": 110389,
-  "existingProgrammeEntries": 110389,
-  "totalProgrammeEntries": 111699,
-  "shortFilesUpdated": 699,
+  "untouchedExistingProgrammeEntries": 114966,
+  "existingProgrammeEntries": 114966,
+  "totalProgrammeEntries": 115854,
+  "shortFilesUpdated": 685,
   "sourceCoverageClaim": "At least three days of real AU schedule horizon, seven where available; other regions unchanged",
-  "previousGuideGitSha": "f831e7f38a0ad2325de4da7fbef5f14d57507e47"
+  "previousGuideGitSha": "63b170217e357c29052962df377d50860acb0624"
 }
