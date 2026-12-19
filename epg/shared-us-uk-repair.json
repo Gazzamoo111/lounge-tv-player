@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T18:27:43.136925+00:00",
+  "generatedAt": "2026-12-19T23:00:53.068310+00:00",
   "eligible": 817,
   "blockedConflictingIds": [
     "DiscoveryTurbo.uk",
@@ -46,7 +46,7 @@
       "source": "plex-us",
       "region": "us",
       "channels": 707,
-      "matched": 68
+      "matched": 71
     },
     {
       "source": "extra-uk",
@@ -67,13 +67,13 @@
       "matched": 79
     }
   ],
-  "modifiedTargets": 96,
-  "newlyCurrentTargets": 1,
-  "addedProgrammes": 4267,
-  "preservedProgrammes": 114711,
-  "inputProgrammes": 115608,
-  "prunedExpiredProgrammes": 897,
-  "guideProgrammes": 118978,
+  "modifiedTargets": 71,
+  "newlyCurrentTargets": 0,
+  "addedProgrammes": 3740,
+  "preservedProgrammes": 112879,
+  "inputProgrammes": 113970,
+  "prunedExpiredProgrammes": 1091,
+  "guideProgrammes": 116619,
   "repaired": [
     {
       "epgId": "live:jewelry-television",
@@ -566,172 +566,22 @@
       "newlyCurrent": false
     },
     {
-      "epgId": "SkySportsGolf.uk",
-      "name": "SKY SPORTS GOLF",
-      "region": "uk",
-      "source": "extra-uk",
-      "sourceId": "SkySportsGolf.uk",
-      "sourceName": "UK - Sky Sports Golf",
-      "newProgrammes": 11,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "SkySportsArena.uk",
-      "name": "SKY SPORTS +",
-      "region": "uk",
-      "source": "extra-uk",
-      "sourceId": "SkySportsPlus.uk",
-      "sourceName": "UK - Sky Sports +",
-      "newProgrammes": 9,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "SkySportsAction.uk",
-      "name": "SKY SPORTS ACTION",
-      "region": "uk",
-      "source": "extra-uk",
-      "sourceId": "SkySportsAction.uk",
-      "sourceName": "UK - Sky Sports Action",
-      "newProgrammes": 24,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "SkySportsCricket.uk",
-      "name": "SKY SPORTS CRICKET",
-      "region": "uk",
-      "source": "extra-uk",
-      "sourceId": "SkySportsCricket.uk",
-      "sourceName": "UK - Sky Sports Cricket",
-      "newProgrammes": 18,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "SkySportsFootball.uk",
-      "name": "SKY SPORTS FOOTBALL",
-      "region": "uk",
-      "source": "extra-uk",
-      "sourceId": "SkySportsFootball.uk",
-      "sourceName": "UK - Sky Sports Football",
-      "newProgrammes": 19,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "SkySportsMainEvent.uk",
-      "name": "SKY SPORTS MAIN EVENT",
-      "region": "uk",
-      "source": "extra-uk",
-      "sourceId": "SkySportsMainEvent.uk",
-      "sourceName": "UK - Sky Sports Main Event",
-      "newProgrammes": 18,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "SkySportsMix.uk",
-      "name": "SKY SPORTS MIX",
-      "region": "uk",
-      "source": "extra-uk",
-      "sourceId": "SkySportsMix.uk",
-      "sourceName": "UK - Sky Sports Mix",
-      "newProgrammes": 16,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "SkySportsNews.uk",
-      "name": "SKY SPORTS NEWS",
-      "region": "uk",
-      "source": "extra-uk",
-      "sourceId": "SkySportsNews.uk",
-      "sourceName": "UK - Sky Sports News",
-      "newProgrammes": 24,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "live:sky-sports-tennis",
-      "name": "SKY SPORTS TENNIS",
-      "region": "uk",
-      "source": "extra-uk",
-      "sourceId": "SkySportsTennis.uk",
-      "sourceName": "UK - Sky Sports Tennis",
-      "newProgrammes": 14,
-      "newlyCurrent": false
-    },
-    {
       "epgId": "TBN.us",
       "name": "TBN",
       "region": "us",
       "source": "all-us",
       "sourceId": "TBN.us",
       "sourceName": "TBN",
-      "newProgrammes": 95,
-      "newlyCurrent": true
-    },
-    {
-      "epgId": "LiverpoolFCTV.uk",
-      "name": "LFC TV",
-      "region": "uk",
-      "source": "extra-uk",
-      "sourceId": "LFCTV.uk",
-      "sourceName": "UK - LFC TV",
-      "newProgrammes": 35,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "MUTV.uk",
-      "name": "MUTV",
-      "region": "uk",
-      "source": "extra-uk",
-      "sourceId": "MUTV.uk",
-      "sourceName": "UK - MUTV",
       "newProgrammes": 40,
       "newlyCurrent": false
     },
     {
-      "epgId": "TNT.Sports.1.HD.uk",
-      "name": "TNT SPORTS 1",
-      "region": "uk",
-      "source": "extra-uk",
-      "sourceId": "TNTSports1.uk",
-      "sourceName": "UK - TNT Sports 1",
-      "newProgrammes": 35,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "TNT.Sports.2.HD.uk",
-      "name": "TNT SPORTS 2",
-      "region": "uk",
-      "source": "extra-uk",
-      "sourceId": "TNTSports2.uk",
-      "sourceName": "UK - TNT Sports 2",
-      "newProgrammes": 26,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "TNT.Sports.3.HD.uk",
-      "name": "TNT SPORTS 3",
-      "region": "uk",
-      "source": "extra-uk",
-      "sourceId": "TNTSports3.uk",
-      "sourceName": "UK - TNT Sports 3",
-      "newProgrammes": 26,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "TNT.Sports.4.HD.uk",
-      "name": "TNT SPORTS 4",
-      "region": "uk",
-      "source": "extra-uk",
-      "sourceId": "TNTSports4.uk",
-      "sourceName": "UK - TNT Sports 4",
-      "newProgrammes": 23,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "TNT.Sports.5.HD.uk",
-      "name": "TNT SPORTS 5",
-      "region": "uk",
-      "source": "extra-uk",
-      "sourceId": "TNTSports5.uk",
-      "sourceName": "UK - TNT Sports 5",
+      "epgId": "NFLChannel.us",
+      "name": "NFL CHANNEL",
+      "region": "us",
+      "source": "pluto-us",
+      "sourceId": "5ced7d5df64be98e07ed47b6",
+      "sourceName": "NFL Channel",
       "newProgrammes": 2,
       "newlyCurrent": false
     },
@@ -742,7 +592,7 @@
       "source": "pluto-us",
       "sourceId": "5e8df4bc16e34700077e77d3",
       "sourceName": "Western TV",
-      "newProgrammes": 6,
+      "newProgrammes": 12,
       "newlyCurrent": false
     },
     {
@@ -752,7 +602,7 @@
       "source": "pluto-us",
       "sourceId": "6267352efcf21c0007c76642",
       "sourceName": "Let's Make A Deal",
-      "newProgrammes": 3,
+      "newProgrammes": 6,
       "newlyCurrent": false
     },
     {
@@ -762,7 +612,7 @@
       "source": "pluto-us",
       "sourceId": "5f7791b8372da90007fd45e6",
       "sourceName": "The Price Is Right: The Barker Era",
-      "newProgrammes": 3,
+      "newProgrammes": 6,
       "newlyCurrent": false
     },
     {
@@ -772,7 +622,7 @@
       "source": "pluto-us",
       "sourceId": "5d695f7db53adf96b78e7ce3",
       "sourceName": "TODAY All Day",
-      "newProgrammes": 6,
+      "newProgrammes": 10,
       "newlyCurrent": false
     },
     {
@@ -782,7 +632,7 @@
       "source": "pluto-us",
       "sourceId": "5616f9c0ada51f8004c4b091",
       "sourceName": "World Poker Tour",
-      "newProgrammes": 3,
+      "newProgrammes": 6,
       "newlyCurrent": false
     },
     {
@@ -792,7 +642,7 @@
       "source": "pluto-us",
       "sourceId": "691cf0410a78a9ce61ad2121",
       "sourceName": "America's Funniest Home Videos",
-      "newProgrammes": 4,
+      "newProgrammes": 7,
       "newlyCurrent": false
     },
     {
@@ -802,7 +652,7 @@
       "source": "pluto-us",
       "sourceId": "68bb162bb3900870ec364cbe",
       "sourceName": "Beach Day",
-      "newProgrammes": 7,
+      "newProgrammes": 15,
       "newlyCurrent": false
     },
     {
@@ -812,7 +662,7 @@
       "source": "pluto-us",
       "sourceId": "637413d8531e0c0007442d6d",
       "sourceName": "Dateline 24/7",
-      "newProgrammes": 2,
+      "newProgrammes": 6,
       "newlyCurrent": false
     },
     {
@@ -822,7 +672,7 @@
       "source": "pluto-us",
       "sourceId": "5e9debf8c881310007d7bde1",
       "sourceName": "Deal or No Deal",
-      "newProgrammes": 3,
+      "newProgrammes": 6,
       "newlyCurrent": false
     },
     {
@@ -832,7 +682,7 @@
       "source": "pluto-us",
       "sourceId": "6ad7a23d0f04c58afc0110ad",
       "sourceName": "I (Almost) Got Away With It",
-      "newProgrammes": 4,
+      "newProgrammes": 7,
       "newlyCurrent": false
     },
     {
@@ -842,7 +692,7 @@
       "source": "samsung-us",
       "sourceId": "USBD1200002PM",
       "sourceName": "get TV",
-      "newProgrammes": 4,
+      "newProgrammes": 5,
       "newlyCurrent": false
     },
     {
@@ -852,7 +702,7 @@
       "source": "samsung-us",
       "sourceId": "USBC4400016CL",
       "sourceName": "Jamie Oliver",
-      "newProgrammes": 7,
+      "newProgrammes": 8,
       "newlyCurrent": false
     },
     {
@@ -862,7 +712,7 @@
       "source": "samsung-us",
       "sourceId": "US21000043S",
       "sourceName": "MeatEater",
-      "newProgrammes": 4,
+      "newProgrammes": 8,
       "newlyCurrent": false
     },
     {
@@ -882,7 +732,7 @@
       "source": "samsung-us",
       "sourceId": "US3300011V9",
       "sourceName": "The First 48",
-      "newProgrammes": 5,
+      "newProgrammes": 6,
       "newlyCurrent": false
     },
     {
@@ -892,7 +742,7 @@
       "source": "samsung-us",
       "sourceId": "USBD700016JY",
       "sourceName": "Dove Channel",
-      "newProgrammes": 3,
+      "newProgrammes": 2,
       "newlyCurrent": false
     },
     {
@@ -902,7 +752,7 @@
       "source": "samsung-us",
       "sourceId": "USAJ3504714A",
       "sourceName": "Cheddar News",
-      "newProgrammes": 8,
+      "newProgrammes": 10,
       "newlyCurrent": false
     },
     {
@@ -912,7 +762,7 @@
       "source": "samsung-us",
       "sourceId": "US3500006VF",
       "sourceName": "America's Got Talent",
-      "newProgrammes": 3,
+      "newProgrammes": 4,
       "newlyCurrent": false
     },
     {
@@ -922,7 +772,7 @@
       "source": "samsung-us",
       "sourceId": "USBC390002256",
       "sourceName": "Cold Case Files",
-      "newProgrammes": 5,
+      "newProgrammes": 6,
       "newlyCurrent": false
     },
     {
@@ -932,107 +782,7 @@
       "source": "samsung-us",
       "sourceId": "USBB52000246M",
       "sourceName": "Deal Zone",
-      "newProgrammes": 5,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "Pop.uk",
-      "name": "POP",
-      "region": "uk",
-      "source": "extra-uk",
-      "sourceId": "Pop.uk",
-      "sourceName": "UK - Pop",
-      "newProgrammes": 8,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "SkySportsF1.uk",
-      "name": "SKY SPORTS F1",
-      "region": "uk",
-      "source": "extra-uk",
-      "sourceId": "SkySportsF1.uk",
-      "sourceName": "UK - Sky Sports F1",
-      "newProgrammes": 23,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "live:dazn-1",
-      "name": "DAZN 1",
-      "region": "uk",
-      "source": "extra-uk",
-      "sourceId": "DAZN1.uk",
-      "sourceName": "UK - DAZN 1",
-      "newProgrammes": 8,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "uk.Sky Sports Premier League",
-      "name": "SKY SPORTS PREMIER LEAGUE",
-      "region": "uk",
-      "source": "extra-uk",
-      "sourceId": "SkySportsPremierLeague.uk",
-      "sourceName": "UK - Sky Sports Premier League",
-      "newProgrammes": 35,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "TNTSports1.uk",
-      "name": "TNT SPORT 1",
-      "region": "uk",
-      "source": "extra-uk",
-      "sourceId": "TNTSports1.uk",
-      "sourceName": "UK - TNT Sports 1",
-      "newProgrammes": 35,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "TNTSports2.uk",
-      "name": "TNT SPORT 2",
-      "region": "uk",
-      "source": "extra-uk",
-      "sourceId": "TNTSports2.uk",
-      "sourceName": "UK - TNT Sports 2",
-      "newProgrammes": 26,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "TNTSports3.uk",
-      "name": "TNT SPORT 3",
-      "region": "uk",
-      "source": "extra-uk",
-      "sourceId": "TNTSports3.uk",
-      "sourceName": "UK - TNT Sports 3",
-      "newProgrammes": 26,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "CourtTV.uk",
-      "name": "COURT TV",
-      "region": "uk",
-      "source": "extra-uk",
-      "sourceId": "CourtTV.uk",
-      "sourceName": "UK - Court TV",
-      "newProgrammes": 8,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "HGTV.uk",
-      "name": "D+| HGTV",
-      "region": "uk",
-      "source": "extra-uk",
-      "sourceId": "HGTV.uk",
-      "sourceName": "UK - HGTV",
-      "newProgrammes": 8,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "SkyShowcase.uk",
-      "name": "SKY SHOWCASE",
-      "region": "uk",
-      "source": "extra-uk",
-      "sourceId": "SkyShowcase.uk",
-      "sourceName": "UK - Sky Showcase",
-      "newProgrammes": 8,
+      "newProgrammes": 6,
       "newlyCurrent": false
     }
   ]
