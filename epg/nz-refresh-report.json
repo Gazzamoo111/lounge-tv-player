@@ -1,15 +1,15 @@
 {
-  "generatedAtUtc": "2026-12-21T11:00:22.216130+00:00",
+  "generatedAtUtc": "2026-12-21T22:42:17.864753+00:00",
   "nzChannels": 14,
   "conflicts": [],
   "sourceErrors": {},
   "coreNowCovered": 5,
-  "matchedChannels": 14,
-  "changedChannels": 14,
-  "addedProgrammes": 339,
-  "prunedExpired": 176,
-  "originalProgrammes": 120738,
-  "finalProgrammes": 120901,
+  "matchedChannels": 13,
+  "changedChannels": 13,
+  "addedProgrammes": 87,
+  "prunedExpired": 126,
+  "originalProgrammes": 119661,
+  "finalProgrammes": 119622,
   "sevenDayChannels": 5,
   "matched": [
     {
@@ -18,8 +18,8 @@
       "source": "mjh",
       "sourceId": "mjh-te-reo",
       "match": "exact-id",
-      "added": 38,
-      "latestUtc": "2026-12-28T22:30:00+00:00"
+      "added": 24,
+      "latestUtc": "2026-12-29T22:30:00+00:00"
     },
     {
       "name": "Three",
@@ -27,8 +27,8 @@
       "source": "mjh",
       "sourceId": "mjh-three",
       "match": "exact-id",
-      "added": 18,
-      "latestUtc": "2026-12-29T11:25:00+00:00"
+      "added": 7,
+      "latestUtc": "2026-12-30T00:05:00+00:00"
     },
     {
       "name": "TVNZ 1",
@@ -36,8 +36,8 @@
       "source": "mjh",
       "sourceId": "mjh-tvnz-1",
       "match": "exact-id",
-      "added": 19,
-      "latestUtc": "2026-12-29T11:45:00+00:00"
+      "added": 16,
+      "latestUtc": "2026-12-29T23:00:00+00:00"
     },
     {
       "name": "TVNZ 2",
@@ -45,8 +45,8 @@
       "source": "mjh",
       "sourceId": "mjh-tvnz-2",
       "match": "exact-id",
-      "added": 18,
-      "latestUtc": "2026-12-29T11:20:00+00:00"
+      "added": 22,
+      "latestUtc": "2026-12-29T23:00:00+00:00"
     },
     {
       "name": "Whakaata M\u0101ori",
@@ -54,8 +54,8 @@
       "source": "mjh",
       "sourceId": "mjh-maori-tv",
       "match": "exact-id",
-      "added": 39,
-      "latestUtc": "2026-12-29T17:30:00+00:00"
+      "added": 18,
+      "latestUtc": "2026-12-29T23:00:00+00:00"
     },
     {
       "name": "SKY SPORT 1",
@@ -63,17 +63,8 @@
       "source": "nz1",
       "sourceId": "Sky.Sport.1.nz",
       "match": "unique-nz-name",
-      "added": 15,
+      "added": 0,
       "latestUtc": "2026-12-25T01:00:00+00:00"
-    },
-    {
-      "name": "SKY SPORT 2",
-      "epgId": "SkySport2.nz",
-      "source": "nz1",
-      "sourceId": "Sky.Sport.2.nz",
-      "match": "unique-nz-name",
-      "added": 28,
-      "latestUtc": "2026-12-25T00:00:00+00:00"
     },
     {
       "name": "SKY SPORT 3",
@@ -81,7 +72,7 @@
       "source": "nz1",
       "sourceId": "Sky.Sport.3.nz",
       "match": "unique-nz-name",
-      "added": 6,
+      "added": 0,
       "latestUtc": "2026-12-25T03:15:00+00:00"
     },
     {
@@ -90,7 +81,7 @@
       "source": "nz1",
       "sourceId": "Sky.Sport.4.nz",
       "match": "unique-nz-name",
-      "added": 44,
+      "added": 0,
       "latestUtc": "2026-12-25T01:00:00+00:00"
     },
     {
@@ -99,7 +90,7 @@
       "source": "nz1",
       "sourceId": "Sky.Sport.5.nz",
       "match": "unique-nz-name",
-      "added": 14,
+      "added": 0,
       "latestUtc": "2026-12-25T00:00:00+00:00"
     },
     {
@@ -108,7 +99,7 @@
       "source": "nz1",
       "sourceId": "Sky.Sport.6.nz",
       "match": "unique-nz-name",
-      "added": 38,
+      "added": 0,
       "latestUtc": "2026-12-25T00:00:00+00:00"
     },
     {
@@ -117,7 +108,7 @@
       "source": "nz1",
       "sourceId": "Sky.Sport.7.nz",
       "match": "unique-nz-name",
-      "added": 12,
+      "added": 0,
       "latestUtc": "2026-12-25T03:00:00+00:00"
     },
     {
@@ -126,7 +117,7 @@
       "source": "nz1",
       "sourceId": "Sky.Sport.8.nz",
       "match": "unique-nz-name",
-      "added": 31,
+      "added": 0,
       "latestUtc": "2026-12-25T00:00:00+00:00"
     },
     {
@@ -135,7 +126,7 @@
       "source": "nz1",
       "sourceId": "Sky.Sport.9.nz",
       "match": "unique-nz-name",
-      "added": 19,
+      "added": 0,
       "latestUtc": "2026-12-25T00:30:00+00:00"
     }
   ]
