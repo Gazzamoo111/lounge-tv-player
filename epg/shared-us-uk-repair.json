@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T19:49:48.326417+00:00",
+  "generatedAt": "2026-12-25T23:58:41.693320+00:00",
   "eligible": 817,
   "blockedConflictingIds": [
     "DiscoveryTurbo.uk",
@@ -21,13 +21,13 @@
     {
       "source": "all-us",
       "region": "us",
-      "channels": 28033,
-      "matched": 219
+      "channels": 27961,
+      "matched": 224
     },
     {
       "source": "all-uk",
       "region": "uk",
-      "channels": 28033,
+      "channels": 27961,
       "matched": 79
     },
     {
@@ -45,8 +45,8 @@
     {
       "source": "plex-us",
       "region": "us",
-      "channels": 707,
-      "matched": 72
+      "channels": 703,
+      "matched": 82
     },
     {
       "source": "share-us",
@@ -61,24 +61,14 @@
       "matched": 79
     }
   ],
-  "modifiedTargets": 178,
-  "newlyCurrentTargets": 29,
-  "addedProgrammes": 8939,
-  "preservedProgrammes": 112042,
-  "inputProgrammes": 120833,
-  "prunedExpiredProgrammes": 8791,
-  "guideProgrammes": 120981,
+  "modifiedTargets": 160,
+  "newlyCurrentTargets": 2,
+  "addedProgrammes": 5786,
+  "preservedProgrammes": 115388,
+  "inputProgrammes": 116289,
+  "prunedExpiredProgrammes": 901,
+  "guideProgrammes": 121174,
   "repaired": [
-    {
-      "epgId": "DisneyJunior.us",
-      "name": "DISNEY JR",
-      "region": "us",
-      "source": "talk-us",
-      "sourceId": "I289.74796.schedulesdirect.org",
-      "sourceName": "DISNEY JR US",
-      "newProgrammes": 114,
-      "newlyCurrent": false
-    },
     {
       "epgId": "live:jewelry-television",
       "name": "JEWELRY TELEVISION",
@@ -97,16 +87,6 @@
       "sourceId": "I326.16062.schedulesdirect.org",
       "sourceName": "Great American Family",
       "newProgrammes": 36,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "HeroesAndIconsTV.us",
-      "name": "HEROES & ICONS",
-      "region": "us",
-      "source": "talk-us",
-      "sourceId": "I1167.61780.gracenote.com",
-      "sourceName": "Heroes & Icons",
-      "newProgrammes": 52,
       "newlyCurrent": false
     },
     {
@@ -130,16 +110,6 @@
       "newlyCurrent": false
     },
     {
-      "epgId": "live:hsn",
-      "name": "HSN",
-      "region": "us",
-      "source": "talk-us",
-      "sourceId": "I240.62077.schedulesdirect.org",
-      "sourceName": "HSN",
-      "newProgrammes": 48,
-      "newlyCurrent": false
-    },
-    {
       "epgId": "IndependentFilmChannel.us",
       "name": "IFC",
       "region": "us",
@@ -160,16 +130,6 @@
       "newlyCurrent": false
     },
     {
-      "epgId": "US-Lifetime Movies - East",
-      "name": "LIFETIME MOVIE NETWORK",
-      "region": "us",
-      "source": "talk-us",
-      "sourceId": "I253.18480.schedulesdirect.org",
-      "sourceName": "Lifetime Movie Network",
-      "newProgrammes": 30,
-      "newlyCurrent": false
-    },
-    {
       "epgId": "live:oxygen-true-crime",
       "name": "OXYGEN TRUE CRIME",
       "region": "us",
@@ -187,16 +147,6 @@
       "sourceId": "I230.18544.schedulesdirect.org",
       "sourceName": "Magnolia Network",
       "newProgrammes": 87,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "live:paramount-with-showtime-west",
-      "name": "PARAMOUNT+ WITH SHOWTIME WEST",
-      "region": "us",
-      "source": "talk-us",
-      "sourceId": "I546.11117.schedulesdirect.org",
-      "sourceName": "Paramount+ with Showtime (Pacific)",
-      "newProgrammes": 25,
       "newlyCurrent": false
     },
     {
@@ -250,26 +200,6 @@
       "newlyCurrent": false
     },
     {
-      "epgId": "US| TBS WEST HD",
-      "name": "TBS WEST",
-      "region": "us",
-      "source": "talk-us",
-      "sourceId": "I247.67890.schedulesdirect.org",
-      "sourceName": "TBS HD (Pacific)",
-      "newProgrammes": 88,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "US-Turner Classic Movies USA",
-      "name": "TCM",
-      "region": "us",
-      "source": "talk-us",
-      "sourceId": "I256.12852.schedulesdirect.org",
-      "sourceName": "TCM US",
-      "newProgrammes": 24,
-      "newlyCurrent": false
-    },
-    {
       "epgId": "live:tudn",
       "name": "TUDN",
       "region": "us",
@@ -297,16 +227,6 @@
       "sourceId": "I245.11164.schedulesdirect.org",
       "sourceName": "TNT",
       "newProgrammes": 51,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "US| TNT WEST HD",
-      "name": "TNT WEST",
-      "region": "us",
-      "source": "talk-us",
-      "sourceId": "I245.61340.schedulesdirect.org",
-      "sourceName": "TNT HD (Pacific)",
-      "newProgrammes": 35,
       "newlyCurrent": false
     },
     {
@@ -340,16 +260,6 @@
       "newlyCurrent": false
     },
     {
-      "epgId": "ViceOnTV.us",
-      "name": "VICE",
-      "region": "us",
-      "source": "talk-us",
-      "sourceId": "I271.18822.schedulesdirect.org",
-      "sourceName": "Vice",
-      "newProgrammes": 50,
-      "newlyCurrent": false
-    },
-    {
       "epgId": "WeTV.us",
       "name": "WE TV",
       "region": "us",
@@ -360,26 +270,6 @@
       "newlyCurrent": false
     },
     {
-      "epgId": "US-Cartoon Network USA - Pacific Feed",
-      "name": "CARTOON NETWORK WEST",
-      "region": "us",
-      "source": "talk-us",
-      "sourceId": "I297.18151.schedulesdirect.org",
-      "sourceName": "Cartoon Network (Pacific)",
-      "newProgrammes": 147,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "US-Disney - Pacific Feed",
-      "name": "DISNEY CHANNEL WEST",
-      "region": "us",
-      "source": "talk-us",
-      "sourceId": "I291.12510.schedulesdirect.org",
-      "sourceName": "Disney Channel (Pacific)",
-      "newProgrammes": 77,
-      "newlyCurrent": false
-    },
-    {
       "epgId": "DisneyXD.us",
       "name": "DISNEY XD",
       "region": "us",
@@ -387,26 +277,6 @@
       "sourceId": "I292.18279.schedulesdirect.org",
       "sourceName": "Disney XD",
       "newProgrammes": 144,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "us.Nickelodeon USA - Pacific Feed",
-      "name": "NICKELODEON WEST",
-      "region": "us",
-      "source": "talk-us",
-      "sourceId": "I300.11007.schedulesdirect.org",
-      "sourceName": "Nickelodeon (Pacific)",
-      "newProgrammes": 69,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "US-Cinemax - Pacific Feed",
-      "name": "CINEMAX WEST",
-      "region": "us",
-      "source": "talk-us",
-      "sourceId": "I516.12508.schedulesdirect.org",
-      "sourceName": "Cinemax (Pacific)",
-      "newProgrammes": 27,
       "newlyCurrent": false
     },
     {
@@ -450,52 +320,12 @@
       "newlyCurrent": false
     },
     {
-      "epgId": "US-Starz Encore - Pacific",
-      "name": "STARZ ENCORE WEST",
-      "region": "us",
-      "source": "talk-us",
-      "sourceId": "I536.17125.schedulesdirect.org",
-      "sourceName": "Starz Encore (Pacific)",
-      "newProgrammes": 24,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "US-Starz - Pacific",
-      "name": "STARZ WEST",
-      "region": "us",
-      "source": "talk-us",
-      "sourceId": "I526.12741.schedulesdirect.org",
-      "sourceName": "Starz (Pacific)",
-      "newProgrammes": 26,
-      "newlyCurrent": false
-    },
-    {
       "epgId": "TMC The Movie Channel",
       "name": "THE MOVIE CHANNEL",
       "region": "us",
       "source": "talk-us",
       "sourceId": "I553.11160.schedulesdirect.org",
       "sourceName": "The Movie Channel",
-      "newProgrammes": 41,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "US-CNBC USA",
-      "name": "CNBC",
-      "region": "us",
-      "source": "talk-us",
-      "sourceId": "I355.10139.schedulesdirect.org",
-      "sourceName": "CNBC",
-      "newProgrammes": 40,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "us.The Fight Network (United States) SDTV",
-      "name": "FIGHT NETWORK",
-      "region": "us",
-      "source": "talk-us",
-      "sourceId": "I388.81448.schedulesdirect.org",
-      "sourceName": "Fight Network",
       "newProgrammes": 41,
       "newlyCurrent": false
     },
@@ -630,36 +460,6 @@
       "newlyCurrent": false
     },
     {
-      "epgId": "FoxSports1.us",
-      "name": "FOX SPORTS 1",
-      "region": "us",
-      "source": "talk-us",
-      "sourceId": "I219.82541.schedulesdirect.org",
-      "sourceName": "Fox Sports 1 US",
-      "newProgrammes": 32,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "FoxSports2.us",
-      "name": "FOX SPORTS 2",
-      "region": "us",
-      "source": "talk-us",
-      "sourceId": "I618.33178.schedulesdirect.org",
-      "sourceName": "Fox Sports 2 US",
-      "newProgrammes": 39,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "US-NFL Red Zone",
-      "name": "NFL REDZONE",
-      "region": "us",
-      "source": "talk-us",
-      "sourceId": "I211.65025.schedulesdirect.org",
-      "sourceName": "NFL Redzone",
-      "newProgrammes": 6,
-      "newlyCurrent": false
-    },
-    {
       "epgId": "SECNetwork.us",
       "name": "SEC NETWORK",
       "region": "us",
@@ -667,26 +467,6 @@
       "sourceId": "I611.89535.schedulesdirect.org",
       "sourceName": "SEC Network",
       "newProgrammes": 48,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "live:abc-localish",
-      "name": "ABC LOCALISH",
-      "region": "us",
-      "source": "talk-us",
-      "sourceId": "I1178.35892.gracenote.com",
-      "sourceName": "ABC Localish",
-      "newProgrammes": 84,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "live:bet-west",
-      "name": "BET WEST",
-      "region": "us",
-      "source": "talk-us",
-      "sourceId": "I329.64673.schedulesdirect.org",
-      "sourceName": "BET HD (Pacific)",
-      "newProgrammes": 76,
       "newlyCurrent": false
     },
     {
@@ -740,16 +520,6 @@
       "newlyCurrent": false
     },
     {
-      "epgId": "ComedyCentral.us",
-      "name": "COMEDY CENTRAL WEST",
-      "region": "us",
-      "source": "talk-us",
-      "sourceId": "I249.64599.schedulesdirect.org",
-      "sourceName": "Comedy Central HD (Pacific)",
-      "newProgrammes": 95,
-      "newlyCurrent": false
-    },
-    {
       "epgId": "CookingChannel.us",
       "name": "COOKING CHANNEL",
       "region": "us",
@@ -767,26 +537,6 @@
       "sourceId": "I286.16617.schedulesdirect.org",
       "sourceName": "Destination America",
       "newProgrammes": 144,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "live:galavision",
-      "name": "GALAVISION",
-      "region": "us",
-      "source": "talk-us",
-      "sourceId": "I404.10222.schedulesdirect.org",
-      "sourceName": "Galavision",
-      "newProgrammes": 62,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "live:gem-shopping-network",
-      "name": "GEM SHOPPING NETWORK",
-      "region": "us",
-      "source": "talk-us",
-      "sourceId": "I1081.26643.gracenote.com",
-      "sourceName": "Gem Shopping Network",
-      "newProgrammes": 8,
       "newlyCurrent": false
     },
     {
@@ -810,493 +560,13 @@
       "newlyCurrent": false
     },
     {
-      "epgId": "US-FX Movie Channel",
-      "name": "FXM",
-      "region": "us",
-      "source": "talk-us",
-      "sourceId": "I258.14988.schedulesdirect.org",
-      "sourceName": "FXM",
-      "newProgrammes": 25,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "DiscoveryHistory.uk",
-      "name": "DISCOVERY HISTORY",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I428.24280.schedulesdirect.org",
-      "sourceName": "UK - Discovery History",
-      "newProgrammes": 52,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "DiscoveryScience.uk",
-      "name": "DISCOVERY SCIENCE",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I431.24282.schedulesdirect.org",
-      "sourceName": "UK - Discovery Science",
-      "newProgrammes": 60,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "uk.Disc.Turbo",
-      "name": "DISCOVERY TURBO +1",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I435.110284.schedulesdirect.org",
-      "sourceName": "UK - Discovery Turbo +1",
-      "newProgrammes": 58,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "HistoryChannel.uk",
-      "name": "SKY HISTORY",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I1028.21558.schedulesdirect.org",
-      "sourceName": "Sky History",
-      "newProgrammes": 60,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "uk.Boomerang +1",
-      "name": "BOOMERANG +1",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I284.48928.schedulesdirect.org",
-      "sourceName": "Boomerang +1",
-      "newProgrammes": 52,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "live:cartoon-network-1",
-      "name": "CARTOON NETWORK +1",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I307.50222.schedulesdirect.org",
-      "sourceName": "Cartoon Network +1",
-      "newProgrammes": 65,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "live:nickelodeon-1",
-      "name": "NICKELODEON +1",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I811.97277.schedulesdirect.org",
-      "sourceName": "Nickelodeon +1",
-      "newProgrammes": 101,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "5Action.uk",
-      "name": "5 ACTION",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I12.109246.schedulesdirect.org",
-      "sourceName": "UK - 5 Action",
-      "newProgrammes": 61,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "Film4.uk",
-      "name": "FILM 4",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I487.21494.schedulesdirect.org",
-      "sourceName": "UK - Film4",
-      "newProgrammes": 20,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "live:film-4-1",
-      "name": "FILM 4 +1",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I1000.25630.schedulesdirect.org",
-      "sourceName": "Film4 +1",
-      "newProgrammes": 20,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "GreatMovies.uk",
-      "name": "GREAT! MOVIES",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I533.81450.schedulesdirect.org",
-      "sourceName": "UK - GREAT! movies",
-      "newProgrammes": 55,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "SkyAction.uk",
-      "name": "SKY CINEMA ACTION",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I1002.61177.schedulesdirect.org",
-      "sourceName": "SKY Cinema Action",
-      "newProgrammes": 25,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "SkyCinemaComedy.uk",
-      "name": "SKY CINEMA COMEDY",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I1001.24039.schedulesdirect.org",
-      "sourceName": "Sky Cinema Comedy",
-      "newProgrammes": 26,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "SkyCinemaDrama.uk",
-      "name": "SKY CINEMA DRAMA",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I1000.61179.schedulesdirect.org",
-      "sourceName": "SKY Cinema Drama",
-      "newProgrammes": 32,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "SkyCinemaGreats.uk",
-      "name": "SKY CINEMA GREATS",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I1007.24042.schedulesdirect.org",
-      "sourceName": "Sky Cinema Greats",
-      "newProgrammes": 24,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "SkyCinemaHits.uk",
-      "name": "SKY CINEMA HITS",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I1003.49453.schedulesdirect.org",
-      "sourceName": "Sky Cinema Hits",
-      "newProgrammes": 30,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "SkyPremiere.uk",
-      "name": "SKY CINEMA PREMIER",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I1008.59691.schedulesdirect.org",
-      "sourceName": "Sky Cinema Premiere",
-      "newProgrammes": 28,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "SkyCinemaSelect.uk",
-      "name": "SKY CINEMA SELECT",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I1004.65340.schedulesdirect.org",
-      "sourceName": "Sky Cinema Select HD",
-      "newProgrammes": 27,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "SkyThriller.uk",
-      "name": "SKY CINEMA THRILLER",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I1005.50176.schedulesdirect.org",
-      "sourceName": "Sky Cinema Thriller",
-      "newProgrammes": 24,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "SkyCinemaAnimation.uk",
-      "name": "SKY CINEMA ANIMATION",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I998.115495.schedulesdirect.org",
-      "sourceName": "Sky Cinema Animation",
-      "newProgrammes": 12,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "uk.Sky Cinema Family",
-      "name": "SKY CINEMA FAMILY",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I1005.24040.schedulesdirect.org",
-      "sourceName": "Sky Cinema Family",
-      "newProgrammes": 27,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "SkySportsGolf.uk",
-      "name": "SKY SPORTS GOLF",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I1002.67695.schedulesdirect.org",
-      "sourceName": "Sky Sports Golf HD",
-      "newProgrammes": 30,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "SkySportsArena.uk",
-      "name": "SKY SPORTS +",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I1069.104324.schedulesdirect.org",
-      "sourceName": "Sky Sports+ HD",
-      "newProgrammes": 21,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "SkySportsAction.uk",
-      "name": "SKY SPORTS ACTION",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I1072.59533.schedulesdirect.org",
-      "sourceName": "Sky Sports Action HD",
-      "newProgrammes": 36,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "SkySportsCricket.uk",
-      "name": "SKY SPORTS CRICKET",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I1079.51204.schedulesdirect.org",
-      "sourceName": "Sky Sports Cricket",
-      "newProgrammes": 26,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "SkySportsFootball.uk",
-      "name": "SKY SPORTS FOOTBALL",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I1001.104327.schedulesdirect.org",
-      "sourceName": "Sky Sports Football",
-      "newProgrammes": 46,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "SkySportsMainEvent.uk",
-      "name": "SKY SPORTS MAIN EVENT",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I1000.49609.schedulesdirect.org",
-      "sourceName": "Sky Sports Main Event",
-      "newProgrammes": 17,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "SkySportsMix.uk",
-      "name": "SKY SPORTS MIX",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I1093.100265.schedulesdirect.org",
-      "sourceName": "SKY Sports Mix",
-      "newProgrammes": 44,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "SkySportsNews.uk",
-      "name": "SKY SPORTS NEWS",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I1095.20643.schedulesdirect.org",
-      "sourceName": "Sky Sports News",
-      "newProgrammes": 30,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "live:sky-sports-tennis",
-      "name": "SKY SPORTS TENNIS",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I1103.147889.schedulesdirect.org",
-      "sourceName": "Sky Sports Tennis",
-      "newProgrammes": 31,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "uk.Cartoon Network",
-      "name": "CARTOON NETWORK",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I306.17667.schedulesdirect.org",
-      "sourceName": "UK - Cartoon Network",
-      "newProgrammes": 65,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "uk.MTV HD",
-      "name": "MTV",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I758.80924.schedulesdirect.org",
-      "sourceName": "UK - MTV HD",
-      "newProgrammes": 56,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "5star.uk",
-      "name": "5 STAR",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I15.52336.schedulesdirect.org",
-      "sourceName": "UK - 5 Star",
-      "newProgrammes": 50,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "uk.5STAR +1",
-      "name": "5 STAR+1",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I1012.97290.schedulesdirect.org",
-      "sourceName": "5 Star +1",
-      "newProgrammes": 50,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "FiveUSA.uk",
-      "name": "5 USA",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I22.52335.schedulesdirect.org",
-      "sourceName": "UK - 5 USA",
-      "newProgrammes": 47,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "uk.5 USA +1",
-      "name": "5 USA +1",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I23.56890.schedulesdirect.org",
-      "sourceName": "5USA +1",
-      "newProgrammes": 47,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "BBC1.uk",
-      "name": "BBC ONE",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I128.69387.schedulesdirect.org",
-      "sourceName": "UK - BBC ONE",
-      "newProgrammes": 67,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "BBC2.uk",
-      "name": "BBC TWO",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I1003.50059.schedulesdirect.org",
-      "sourceName": "UK - BBC TWO",
-      "newProgrammes": 42,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "Channel4.uk",
-      "name": "CHANNEL 4",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I1021.50716.schedulesdirect.org",
-      "sourceName": "Channel 4 HD",
-      "newProgrammes": 42,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "live:channel-4-1",
-      "name": "CHANNEL 4 +1",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I1023.56892.schedulesdirect.org",
-      "sourceName": "Channel 4 +1",
-      "newProgrammes": 41,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "live:comedy-central-1",
-      "name": "COMEDY CENTRAL +1",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I393.47480.schedulesdirect.org",
-      "sourceName": "UK - Comedy Central+1",
-      "newProgrammes": 12,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "UandDave.uk",
-      "name": "DAVE",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I1306.73129.schedulesdirect.org",
-      "sourceName": "UK - Dave",
-      "newProgrammes": 48,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "uk.E4+1",
-      "name": "E4 +1",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I1009.33882.schedulesdirect.org",
-      "sourceName": "E4 +1",
-      "newProgrammes": 74,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "live:great-tv-1",
-      "name": "GREAT! TV +1",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I530.89657.schedulesdirect.org",
-      "sourceName": "Great TV +1",
-      "newProgrammes": 61,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "ITV1.uk",
-      "name": "ITV 1",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I635.17468.schedulesdirect.org",
-      "sourceName": "UK - ITV 1",
-      "newProgrammes": 40,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "Legend.uk",
-      "name": "LEGEND",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I712.73970.schedulesdirect.org",
-      "sourceName": "UK - LEGEND",
-      "newProgrammes": 35,
-      "newlyCurrent": false
-    },
-    {
-      "epgId": "More4.uk",
-      "name": "MORE 4",
-      "region": "uk",
-      "source": "talk-uk",
-      "sourceId": "I747.47657.schedulesdirect.org",
-      "sourceName": "UK - More4",
-      "newProgrammes": 56,
-      "newlyCurrent": false
-    },
-    {
       "epgId": "TBN.us",
       "name": "TBN",
       "region": "us",
       "source": "all-us",
       "sourceId": "TBN.us",
       "sourceName": "TBN",
-      "newProgrammes": 81,
+      "newProgrammes": 44,
       "newlyCurrent": false
     },
     {
@@ -1306,7 +576,7 @@
       "source": "share-us",
       "sourceId": "INFAST.US.us2",
       "sourceName": "INFAST US",
-      "newProgrammes": 84,
+      "newProgrammes": 32,
       "newlyCurrent": false
     },
     {
@@ -1316,7 +586,217 @@
       "source": "share-us",
       "sourceId": "Disney.Junior.HD.(Pacific).us2",
       "sourceName": "Disney Junior HD (Pacific)",
-      "newProgrammes": 101,
+      "newProgrammes": 57,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "HallmarkMoviesMysteries.us",
+      "name": "HALLMARK MYSTERY",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "Hallmark.Mystery.HD.us2",
+      "sourceName": "Hallmark Mystery HD",
+      "newProgrammes": 12,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "live:love-kills",
+      "name": "LOVE KILLS",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "Love.Kills.us2",
+      "sourceName": "Love Kills",
+      "newProgrammes": 43,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "HLN.us",
+      "name": "HLN",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "HLN.HD.us2",
+      "sourceName": "HLN HD",
+      "newProgrammes": 45,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "INDIEplex.us",
+      "name": "INDIEPLEX",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "IndiePlex.HD.us2",
+      "sourceName": "IndiePlex HD",
+      "newProgrammes": 15,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "live:moviesphere-gold",
+      "name": "MOVIESPHERE GOLD",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "MovieSphere.Gold.us2",
+      "sourceName": "MovieSphere Gold",
+      "newProgrammes": 14,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "IonMystery.us",
+      "name": "ION MYSTERY",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "ION.Mystery.us2",
+      "sourceName": "ION Mystery",
+      "newProgrammes": 24,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "LawAndCrime.us",
+      "name": "LAW AND CRIME",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "Law.and.Crime.us2",
+      "sourceName": "Law and Crime",
+      "newProgrammes": 31,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "LRW.us",
+      "name": "LIFETIME REAL WOMEN",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "Lifetime.Real.Women.us2",
+      "sourceName": "Lifetime Real Women",
+      "newProgrammes": 27,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "live:lmn",
+      "name": "LMN",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "LMN.HD.us2",
+      "sourceName": "LMN HD",
+      "newProgrammes": 15,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "us.Local Programming",
+      "name": "LOCAL NOW",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "Local.Now.us2",
+      "sourceName": "Local Now",
+      "newProgrammes": 24,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "Logo.us",
+      "name": "LOGO",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "Logo.us2",
+      "sourceName": "Logo",
+      "newProgrammes": 17,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "live:pureflix-tv",
+      "name": "PUREFLIX TV",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "Pure.Flix.TV.us2",
+      "sourceName": "Pure Flix TV",
+      "newProgrammes": 16,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "live:racer-network",
+      "name": "RACER NETWORK",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "RACER.Network.HD.us2",
+      "sourceName": "RACER Network HD",
+      "newProgrammes": 31,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "live:somos-novelas",
+      "name": "SOMOS NOVELAS",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "Somos.Novelas.us2",
+      "sourceName": "Somos Novelas",
+      "newProgrammes": 28,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "live:stories-by-amc",
+      "name": "STORIES BY AMC",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "Stories.by.AMC.us2",
+      "sourceName": "Stories by AMC",
+      "newProgrammes": 32,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "QVCPlus.us",
+      "name": "QVC 2",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "QVC2.us2",
+      "sourceName": "QVC2",
+      "newProgrammes": 14,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "live:tastemade-home",
+      "name": "TASTEMADE HOME",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "Tastemade.Home.us2",
+      "sourceName": "Tastemade Home",
+      "newProgrammes": 23,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "live:tastemade-travel",
+      "name": "TASTEMADE TRAVEL",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "Tastemade.Travel.us2",
+      "sourceName": "Tastemade Travel",
+      "newProgrammes": 11,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "recipetv-hd",
+      "name": "RECIPE TV",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "Recipe.TV.HD.us2",
+      "sourceName": "Recipe TV HD",
+      "newProgrammes": 45,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "RETROplex.us",
+      "name": "RETROPLEX",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "RetroPlex.HD.us2",
+      "sourceName": "RetroPlex HD",
+      "newProgrammes": 18,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "live:the-repair-shop",
+      "name": "THE REPAIR SHOP",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "The.Repair.Shop.us2",
+      "sourceName": "The Repair Shop",
+      "newProgrammes": 29,
       "newlyCurrent": false
     },
     {
@@ -1326,7 +806,17 @@
       "source": "share-us",
       "sourceId": "Syfy.HD.(Pacific).us2",
       "sourceName": "Syfy HD (Pacific)",
-      "newProgrammes": 49,
+      "newProgrammes": 20,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "live:tribeca-festival",
+      "name": "TRIBECA FESTIVAL+",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "Tribeca.Festival.+.us2",
+      "sourceName": "Tribeca Festival +",
+      "newProgrammes": 18,
       "newlyCurrent": false
     },
     {
@@ -1336,7 +826,27 @@
       "source": "share-us",
       "sourceId": "UniMas.HD.(Pacific).us2",
       "sourceName": "UniMas HD (Pacific)",
-      "newProgrammes": 51,
+      "newProgrammes": 21,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "US-TeenNick - Eastern",
+      "name": "TEEN NICK",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "Teen.Nick.us2",
+      "sourceName": "Teen Nick",
+      "newProgrammes": 55,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "live:universo",
+      "name": "UNIVERSO",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "UNIVERSO.HD.us2",
+      "sourceName": "UNIVERSO HD",
+      "newProgrammes": 23,
       "newlyCurrent": false
     },
     {
@@ -1346,7 +856,7 @@
       "source": "share-us",
       "sourceId": "TLC.HD.(Pacific).us2",
       "sourceName": "TLC HD (Pacific)",
-      "newProgrammes": 77,
+      "newProgrammes": 48,
       "newlyCurrent": false
     },
     {
@@ -1356,7 +866,7 @@
       "source": "share-us",
       "sourceId": "truTV.HD.(Pacific).us2",
       "sourceName": "truTV HD (Pacific)",
-      "newProgrammes": 49,
+      "newProgrammes": 32,
       "newlyCurrent": false
     },
     {
@@ -1366,7 +876,7 @@
       "source": "share-us",
       "sourceId": "USA.Network.HD.(Pacific).us2",
       "sourceName": "USA Network HD (Pacific)",
-      "newProgrammes": 61,
+      "newProgrammes": 25,
       "newlyCurrent": false
     },
     {
@@ -1376,7 +886,7 @@
       "source": "share-us",
       "sourceId": "3ABN.Kids.Network.us2",
       "sourceName": "3ABN Kids Network",
-      "newProgrammes": 131,
+      "newProgrammes": 72,
       "newlyCurrent": false
     },
     {
@@ -1386,7 +896,7 @@
       "source": "share-us",
       "sourceId": "Disney.XD.HD.(Pacific).us2",
       "sourceName": "Disney XD HD (Pacific)",
-      "newProgrammes": 91,
+      "newProgrammes": 48,
       "newlyCurrent": false
     },
     {
@@ -1396,7 +906,257 @@
       "source": "share-us",
       "sourceId": "MeTV.Toons.us2",
       "sourceName": "MeTV Toons",
-      "newProgrammes": 75,
+      "newProgrammes": 35,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "live:a-z-classic-flix",
+      "name": "A-Z CLASSIC FLIX",
+      "region": "us",
+      "source": "all-us",
+      "sourceId": "a-z.Classic.Flix.us",
+      "sourceName": "a-z Classic Flix",
+      "newProgrammes": 2,
+      "newlyCurrent": true
+    },
+    {
+      "epgId": "CatchyComedy.us",
+      "name": "CATCHY COMEDY",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "Catchy.Comedy.us2",
+      "sourceName": "Catchy Comedy",
+      "newProgrammes": 45,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "HBO2.us",
+      "name": "HBO 2",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "HBO2.HD.us2",
+      "sourceName": "HBO2 HD",
+      "newProgrammes": 25,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "HBOComedy.us",
+      "name": "HBO COMEDY",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "HBO.Comedy.HD.us2",
+      "sourceName": "HBO Comedy HD",
+      "newProgrammes": 15,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "HBOSignature.us",
+      "name": "HBO SIGNATURE",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "HBO.Signature.HD.us2",
+      "sourceName": "HBO Signature HD",
+      "newProgrammes": 15,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "HBOZone.us",
+      "name": "HBO ZONE",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "HBO.Zone.HD.us2",
+      "sourceName": "HBO Zone HD",
+      "newProgrammes": 15,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "MOVIEplex.us",
+      "name": "MOVIEPLEX",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "MoviePlex.HD.us2",
+      "sourceName": "MoviePlex HD",
+      "newProgrammes": 15,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "ScreenPix.us",
+      "name": "SCREENPIX",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "ScreenPix.us2",
+      "sourceName": "ScreenPix",
+      "newProgrammes": 14,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "ScreenPixAction.us",
+      "name": "SCREENPIX ACTION",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "ScreenPix.Action.us2",
+      "sourceName": "ScreenPix Action",
+      "newProgrammes": 15,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "ScreenPixVoices.us",
+      "name": "SCREENPIX VOICES",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "ScreenPix.Voices.us2",
+      "sourceName": "ScreenPix Voices",
+      "newProgrammes": 14,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "ScreenPixWestern.us",
+      "name": "SCREENPIX WESTERNS",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "ScreenPix.Westerns.us2",
+      "sourceName": "ScreenPix Westerns",
+      "newProgrammes": 19,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "Showtime2.us",
+      "name": "SHOWTIME 2",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "Showtime.2.HD.us2",
+      "sourceName": "Showtime 2 HD",
+      "newProgrammes": 11,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "TFD.us",
+      "name": "THE FILM DETECTIVE",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "The.Film.Detective.us2",
+      "sourceName": "The Film Detective",
+      "newProgrammes": 23,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "live:acc-digital-network",
+      "name": "ACC DIGITAL NETWORK",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "ACC.Digital.Network.us2",
+      "sourceName": "ACC Digital Network",
+      "newProgrammes": 9,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "CBSSportsGolazo.us",
+      "name": "CBS Sports Golazo Network",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "CBS.Sports.Golazo.Network.us2",
+      "sourceName": "CBS Sports Golazo Network",
+      "newProgrammes": 28,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "live:espn8-the-ocho",
+      "name": "ESPN8: THE OCHO",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "ESPN8.The.Ocho.us2",
+      "sourceName": "ESPN8 The Ocho",
+      "newProgrammes": 26,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "live:marquee-sports-network",
+      "name": "MARQUEE SPORTS NETWORK",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "Marquee.Sports.Network.HD.us2",
+      "sourceName": "Marquee Sports Network HD",
+      "newProgrammes": 28,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "us.MSG 2",
+      "name": "MSG 2",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "MSG2.HD.us2",
+      "sourceName": "MSG2 HD",
+      "newProgrammes": 3,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "MadisonSquareGardenPlus.us",
+      "name": "MSG PLUS",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "MSG.Plus.us2",
+      "sourceName": "MSG Plus",
+      "newProgrammes": 28,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "live:nbc-sports-california-plus",
+      "name": "NBC SPORTS CALIFORNIA PLUS",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "NBC.Sports.California.Plus.us2",
+      "sourceName": "NBC Sports California Plus",
+      "newProgrammes": 24,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "live:nbc-sports-now",
+      "name": "NBC SPORTS NOW",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "NBC.Sports.Now.us2",
+      "sourceName": "NBC Sports Now",
+      "newProgrammes": 29,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "live:nbc-sports-uhd-4k",
+      "name": "NBC SPORTS UHD/4K",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "NBC.Sports.4K.us2",
+      "sourceName": "NBC Sports 4K",
+      "newProgrammes": 6,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "live:sportsgrid",
+      "name": "SPORTSGRID",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "SportsGrid.us2",
+      "sourceName": "SportsGrid",
+      "newProgrammes": 19,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "WorldPokerTour.us",
+      "name": "WORLD POKER TOUR",
+      "region": "us",
+      "source": "pluto-us",
+      "sourceId": "5616f9c0ada51f8004c4b091",
+      "sourceName": "World Poker Tour",
+      "newProgrammes": 6,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "live:america-s-test-kitchen",
+      "name": "AMERICA'S TEST KITCHEN",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "America\u2019s.Test.Kitchen.us2",
+      "sourceName": "America\u2019s Test Kitchen",
+      "newProgrammes": 47,
       "newlyCurrent": false
     },
     {
@@ -1406,7 +1166,77 @@
       "source": "share-us",
       "sourceId": "Animal.Planet.HD.(Pacific).us2",
       "sourceName": "Animal Planet HD (Pacific)",
-      "newProgrammes": 48,
+      "newProgrammes": 24,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "live:cinemax-action",
+      "name": "CINEMAX ACTION",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "Cinemax.Action.us2",
+      "sourceName": "Cinemax Action",
+      "newProgrammes": 12,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "live:cinemax-classics",
+      "name": "CINEMAX CLASSICS",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "Cinemax.Classics.us2",
+      "sourceName": "Cinemax Classics",
+      "newProgrammes": 14,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "live:cinemax-hits",
+      "name": "CINEMAX HITS",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "Cinemax.Hits.us2",
+      "sourceName": "Cinemax Hits",
+      "newProgrammes": 12,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "BETjams.us",
+      "name": "BET JAMS",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "BET.Jams.us2",
+      "sourceName": "BET Jams",
+      "newProgrammes": 24,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "BETSoul.us",
+      "name": "BET SOUL",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "BET.Soul.us2",
+      "sourceName": "BET Soul",
+      "newProgrammes": 16,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "BlazeTV.us",
+      "name": "BLAZE TV",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "Blaze.TV.us2",
+      "sourceName": "Blaze TV",
+      "newProgrammes": 15,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "BounceTV.us",
+      "name": "BOUNCE TV",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "Bounce.TV.us2",
+      "sourceName": "Bounce TV",
+      "newProgrammes": 23,
       "newlyCurrent": false
     },
     {
@@ -1416,7 +1246,67 @@
       "source": "share-us",
       "sourceId": "Bravo.(Pacific).us2",
       "sourceName": "Bravo (Pacific)",
-      "newProgrammes": 41,
+      "newProgrammes": 24,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "live:danger-tv",
+      "name": "DANGER TV",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "DangerTV.us2",
+      "sourceName": "DangerTV",
+      "newProgrammes": 35,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "ChargeTV.us",
+      "name": "CHARGE!",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "CHARGE!.us2",
+      "sourceName": "CHARGE!",
+      "newProgrammes": 30,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "Comet.us",
+      "name": "COMET",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "Comet.us2",
+      "sourceName": "Comet",
+      "newProgrammes": 29,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "live:family-movie-classics",
+      "name": "FAMILY MOVIE CLASSICS",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "Family.Movie.Classics.us2",
+      "sourceName": "Family Movie Classics",
+      "newProgrammes": 14,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "live:fox-soul",
+      "name": "FOX SOUL",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "FOX.SOUL.us2",
+      "sourceName": "FOX SOUL",
+      "newProgrammes": 32,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "live:great-american-romcoms",
+      "name": "GREAT AMERICAN ROMCOMS",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "Great.American.Romcoms.us2",
+      "sourceName": "Great American Romcoms",
+      "newProgrammes": 16,
       "newlyCurrent": false
     },
     {
@@ -1426,7 +1316,17 @@
       "source": "share-us",
       "sourceId": "Baby.TV.US.us2",
       "sourceName": "Baby TV US",
-      "newProgrammes": 96,
+      "newProgrammes": 48,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "live:hbo-latino",
+      "name": "HBO LATINO",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "HBO.Latino.HD.us2",
+      "sourceName": "HBO Latino HD",
+      "newProgrammes": 25,
       "newlyCurrent": false
     },
     {
@@ -1436,7 +1336,7 @@
       "source": "share-us",
       "sourceId": "Freeform.Pacific.us2",
       "sourceName": "Freeform Pacific",
-      "newProgrammes": 38,
+      "newProgrammes": 22,
       "newlyCurrent": false
     },
     {
@@ -1446,7 +1346,7 @@
       "source": "share-us",
       "sourceId": "FX.HD.(Pacific).us2",
       "sourceName": "FX HD (Pacific)",
-      "newProgrammes": 27,
+      "newProgrammes": 15,
       "newlyCurrent": false
     },
     {
@@ -1456,8 +1356,18 @@
       "source": "share-us",
       "sourceId": "FXX.HD.(Pacific).us2",
       "sourceName": "FXX HD (Pacific)",
-      "newProgrammes": 96,
+      "newProgrammes": 42,
       "newlyCurrent": false
+    },
+    {
+      "epgId": "live:in-touch",
+      "name": "IN TOUCH +",
+      "region": "us",
+      "source": "all-us",
+      "sourceId": "In.Touch.+.us",
+      "sourceName": "In Touch +",
+      "newProgrammes": 8,
+      "newlyCurrent": true
     },
     {
       "epgId": "5Select.uk",
@@ -1466,7 +1376,7 @@
       "source": "share-uk",
       "sourceId": "5SELECT.uk",
       "sourceName": "5SELECT",
-      "newProgrammes": 49,
+      "newProgrammes": 24,
       "newlyCurrent": false
     },
     {
@@ -1476,7 +1386,7 @@
       "source": "share-uk",
       "sourceId": "Nat.Geo.HD.uk",
       "sourceName": "Nat Geo HD",
-      "newProgrammes": 47,
+      "newProgrammes": 22,
       "newlyCurrent": false
     },
     {
@@ -1486,7 +1396,7 @@
       "source": "share-uk",
       "sourceId": "Nat.Geo.Wild.uk",
       "sourceName": "Nat Geo Wild",
-      "newProgrammes": 46,
+      "newProgrammes": 21,
       "newlyCurrent": false
     },
     {
@@ -1496,7 +1406,7 @@
       "source": "share-uk",
       "sourceId": "Sky.Drama.HD.uk",
       "sourceName": "Sky Drama HD",
-      "newProgrammes": 32,
+      "newProgrammes": 16,
       "newlyCurrent": false
     },
     {
@@ -1506,7 +1416,7 @@
       "source": "share-uk",
       "sourceId": "Sky.Greats.HD.uk",
       "sourceName": "Sky Greats HD",
-      "newProgrammes": 25,
+      "newProgrammes": 10,
       "newlyCurrent": false
     },
     {
@@ -1516,7 +1426,7 @@
       "source": "share-uk",
       "sourceId": "Sky.Thriller.HD.uk",
       "sourceName": "Sky Thriller HD",
-      "newProgrammes": 21,
+      "newProgrammes": 11,
       "newlyCurrent": false
     },
     {
@@ -1526,7 +1436,7 @@
       "source": "share-uk",
       "sourceId": "Sky.Adventure.uk",
       "sourceName": "Sky Adventure",
-      "newProgrammes": 30,
+      "newProgrammes": 14,
       "newlyCurrent": false
     },
     {
@@ -1536,7 +1446,7 @@
       "source": "share-uk",
       "sourceId": "DAYSTAR.HD.uk",
       "sourceName": "DAYSTAR HD",
-      "newProgrammes": 9,
+      "newProgrammes": 8,
       "newlyCurrent": false
     },
     {
@@ -1546,7 +1456,7 @@
       "source": "share-uk",
       "sourceId": "ITV1+1.uk",
       "sourceName": "ITV1+1",
-      "newProgrammes": 39,
+      "newProgrammes": 19,
       "newlyCurrent": false
     },
     {
@@ -1556,28 +1466,8 @@
       "source": "share-uk",
       "sourceId": "U.and.YESTERDAY.uk",
       "sourceName": "U and YESTERDAY",
-      "newProgrammes": 55,
+      "newProgrammes": 26,
       "newlyCurrent": false
-    },
-    {
-      "epgId": "NFLChannel.us",
-      "name": "NFL CHANNEL",
-      "region": "us",
-      "source": "plex-us",
-      "sourceId": "6a1610bebdf296985fd95603-61e805952502a7a6fa84d70f",
-      "sourceName": "NFL Channel",
-      "newProgrammes": 11,
-      "newlyCurrent": true
-    },
-    {
-      "epgId": "PokerGo.us",
-      "name": "POKERGO",
-      "region": "us",
-      "source": "plex-us",
-      "sourceId": "6a1610bebdf296985fd95603-64ac687b4192b4e1bab96279",
-      "sourceName": "PokerGO",
-      "newProgrammes": 17,
-      "newlyCurrent": true
     },
     {
       "epgId": "WesternTV.us",
@@ -1586,8 +1476,8 @@
       "source": "pluto-us",
       "sourceId": "5e8df4bc16e34700077e77d3",
       "sourceName": "Western TV",
-      "newProgrammes": 30,
-      "newlyCurrent": true
+      "newProgrammes": 6,
+      "newlyCurrent": false
     },
     {
       "epgId": "live:let-s-make-a-deal",
@@ -1596,8 +1486,8 @@
       "source": "pluto-us",
       "sourceId": "6267352efcf21c0007c76642",
       "sourceName": "Let's Make A Deal",
-      "newProgrammes": 15,
-      "newlyCurrent": true
+      "newProgrammes": 4,
+      "newlyCurrent": false
     },
     {
       "epgId": "live:the-price-is-right-the-barker-era",
@@ -1606,28 +1496,8 @@
       "source": "pluto-us",
       "sourceId": "5f7791b8372da90007fd45e6",
       "sourceName": "The Price Is Right: The Barker Era",
-      "newProgrammes": 16,
-      "newlyCurrent": true
-    },
-    {
-      "epgId": "live:today-all-day",
-      "name": "TODAY ALL DAY",
-      "region": "us",
-      "source": "plex-us",
-      "sourceId": "6a1610bebdf296985fd95603-5fc70600598c41002da3dd39",
-      "sourceName": "TODAY All Day",
-      "newProgrammes": 25,
-      "newlyCurrent": true
-    },
-    {
-      "epgId": "live:heartland",
-      "name": "HEARTLAND",
-      "region": "us",
-      "source": "plex-us",
-      "sourceId": "6a1610bebdf296985fd95603-6449369eb3ff17382cae5806",
-      "sourceName": "Heartland",
-      "newProgrammes": 35,
-      "newlyCurrent": true
+      "newProgrammes": 3,
+      "newlyCurrent": false
     },
     {
       "epgId": "live:fox-sports",
@@ -1636,18 +1506,8 @@
       "source": "pluto-us",
       "sourceId": "5a74b8e1e22a61737979c6bf",
       "sourceName": "FOX Sports",
-      "newProgrammes": 22,
-      "newlyCurrent": true
-    },
-    {
-      "epgId": "WorldPokerTour.us",
-      "name": "WORLD POKER TOUR",
-      "region": "us",
-      "source": "pluto-us",
-      "sourceId": "5616f9c0ada51f8004c4b091",
-      "sourceName": "World Poker Tour",
-      "newProgrammes": 30,
-      "newlyCurrent": true
+      "newProgrammes": 3,
+      "newlyCurrent": false
     },
     {
       "epgId": "live:america-s-funniest-home-videos",
@@ -1656,8 +1516,8 @@
       "source": "pluto-us",
       "sourceId": "691cf0410a78a9ce61ad2121",
       "sourceName": "America's Funniest Home Videos",
-      "newProgrammes": 23,
-      "newlyCurrent": true
+      "newProgrammes": 6,
+      "newlyCurrent": false
     },
     {
       "epgId": "live:beach-day",
@@ -1666,18 +1526,8 @@
       "source": "pluto-us",
       "sourceId": "68bb162bb3900870ec364cbe",
       "sourceName": "Beach Day",
-      "newProgrammes": 35,
-      "newlyCurrent": true
-    },
-    {
-      "epgId": "live:confess-by-nosey",
-      "name": "CONFESS BY NOSEY",
-      "region": "us",
-      "source": "plex-us",
-      "sourceId": "6a1610bebdf296985fd95603-6438ee5a83766488c3bc9d4d",
-      "sourceName": "Confess by Nosey",
-      "newProgrammes": 40,
-      "newlyCurrent": true
+      "newProgrammes": 7,
+      "newlyCurrent": false
     },
     {
       "epgId": "live:dateline-24-7",
@@ -1686,18 +1536,8 @@
       "source": "pluto-us",
       "sourceId": "637413d8531e0c0007442d6d",
       "sourceName": "Dateline 24/7",
-      "newProgrammes": 14,
-      "newlyCurrent": true
-    },
-    {
-      "epgId": "live:fail-army",
-      "name": "FAIL ARMY",
-      "region": "us",
-      "source": "plex-us",
-      "sourceId": "6a1610bebdf296985fd95603-5eea605574085f0040ddc791",
-      "sourceName": "FailArmy",
-      "newProgrammes": 55,
-      "newlyCurrent": true
+      "newProgrammes": 2,
+      "newlyCurrent": false
     },
     {
       "epgId": "live:deal-or-no-deal",
@@ -1706,8 +1546,8 @@
       "source": "pluto-us",
       "sourceId": "5e9debf8c881310007d7bde1",
       "sourceName": "Deal or No Deal",
-      "newProgrammes": 13,
-      "newlyCurrent": true
+      "newProgrammes": 3,
+      "newlyCurrent": false
     },
     {
       "epgId": "live:i-almost-got-away-with-it",
@@ -1716,8 +1556,8 @@
       "source": "pluto-us",
       "sourceId": "6ad7a23d0f04c58afc0110ad",
       "sourceName": "I (Almost) Got Away With It",
-      "newProgrammes": 18,
-      "newlyCurrent": true
+      "newProgrammes": 4,
+      "newlyCurrent": false
     },
     {
       "epgId": "GetTV.us",
@@ -1726,8 +1566,8 @@
       "source": "samsung-us",
       "sourceId": "USBD1200002PM",
       "sourceName": "get TV",
-      "newProgrammes": 7,
-      "newlyCurrent": true
+      "newProgrammes": 3,
+      "newlyCurrent": false
     },
     {
       "epgId": "live:jamie-oliver",
@@ -1736,8 +1576,8 @@
       "source": "samsung-us",
       "sourceId": "USBC4400016CL",
       "sourceName": "Jamie Oliver",
-      "newProgrammes": 6,
-      "newlyCurrent": true
+      "newProgrammes": 2,
+      "newlyCurrent": false
     },
     {
       "epgId": "live:meateater",
@@ -1746,8 +1586,8 @@
       "source": "samsung-us",
       "sourceId": "US21000043S",
       "sourceName": "MeatEater",
-      "newProgrammes": 8,
-      "newlyCurrent": true
+      "newProgrammes": 7,
+      "newlyCurrent": false
     },
     {
       "epgId": "live:military-heroes",
@@ -1756,8 +1596,8 @@
       "source": "samsung-us",
       "sourceId": "USBC39000204J",
       "sourceName": "Military Heroes",
-      "newProgrammes": 5,
-      "newlyCurrent": true
+      "newProgrammes": 3,
+      "newlyCurrent": false
     },
     {
       "epgId": "live:the-first-48",
@@ -1766,8 +1606,8 @@
       "source": "samsung-us",
       "sourceId": "US3300011V9",
       "sourceName": "The First 48",
-      "newProgrammes": 7,
-      "newlyCurrent": true
+      "newProgrammes": 5,
+      "newlyCurrent": false
     },
     {
       "epgId": "live:dove-channel",
@@ -1776,8 +1616,8 @@
       "source": "samsung-us",
       "sourceId": "USBD700016JY",
       "sourceName": "Dove Channel",
-      "newProgrammes": 4,
-      "newlyCurrent": true
+      "newProgrammes": 2,
+      "newlyCurrent": false
     },
     {
       "epgId": "CheddarNews.us",
@@ -1786,8 +1626,18 @@
       "source": "samsung-us",
       "sourceId": "USAJ3504714A",
       "sourceName": "Cheddar News",
-      "newProgrammes": 4,
-      "newlyCurrent": true
+      "newProgrammes": 2,
+      "newlyCurrent": false
+    },
+    {
+      "epgId": "BilliardsTV.kr",
+      "name": "BILLIARD TV",
+      "region": "us",
+      "source": "share-us",
+      "sourceId": "Billiard.TV.us2",
+      "sourceName": "Billiard TV",
+      "newProgrammes": 8,
+      "newlyCurrent": false
     },
     {
       "epgId": "live:america-s-got-talent",
@@ -1796,8 +1646,8 @@
       "source": "samsung-us",
       "sourceId": "US3500006VF",
       "sourceName": "America's Got Talent",
-      "newProgrammes": 4,
-      "newlyCurrent": true
+      "newProgrammes": 2,
+      "newlyCurrent": false
     },
     {
       "epgId": "live:cold-case-files",
@@ -1806,8 +1656,8 @@
       "source": "samsung-us",
       "sourceId": "USBC390002256",
       "sourceName": "Cold Case Files",
-      "newProgrammes": 7,
-      "newlyCurrent": true
+      "newProgrammes": 5,
+      "newlyCurrent": false
     },
     {
       "epgId": "live:deal-zone",
@@ -1816,38 +1666,8 @@
       "source": "samsung-us",
       "sourceId": "USBB52000246M",
       "sourceName": "Deal Zone",
-      "newProgrammes": 7,
-      "newlyCurrent": true
-    },
-    {
-      "epgId": "live:gusto-tv",
-      "name": "GUSTO TV",
-      "region": "us",
-      "source": "plex-us",
-      "sourceId": "6a1610bebdf296985fd95603-5f8746eabd529300418246d9",
-      "sourceName": "GUSTOTV",
-      "newProgrammes": 37,
-      "newlyCurrent": true
-    },
-    {
-      "epgId": "JohnnyCarsonTV.us",
-      "name": "JOHNNY CARSON TV",
-      "region": "us",
-      "source": "plex-us",
-      "sourceId": "6a1610bebdf296985fd95603-60d4edd6b2fdec002c141123",
-      "sourceName": "Johnny Carson TV",
-      "newProgrammes": 27,
-      "newlyCurrent": true
-    },
-    {
-      "epgId": "live:bein-sports-xtra",
-      "name": "BEIN SPORTS XTRA",
-      "region": "us",
-      "source": "plex-us",
-      "sourceId": "6a1610bebdf296985fd95603-60a53634126de9002e694bc4",
-      "sourceName": "beIN SPORTS XTRA",
-      "newProgrammes": 23,
-      "newlyCurrent": true
+      "newProgrammes": 5,
+      "newlyCurrent": false
     }
   ]
 }
