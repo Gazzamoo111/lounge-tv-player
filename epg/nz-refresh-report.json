@@ -1,15 +1,15 @@
 {
-  "generatedAtUtc": "2026-12-25T10:56:41.266393+00:00",
+  "generatedAtUtc": "2026-12-25T20:45:05.569359+00:00",
   "nzChannels": 14,
   "conflicts": [],
   "sourceErrors": {},
   "coreNowCovered": 5,
-  "matchedChannels": 7,
-  "changedChannels": 7,
-  "addedProgrammes": 96,
-  "prunedExpired": 123,
-  "originalProgrammes": 123262,
-  "finalProgrammes": 123235,
+  "matchedChannels": 14,
+  "changedChannels": 14,
+  "addedProgrammes": 239,
+  "prunedExpired": 209,
+  "originalProgrammes": 120981,
+  "finalProgrammes": 121011,
   "sevenDayChannels": 5,
   "matched": [
     {
@@ -18,8 +18,8 @@
       "source": "mjh",
       "sourceId": "mjh-te-reo",
       "match": "exact-id",
-      "added": 0,
-      "latestUtc": "2027-01-02T03:30:00+00:00"
+      "added": 14,
+      "latestUtc": "2027-01-03T03:30:00+00:00"
     },
     {
       "name": "Three",
@@ -27,8 +27,8 @@
       "source": "mjh",
       "sourceId": "mjh-three",
       "match": "exact-id",
-      "added": 14,
-      "latestUtc": "2027-01-02T11:45:00+00:00"
+      "added": 10,
+      "latestUtc": "2027-01-02T20:55:00+00:00"
     },
     {
       "name": "TVNZ 1",
@@ -36,8 +36,8 @@
       "source": "mjh",
       "sourceId": "mjh-tvnz-1",
       "match": "exact-id",
-      "added": 15,
-      "latestUtc": "2027-01-02T11:55:00+00:00"
+      "added": 14,
+      "latestUtc": "2027-01-02T21:00:00+00:00"
     },
     {
       "name": "TVNZ 2",
@@ -45,8 +45,8 @@
       "source": "mjh",
       "sourceId": "mjh-tvnz-2",
       "match": "exact-id",
-      "added": 11,
-      "latestUtc": "2027-01-02T13:35:00+00:00"
+      "added": 15,
+      "latestUtc": "2027-01-02T21:40:00+00:00"
     },
     {
       "name": "Whakaata M\u0101ori",
@@ -54,8 +54,8 @@
       "source": "mjh",
       "sourceId": "mjh-maori-tv",
       "match": "exact-id",
-      "added": 19,
-      "latestUtc": "2027-01-02T11:00:00+00:00"
+      "added": 16,
+      "latestUtc": "2027-01-02T22:05:00+00:00"
     },
     {
       "name": "SKY SPORT 1",
@@ -63,8 +63,53 @@
       "source": "nz1",
       "sourceId": "Sky.Sport.1.nz",
       "match": "unique-nz-name",
-      "added": 14,
+      "added": 0,
       "latestUtc": "2026-12-29T07:30:00+00:00"
+    },
+    {
+      "name": "SKY SPORT 2",
+      "epgId": "SkySport2.nz",
+      "source": "nz1",
+      "sourceId": "Sky.Sport.2.nz",
+      "match": "unique-nz-name",
+      "added": 26,
+      "latestUtc": "2026-12-29T03:00:00+00:00"
+    },
+    {
+      "name": "SKY SPORT 3",
+      "epgId": "SkySport3.nz",
+      "source": "nz1",
+      "sourceId": "Sky.Sport.3.nz",
+      "match": "unique-nz-name",
+      "added": 25,
+      "latestUtc": "2026-12-29T01:30:00+00:00"
+    },
+    {
+      "name": "SKY SPORT 4",
+      "epgId": "SkySport4.nz",
+      "source": "nz1",
+      "sourceId": "Sky.Sport.4.nz",
+      "match": "unique-nz-name",
+      "added": 20,
+      "latestUtc": "2026-12-29T02:45:00+00:00"
+    },
+    {
+      "name": "SKY SPORT 5",
+      "epgId": "SkySport5.nz",
+      "source": "nz1",
+      "sourceId": "Sky.Sport.5.nz",
+      "match": "unique-nz-name",
+      "added": 26,
+      "latestUtc": "2026-12-29T00:00:00+00:00"
+    },
+    {
+      "name": "SKY SPORT 6",
+      "epgId": "SkySport6.nz",
+      "source": "nz1",
+      "sourceId": "Sky.Sport.6.nz",
+      "match": "unique-nz-name",
+      "added": 13,
+      "latestUtc": "2026-12-29T01:00:00+00:00"
     },
     {
       "name": "SKY SPORT 7",
@@ -72,8 +117,26 @@
       "source": "nz1",
       "sourceId": "Sky.Sport.7.nz",
       "match": "unique-nz-name",
-      "added": 23,
+      "added": 0,
       "latestUtc": "2026-12-29T00:55:00+00:00"
+    },
+    {
+      "name": "SKY SPORT 8",
+      "epgId": "SkySport8.nz",
+      "source": "nz1",
+      "sourceId": "Sky.Sport.8.nz",
+      "match": "unique-nz-name",
+      "added": 38,
+      "latestUtc": "2026-12-29T00:00:00+00:00"
+    },
+    {
+      "name": "SKY SPORT 9",
+      "epgId": "SkySport9.nz",
+      "source": "nz1",
+      "sourceId": "Sky.Sport.9.nz",
+      "match": "unique-nz-name",
+      "added": 22,
+      "latestUtc": "2026-12-29T00:30:00+00:00"
     }
   ]
 }
