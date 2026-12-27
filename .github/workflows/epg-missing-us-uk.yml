@@ -1,12 +1,6 @@
 name: Lounge TV shared US UK guide gap repair
+# Paused automatic runs until the oversized XML publication is resolved.
 on:
-  push:
-    branches: [main]
-    paths:
-      - .github/workflows/epg-missing-us-uk.yml
-      - qa/shared-epg/**
-  schedule:
-    - cron: '11 2,8,14,20 * * *'
   workflow_dispatch:
 permissions:
   contents: read
