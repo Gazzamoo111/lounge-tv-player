@@ -21,13 +21,13 @@ jobs:
     timeout-minutes: 25
     steps:
       - name: Checkout reviewed Australian generator and regression tests
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Checkout immutable original channel manifest separately
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: 7aa9b2406eda33bcad7d07983ff68abb491a57d5
           path: epg-release
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
       - name: Install XML parser
@@ -102,7 +102,7 @@ jobs:
       - name: Attach exact source revision for atomic compare-and-swap
         run: cp /tmp/lounge-epg7/source-head.txt qa/epg/rolling7-out/source-head.txt
       - name: Retain candidate for inspection
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: rolling7-candidate
           path: |
@@ -121,12 +121,12 @@ jobs:
       contents: write
     steps:
       - name: Checkout only published EPG data
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: epg-data
           path: published
       - name: Download validated guide
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: rolling7-candidate
           path: reviewed
